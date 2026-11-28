@@ -10,7 +10,7 @@
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-11-28T03:21:17.352Z",
+  "updatedAt": "2026-11-28T13:24:49.783Z",
   "powerSource": "The Arizona Republic, Jeremy Cluff (Week 12, Nov 23)",
   "aiStorylines": true,
   "changes": [
@@ -443,8 +443,8 @@
           ],
           "away": 0.505,
           "home": 0.495,
-          "volume": 50338,
-          "at": "2026-11-28T03:21:17.352Z"
+          "volume": 58538,
+          "at": "2026-11-28T13:24:49.783Z"
         }
       },
       {
@@ -480,8 +480,8 @@
           ],
           "away": 0.525,
           "home": 0.475,
-          "volume": 195213,
-          "at": "2026-11-28T03:21:17.352Z"
+          "volume": 205415,
+          "at": "2026-11-28T13:24:49.783Z"
         }
       },
       {
@@ -515,8 +515,8 @@
           ],
           "away": 0.395,
           "home": 0.605,
-          "volume": 46143,
-          "at": "2026-11-28T03:21:17.352Z"
+          "volume": 46191,
+          "at": "2026-11-28T13:24:49.783Z"
         }
       },
       {
