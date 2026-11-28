@@ -10,7 +10,7 @@
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-11-28T13:24:52.360Z",
+  "updatedAt": "2026-11-28T20:55:31.837Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -377,83 +377,6 @@
       "kind": "streak",
       "weight": 2,
       "text": "The Warriors have won 7 straight."
-    },
-    {
-      "at": "2026-11-07T18:02:46.907Z",
-      "abbr": "OKC",
-      "kind": "lead",
-      "weight": 5,
-      "text": "The Thunder took over first place in the West Northwest."
-    },
-    {
-      "at": "2026-11-07T18:02:46.907Z",
-      "abbr": "MEM",
-      "kind": "rank",
-      "weight": 4,
-      "text": "The Grizzlies slid to No. 11 in the power rankings."
-    },
-    {
-      "at": "2026-11-07T18:02:46.907Z",
-      "abbr": "PHI",
-      "kind": "rank",
-      "weight": 3,
-      "text": "The 76ers slid to No. 9 in the power rankings."
-    },
-    {
-      "at": "2026-11-07T18:02:46.907Z",
-      "abbr": "BOS",
-      "kind": "rank",
-      "weight": 3,
-      "text": "The Celtics climbed to No. 3 in the power rankings."
-    },
-    {
-      "at": "2026-11-07T18:02:46.907Z",
-      "abbr": "MIL",
-      "kind": "streak",
-      "weight": 3,
-      "text": "The Bucks have lost 5 straight."
-    },
-    {
-      "at": "2026-11-07T18:02:46.907Z",
-      "abbr": "CHA",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Hornets have gone cold."
-    },
-    {
-      "at": "2026-11-07T18:02:46.907Z",
-      "abbr": "POR",
-      "kind": "rank",
-      "weight": 3,
-      "text": "The Trail Blazers slid to No. 7 in the power rankings."
-    },
-    {
-      "at": "2026-11-07T18:02:46.907Z",
-      "abbr": "UTAH",
-      "kind": "streak",
-      "weight": 3,
-      "text": "The Jazz have lost 7 straight."
-    },
-    {
-      "at": "2026-11-07T18:02:46.907Z",
-      "abbr": "LAL",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Lakers are now running hot."
-    },
-    {
-      "at": "2026-11-07T18:02:46.907Z",
-      "abbr": "SA",
-      "kind": "rank",
-      "weight": 3,
-      "text": "The Spurs climbed to No. 2 in the power rankings."
-    },
-    {
-      "at": "2026-11-07T18:02:46.907Z",
-      "abbr": "SA",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The Spurs have won 7 straight."
     }
   ],
   "recap": {
@@ -518,10 +441,10 @@
             "away",
             "home"
           ],
-          "away": 0.605,
-          "home": 0.395,
-          "volume": 1240,
-          "at": "2026-11-28T13:24:52.360Z"
+          "away": 0.595,
+          "home": 0.405,
+          "volume": 4537,
+          "at": "2026-11-28T20:55:31.837Z"
         }
       },
       {
@@ -555,10 +478,10 @@
             "away",
             "home"
           ],
-          "away": 0.305,
-          "home": 0.695,
-          "volume": 2613,
-          "at": "2026-11-28T13:24:52.360Z"
+          "away": 0.325,
+          "home": 0.675,
+          "volume": 3025,
+          "at": "2026-11-28T20:55:31.837Z"
         }
       },
       {
@@ -592,10 +515,10 @@
             "away",
             "home"
           ],
-          "away": 0.375,
-          "home": 0.625,
-          "volume": 5472,
-          "at": "2026-11-28T13:24:52.360Z"
+          "away": 0.355,
+          "home": 0.645,
+          "volume": 7462,
+          "at": "2026-11-28T20:55:31.837Z"
         }
       },
       {
