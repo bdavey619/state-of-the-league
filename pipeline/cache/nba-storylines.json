@@ -52,14 +52,14 @@
     }
   },
   "BKN": {
-    "key": "401909329|401910047",
+    "key": "401910047|401910063",
     "result": {
       "abbr": "BKN",
-      "story": "The Nets are 4-14 with a -162 point differential and just lost 124-100 at TOR.",
+      "story": "The Nets are 5-14 with a -160 point differential, though they beat CHA 118-116 in their latest game.",
       "player": {
         "name": "Julius Randle",
         "pos": "F",
-        "line": "21.9 pts per game, 28 pts in the win over MIL"
+        "line": "28 pts and 6 reb vs CHA"
       },
       "source": "claude"
     }
@@ -143,14 +143,14 @@
     }
   },
   "WSH": {
-    "key": "401909315|401910046",
+    "key": "401910046|401910061",
     "result": {
       "abbr": "WSH",
-      "story": "The Wizards are 7-12 after a 131-116 loss to BOS ended a three-game winning streak.",
+      "story": "The Wizards are 7-13 and have lost 2 straight, the latest 116-91 at home to ORL.",
       "player": {
         "name": "Anthony Davis",
         "pos": "F",
-        "line": "33 pts and 13 reb vs BOS, 25.6 pts per game"
+        "line": "25.6 pts and 10.1 reb per game over 17 games"
       },
       "source": "claude"
     }
@@ -169,27 +169,27 @@
     }
   },
   "CHA": {
-    "key": "401909318|401910047",
+    "key": "401910047|401910061",
     "result": {
       "abbr": "CHA",
-      "story": "The Hornets are 4-13 and have lost 6 straight, the latest a 107-105 defeat to CHI.",
+      "story": "The Hornets are 4-14 and have lost 7 straight, the latest 118-116 to BKN.",
       "player": {
-        "name": "Brandon Miller",
-        "pos": "F",
-        "line": "35 pts vs CHI; averaging 20.9 pts per game"
+        "name": "Naz Reid",
+        "pos": "C",
+        "line": "27 pts vs BKN; averaging 18.2 pts on the season"
       },
       "source": "claude"
     }
   },
   "ORL": {
-    "key": "401909314|401910046",
+    "key": "401910046|401910055",
     "result": {
       "abbr": "ORL",
-      "story": "The Magic are 7-10 and have lost two straight, the latest 104-86 to DET in an NBA Cup game.",
+      "story": "The Magic are 8-10 with a -59 point differential, but beat WSH 116-91 in their latest game.",
       "player": {
         "name": "Franz Wagner",
         "pos": "F",
-        "line": "24.2 pts and 8.1 ast per game over 17 games"
+        "line": "23 pts and 6 ast in the 116-91 win at WSH"
       },
       "source": "claude"
     }
