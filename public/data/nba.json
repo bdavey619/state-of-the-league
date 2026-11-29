@@ -10,10 +10,17 @@
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-11-29T02:15:09.057Z",
+  "updatedAt": "2026-11-29T13:25:23.223Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
+    {
+      "at": "2026-11-29T13:25:23.223Z",
+      "abbr": "HOU",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Rockets are now running hot."
+    },
     {
       "at": "2026-11-29T02:15:09.057Z",
       "abbr": "CHA",
@@ -433,7 +440,7 @@
           "color": "#5D76A9",
           "rec": "15-5"
         },
-        "score": 82,
+        "score": 81,
         "tier": "must",
         "reasons": [
           "Top-8 vs top-8",
@@ -448,10 +455,10 @@
             "away",
             "home"
           ],
-          "away": 0.615,
-          "home": 0.385,
-          "volume": 16512,
-          "at": "2026-11-29T02:15:09.057Z"
+          "away": 0.635,
+          "home": 0.365,
+          "volume": 88015,
+          "at": "2026-11-29T13:25:23.223Z"
         }
       },
       {
@@ -468,9 +475,9 @@
           "abbr": "HOU",
           "name": "Rockets",
           "color": "#CE1141",
-          "rec": "14-5"
+          "rec": "15-5"
         },
-        "score": 80,
+        "score": 81,
         "tier": "must",
         "reasons": [
           "Top-8 vs top-8",
@@ -487,8 +494,8 @@
           ],
           "away": 0.345,
           "home": 0.655,
-          "volume": 1111,
-          "at": "2026-11-29T02:15:09.057Z"
+          "volume": 1516,
+          "at": "2026-11-29T13:25:23.223Z"
         }
       },
       {
@@ -522,10 +529,10 @@
             "away",
             "home"
           ],
-          "away": 0.605,
-          "home": 0.395,
-          "volume": 57,
-          "at": "2026-11-29T02:15:09.057Z"
+          "away": 0.585,
+          "home": 0.415,
+          "volume": 293,
+          "at": "2026-11-29T13:25:23.223Z"
         }
       },
       {
@@ -544,7 +551,7 @@
           "color": "#F58426",
           "rec": "12-7"
         },
-        "score": 67,
+        "score": 68,
         "tier": "worth",
         "reasons": [
           "Two winning teams",
@@ -577,29 +584,6 @@
         ]
       },
       {
-        "id": "401910050",
-        "kickoff": "2026-11-29T01:30Z",
-        "network": "NBA TV",
-        "away": {
-          "abbr": "PHI",
-          "name": "76ers",
-          "color": "#006BB6",
-          "rec": "16-4"
-        },
-        "home": {
-          "abbr": "HOU",
-          "name": "Rockets",
-          "color": "#CE1141",
-          "rec": "14-5"
-        },
-        "score": 61,
-        "tier": "other",
-        "reasons": [
-          "Top-8 vs top-8",
-          "Maxey vs Sengun"
-        ]
-      },
-      {
         "id": "401910062",
         "kickoff": "2026-12-01T00:00Z",
         "network": "",
@@ -615,7 +599,7 @@
           "color": "#C8102E",
           "rec": "12-6"
         },
-        "score": 54,
+        "score": 55,
         "tier": "other",
         "reasons": [
           "Jokic vs Cunningham"
@@ -668,25 +652,48 @@
         ]
       },
       {
-        "id": "401910048",
-        "kickoff": "2026-11-29T01:00Z",
-        "network": "DAZN IND",
+        "id": "401910061",
+        "kickoff": "2026-12-01T00:00Z",
+        "network": "MNMT",
         "away": {
-          "abbr": "IND",
-          "name": "Pacers",
-          "color": "#FDBB30",
-          "rec": "6-13"
+          "abbr": "WSH",
+          "name": "Wizards",
+          "color": "#002B5C",
+          "rec": "7-13"
         },
         "home": {
-          "abbr": "CHI",
-          "name": "Bulls",
-          "color": "#CE1141",
-          "rec": "6-12"
+          "abbr": "CHA",
+          "name": "Hornets",
+          "color": "#00788C",
+          "rec": "4-14"
         },
-        "score": 42,
+        "score": 41,
         "tier": "other",
         "reasons": [
-          "Projected coin flip"
+          "Projected coin flip",
+          "Anthony Davis"
+        ]
+      },
+      {
+        "id": "401910055",
+        "kickoff": "2026-11-29T23:00Z",
+        "network": "",
+        "away": {
+          "abbr": "ORL",
+          "name": "Magic",
+          "color": "#0077C0",
+          "rec": "8-10"
+        },
+        "home": {
+          "abbr": "DET",
+          "name": "Pistons",
+          "color": "#C8102E",
+          "rec": "12-6"
+        },
+        "score": 40,
+        "tier": "other",
+        "reasons": [
+          "Wagner vs Cunningham"
         ]
       }
     ]
@@ -749,12 +756,12 @@
       "name": "Shai Gilgeous-Alexander",
       "pos": "G",
       "team": "OKC",
-      "gp": 18,
-      "ppg": 32.1,
-      "rpg": 4.1,
-      "apg": 4.7,
-      "ts": 58.3,
-      "gs": 22.7,
+      "gp": 19,
+      "ppg": 32,
+      "rpg": 3.9,
+      "apg": 4.8,
+      "ts": 58.2,
+      "gs": 22.5,
       "trend": "flat"
     },
     {
@@ -801,12 +808,12 @@
       "name": "Alperen Sengun",
       "pos": "C",
       "team": "HOU",
-      "gp": 17,
-      "ppg": 22,
-      "rpg": 9.4,
-      "apg": 7.2,
-      "ts": 62.2,
-      "gs": 20.9,
+      "gp": 18,
+      "ppg": 21.9,
+      "rpg": 9.2,
+      "apg": 7.1,
+      "ts": 62.3,
+      "gs": 20.8,
       "trend": "flat"
     },
     {
@@ -837,19 +844,6 @@
     },
     {
       "rank": 12,
-      "name": "Tyrese Maxey",
-      "pos": "G",
-      "team": "PHI",
-      "gp": 19,
-      "ppg": 25.3,
-      "rpg": 3.2,
-      "apg": 5.7,
-      "ts": 62.4,
-      "gs": 19.5,
-      "trend": "down"
-    },
-    {
-      "rank": 13,
       "name": "Deni Avdija",
       "pos": "F",
       "team": "POR",
@@ -862,7 +856,7 @@
       "trend": "flat"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "name": "Karl-Anthony Towns",
       "pos": "C",
       "team": "NY",
@@ -875,7 +869,7 @@
       "trend": "flat"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "name": "Scottie Barnes",
       "pos": "F",
       "team": "TOR",
@@ -886,6 +880,19 @@
       "ts": 55.5,
       "gs": 19.3,
       "trend": "flat"
+    },
+    {
+      "rank": 15,
+      "name": "Tyrese Maxey",
+      "pos": "G",
+      "team": "PHI",
+      "gp": 20,
+      "ppg": 24.9,
+      "rpg": 3.1,
+      "apg": 5.8,
+      "ts": 62,
+      "gs": 19.1,
+      "trend": "down"
     }
   ],
   "conferences": [
@@ -902,14 +909,14 @@
               "name": "76ers",
               "color": "#006BB6",
               "w": 16,
-              "l": 4,
+              "l": 5,
               "t": 0,
-              "pf": 2297,
-              "pa": 2233,
-              "rank": 8,
+              "pf": 2390,
+              "pa": 2364,
+              "rank": 11,
               "heat": "Warm",
               "seed": 1,
-              "form": "8-2",
+              "form": "7-3",
               "trend": [
                 1,
                 2,
@@ -930,19 +937,20 @@
                 11,
                 10,
                 11,
-                12
+                12,
+                11
               ],
-              "story": "The 76ers are 16-4 and lead the East, but the +64 point differential lags the record.",
+              "story": "The 76ers lead the East at 16-5 but are only +26 in point differential after a 131-93 loss at HOU.",
               "player": {
                 "name": "Tyrese Maxey",
                 "pos": "G",
-                "line": "25.3 pts and 5.7 ast per game, team-best Game Score 19.5"
+                "line": "24.9 pts per game; 17 pts and 7 ast vs HOU"
               },
               "next": {
-                "opp": "HOU",
-                "home": false,
-                "kickoff": "2026-11-29T01:30Z",
-                "network": "NBA TV"
+                "opp": "MEM",
+                "home": true,
+                "kickoff": "2026-12-02T00:00Z",
+                "network": "DAZN MEM"
               }
             },
             {
@@ -1003,7 +1011,7 @@
               "t": 0,
               "pf": 2078,
               "pa": 1965,
-              "rank": 10,
+              "rank": 9,
               "heat": "Warm",
               "seed": 5,
               "form": "7-3",
@@ -1151,7 +1159,7 @@
               "t": 0,
               "pf": 2031,
               "pa": 1921,
-              "rank": 9,
+              "rank": 8,
               "heat": "Warm",
               "seed": 2,
               "form": "6-4",
@@ -1241,15 +1249,15 @@
               "city": "Chicago",
               "name": "Bulls",
               "color": "#CE1141",
-              "w": 6,
+              "w": 7,
               "l": 12,
               "t": 0,
-              "pf": 2095,
-              "pa": 2206,
+              "pf": 2203,
+              "pa": 2313,
               "rank": 21,
-              "heat": "Steady",
-              "seed": 11,
-              "form": "5-5",
+              "heat": "Warm",
+              "seed": 10,
+              "form": "6-4",
               "trend": [
                 -1,
                 0,
@@ -1268,19 +1276,20 @@
                 -7,
                 -8,
                 -7,
-                -6
+                -6,
+                -5
               ],
-              "story": "The Bulls are 6-12 with a -111 point differential, but they have won two straight, the latest 107-105 at CHA.",
+              "story": "The Bulls are 7-12 with a -110 point differential, yet beat IND 108-107 for a third straight win.",
               "player": {
                 "name": "Josh Giddey",
                 "pos": "G",
-                "line": "12 pts, 11 reb and 7 ast vs CHA"
+                "line": "9.2 ast a game; 12 pts, 11 reb, 7 ast vs CHA"
               },
               "next": {
-                "opp": "IND",
+                "opp": "NY",
                 "home": true,
-                "kickoff": "2026-11-29T01:00Z",
-                "network": "DAZN IND"
+                "kickoff": "2026-12-02T01:00Z",
+                "network": "NBC"
               }
             },
             {
@@ -1289,10 +1298,10 @@
               "name": "Pacers",
               "color": "#FDBB30",
               "w": 6,
-              "l": 13,
+              "l": 14,
               "t": 0,
-              "pf": 2110,
-              "pa": 2194,
+              "pf": 2217,
+              "pa": 2302,
               "rank": 22,
               "heat": "Cool",
               "seed": 12,
@@ -1316,19 +1325,20 @@
                 -6,
                 -7,
                 -6,
-                -7
+                -7,
+                -8
               ],
-              "story": "The Pacers are 6-13 with a 3-7 mark over their last 10, and lost 111-87 vs PHI on Nov 27.",
+              "story": "The Pacers are 6-14, 12th in the East, and lost 108-107 at CHI for their second straight loss.",
               "player": {
                 "name": "Tyrese Haliburton",
                 "pos": "G",
-                "line": "21.8 pts, 9.5 ast per game over just 4 games"
+                "line": "21.8 pts, 9.5 ast in only 4 games this season"
               },
               "next": {
-                "opp": "CHI",
+                "opp": "CLE",
                 "home": false,
-                "kickoff": "2026-11-29T01:00Z",
-                "network": "DAZN IND"
+                "kickoff": "2026-12-02T00:00Z",
+                "network": "DAZN CLE"
               }
             },
             {
@@ -1336,15 +1346,15 @@
               "city": "Milwaukee",
               "name": "Bucks",
               "color": "#00471B",
-              "w": 2,
+              "w": 3,
               "l": 18,
               "t": 0,
-              "pf": 2170,
-              "pa": 2397,
+              "pf": 2289,
+              "pa": 2508,
               "rank": 29,
-              "heat": "Cold",
+              "heat": "Cool",
               "seed": 15,
-              "form": "1-9",
+              "form": "2-8",
               "trend": [
                 -1,
                 -2,
@@ -1365,18 +1375,19 @@
                 -15,
                 -14,
                 -15,
-                -16
+                -16,
+                -15
               ],
-              "story": "The Bucks are 2-18 with a -227 point differential and lost 113-98 at DET on Nov 27.",
+              "story": "The Bucks are 3-18 with a -219 point differential, but beat OKC 119-111 in their latest game.",
               "player": {
                 "name": "Tyler Herro",
                 "pos": "G",
-                "line": "22.2 pts a game; 20 pts vs DET"
+                "line": "22.2 pts a game; 20 pts and 4 ast vs DET"
               },
               "next": {
-                "opp": "OKC",
+                "opp": "SA",
                 "home": true,
-                "kickoff": "2026-11-29T01:00Z",
+                "kickoff": "2026-12-01T01:00Z",
                 "network": "MyMi"
               }
             }
@@ -1395,7 +1406,7 @@
               "t": 0,
               "pf": 2071,
               "pa": 2017,
-              "rank": 11,
+              "rank": 10,
               "heat": "Warm",
               "seed": 3,
               "form": "8-2",
@@ -1538,7 +1549,7 @@
               "pa": 2324,
               "rank": 23,
               "heat": "Cool",
-              "seed": 10,
+              "seed": 11,
               "form": "3-7",
               "trend": [
                 1,
@@ -1643,7 +1654,7 @@
               "t": 0,
               "pf": 2317,
               "pa": 2124,
-              "rank": 3,
+              "rank": 4,
               "heat": "Warm",
               "seed": 5,
               "form": "7-3",
@@ -1782,14 +1793,14 @@
               "name": "Thunder",
               "color": "#007AC1",
               "w": 10,
-              "l": 9,
+              "l": 10,
               "t": 0,
-              "pf": 2147,
-              "pa": 2097,
-              "rank": 15,
+              "pf": 2258,
+              "pa": 2216,
+              "rank": 16,
               "heat": "Cool",
-              "seed": 9,
-              "form": "3-7",
+              "seed": 10,
+              "form": "2-8",
               "trend": [
                 1,
                 2,
@@ -1809,19 +1820,20 @@
                 4,
                 3,
                 2,
-                1
+                1,
+                0
               ],
-              "story": "The Thunder are 10-9 and have lost 3 straight, going 3-7 over their last 10.",
+              "story": "The Thunder are 10-10 and have lost four straight, the latest 119-111 at MIL.",
               "player": {
                 "name": "Shai Gilgeous-Alexander",
                 "pos": "G",
-                "line": "32.1 pts per game, including 32 vs MIN"
+                "line": "31 pts and 8 ast at MIL; 32 ppg this season"
               },
               "next": {
-                "opp": "MIL",
+                "opp": "BKN",
                 "home": false,
-                "kickoff": "2026-11-29T01:00Z",
-                "network": "MyMi"
+                "kickoff": "2026-12-01T00:30Z",
+                "network": "KSBI"
               }
             },
             {
@@ -1938,7 +1950,7 @@
               "pa": 2131,
               "rank": 18,
               "heat": "Cool",
-              "seed": 10,
+              "seed": 9,
               "form": "4-6",
               "trend": [
                 -1,
@@ -1984,7 +1996,7 @@
               "t": 0,
               "pf": 2044,
               "pa": 2069,
-              "rank": 16,
+              "rank": 15,
               "heat": "Steady",
               "seed": 11,
               "form": "6-4",
@@ -2170,6 +2182,55 @@
               }
             },
             {
+              "abbr": "HOU",
+              "city": "Houston",
+              "name": "Rockets",
+              "color": "#CE1141",
+              "w": 15,
+              "l": 5,
+              "t": 0,
+              "pf": 2373,
+              "pa": 2181,
+              "rank": 2,
+              "heat": "Hot",
+              "seed": 3,
+              "form": "8-2",
+              "trend": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                4,
+                5,
+                6,
+                5,
+                4,
+                5,
+                6,
+                7,
+                8,
+                7,
+                8,
+                7,
+                8,
+                9,
+                10
+              ],
+              "story": "The Rockets have won 3 straight, the latest 131-93 over PHI, and sit at 15-5 with a +9.6 per-game margin.",
+              "player": {
+                "name": "Alperen Sengun",
+                "pos": "C",
+                "line": "21.9 pts, 9.2 reb, 7.1 ast per game; 21 pts vs PHI"
+              },
+              "next": {
+                "opp": "LAL",
+                "home": true,
+                "kickoff": "2026-12-01T00:30Z",
+                "network": "NBCSN"
+              }
+            },
+            {
               "abbr": "MEM",
               "city": "Memphis",
               "name": "Grizzlies",
@@ -2179,9 +2240,9 @@
               "t": 0,
               "pf": 2395,
               "pa": 2212,
-              "rank": 2,
+              "rank": 3,
               "heat": "Hot",
-              "seed": 3,
+              "seed": 4,
               "form": "8-2",
               "trend": [
                 1,
@@ -2216,54 +2277,6 @@
                 "home": true,
                 "kickoff": "2026-11-29T21:00Z",
                 "network": "Spectrum Sports Net"
-              }
-            },
-            {
-              "abbr": "HOU",
-              "city": "Houston",
-              "name": "Rockets",
-              "color": "#CE1141",
-              "w": 14,
-              "l": 5,
-              "t": 0,
-              "pf": 2242,
-              "pa": 2088,
-              "rank": 4,
-              "heat": "Warm",
-              "seed": 4,
-              "form": "7-3",
-              "trend": [
-                1,
-                2,
-                3,
-                4,
-                5,
-                4,
-                5,
-                6,
-                5,
-                4,
-                5,
-                6,
-                7,
-                8,
-                7,
-                8,
-                7,
-                8,
-                9
-              ],
-              "story": "The Rockets are 14-5 and beat PHX 116-104 as Kevin Durant reached 33,000 career points.",
-              "player": {
-                "name": "Alperen Sengun",
-                "pos": "C",
-                "line": "Triple-double vs PHX: 23 pts, 11 reb, 11 ast"
-              },
-              "next": {
-                "opp": "PHI",
-                "home": true,
-                "kickoff": "2026-11-29T01:30Z",
-                "network": "NBA TV"
               }
             },
             {

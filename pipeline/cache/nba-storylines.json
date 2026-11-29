@@ -1,13 +1,13 @@
 {
   "PHI": {
-    "key": "401909328|401910050",
+    "key": "401910050|401910069",
     "result": {
       "abbr": "PHI",
-      "story": "The 76ers are 16-4 and lead the East, but the +64 point differential lags the record.",
+      "story": "The 76ers lead the East at 16-5 but are only +26 in point differential after a 131-93 loss at HOU.",
       "player": {
         "name": "Tyrese Maxey",
         "pos": "G",
-        "line": "25.3 pts and 5.7 ast per game, team-best Game Score 19.5"
+        "line": "24.9 pts per game; 17 pts and 7 ast vs HOU"
       },
       "source": "claude"
     }
@@ -91,40 +91,40 @@
     }
   },
   "IND": {
-    "key": "401909328|401910048",
+    "key": "401910048|401910068",
     "result": {
       "abbr": "IND",
-      "story": "The Pacers are 6-13 with a 3-7 mark over their last 10, and lost 111-87 vs PHI on Nov 27.",
+      "story": "The Pacers are 6-14, 12th in the East, and lost 108-107 at CHI for their second straight loss.",
       "player": {
         "name": "Tyrese Haliburton",
         "pos": "G",
-        "line": "21.8 pts, 9.5 ast per game over just 4 games"
+        "line": "21.8 pts, 9.5 ast in only 4 games this season"
       },
       "source": "claude"
     }
   },
   "CHI": {
-    "key": "401909318|401910048",
+    "key": "401910048|401910071",
     "result": {
       "abbr": "CHI",
-      "story": "The Bulls are 6-12 with a -111 point differential, but they have won two straight, the latest 107-105 at CHA.",
+      "story": "The Bulls are 7-12 with a -110 point differential, yet beat IND 108-107 for a third straight win.",
       "player": {
         "name": "Josh Giddey",
         "pos": "G",
-        "line": "12 pts, 11 reb and 7 ast vs CHA"
+        "line": "9.2 ast a game; 12 pts, 11 reb, 7 ast vs CHA"
       },
       "source": "claude"
     }
   },
   "MIL": {
-    "key": "401909327|401910049",
+    "key": "401910049|401910066",
     "result": {
       "abbr": "MIL",
-      "story": "The Bucks are 2-18 with a -227 point differential and lost 113-98 at DET on Nov 27.",
+      "story": "The Bucks are 3-18 with a -219 point differential, but beat OKC 119-111 in their latest game.",
       "player": {
         "name": "Tyler Herro",
         "pos": "G",
-        "line": "22.2 pts a game; 20 pts vs DET"
+        "line": "22.2 pts a game; 20 pts and 4 ast vs DET"
       },
       "source": "claude"
     }
@@ -195,14 +195,14 @@
     }
   },
   "OKC": {
-    "key": "401909320|401910049",
+    "key": "401910049|401910063",
     "result": {
       "abbr": "OKC",
-      "story": "The Thunder are 10-9 and have lost 3 straight, going 3-7 over their last 10.",
+      "story": "The Thunder are 10-10 and have lost four straight, the latest 119-111 at MIL.",
       "player": {
         "name": "Shai Gilgeous-Alexander",
         "pos": "G",
-        "line": "32.1 pts per game, including 32 vs MIN"
+        "line": "31 pts and 8 ast at MIL; 32 ppg this season"
       },
       "source": "claude"
     }
@@ -325,14 +325,14 @@
     }
   },
   "HOU": {
-    "key": "401909323|401910050",
+    "key": "401910050|401910064",
     "result": {
       "abbr": "HOU",
-      "story": "The Rockets are 14-5 and beat PHX 116-104 as Kevin Durant reached 33,000 career points.",
+      "story": "The Rockets have won 3 straight, the latest 131-93 over PHI, and sit at 15-5 with a +9.6 per-game margin.",
       "player": {
         "name": "Alperen Sengun",
         "pos": "C",
-        "line": "Triple-double vs PHX: 23 pts, 11 reb, 11 ast"
+        "line": "21.9 pts, 9.2 reb, 7.1 ast per game; 21 pts vs PHI"
       },
       "source": "claude"
     }
