@@ -65,14 +65,14 @@
     }
   },
   "CIN": {
-    "key": "401873078|401873087",
+    "key": "401873087|401873097",
     "result": {
       "abbr": "CIN",
-      "story": "The Bengals are 7-3 and lead the AFC North, but lost 22-20 at WSH on a last-second field goal.",
+      "story": "The Bengals are 8-3 and beat NO 19-9, though Tee Higgins was inactive with a hamstring injury.",
       "player": {
-        "name": "Joe Burrow",
-        "pos": "QB",
-        "line": "28/40, 300 yds and 2 TD in the Wk 11 loss at WSH"
+        "name": "Ja'Marr Chase",
+        "pos": "WR",
+        "line": "11 catches for 231 yds vs PIT in Wk 10"
       },
       "source": "claude"
     }
@@ -104,14 +104,14 @@
     }
   },
   "JAX": {
-    "key": "401873069|401873090",
+    "key": "401873090|401873100",
     "result": {
       "abbr": "JAX",
-      "story": "The Jaguars lead the AFC South at 7-3 but lost 23-18 at NYG, with Trevor Lawrence intercepted twice.",
+      "story": "The Jaguars are 8-3 and lead the AFC South after beating TEN 37-20 in Week 12.",
       "player": {
-        "name": "Parker Washington",
-        "pos": "WR",
-        "line": "8 catches, 103 yds vs NYG"
+        "name": "Trevor Lawrence",
+        "pos": "QB",
+        "line": "25/31 for 258 yds vs TEN in Week 12"
       },
       "source": "claude"
     }
@@ -130,27 +130,27 @@
     }
   },
   "IND": {
-    "key": "401873066|401873088",
+    "key": "401873088|401873114",
     "result": {
       "abbr": "IND",
-      "story": "The Colts are 3-8 after losing 26-3 at HOU and have allowed a league-high 297 points.",
+      "story": "The Colts are 3-9 and have lost 2 straight, most recently 34-30 to NYG in Week 12.",
       "player": {
         "name": "Jonathan Taylor",
         "pos": "RB",
-        "line": "16 carries, 83 yds vs MIA in Wk 10"
+        "line": "133 yds and 2 TD vs NYG"
       },
       "source": "claude"
     }
   },
   "TEN": {
-    "key": "401873073|401873090",
+    "key": "401873090|401873102",
     "result": {
       "abbr": "TEN",
-      "story": "The Titans are 1-9 and have lost four straight, most recently 51-30 at DAL.",
+      "story": "The Titans are 1-10 and have lost 5 straight, the latest a 37-20 loss at JAX.",
       "player": {
-        "name": "Tony Pollard",
-        "pos": "RB",
-        "line": "21 carries, 110 yds at DAL"
+        "name": "Carnell Tate",
+        "pos": "WR",
+        "line": "8 catches, 141 yds vs JAX"
       },
       "source": "claude"
     }
@@ -208,14 +208,14 @@
     }
   },
   "NYG": {
-    "key": "401873069|401873088",
+    "key": "401873088|401873095",
     "result": {
       "abbr": "NYG",
-      "story": "The Giants are 6-3-1 and lead the NFC East on a +12 point differential, after beating JAX 23-18.",
+      "story": "The Giants are 7-3-1 atop the NFC East on a +16 point differential, after beating IND 34-30.",
       "player": {
-        "name": "Malik Nabers",
-        "pos": "WR",
-        "line": "Caught a McCarthy TD pass in the 23-18 win over JAX"
+        "name": "J.J. McCarthy",
+        "pos": "QB",
+        "line": "268 yds and a TD in the 34-30 win at IND"
       },
       "source": "claude"
     }
@@ -260,10 +260,10 @@
     }
   },
   "MIN": {
-    "key": "401873077|401873084",
+    "key": "401873084|401873106",
     "result": {
       "abbr": "MIN",
-      "story": "The Vikings have the NFL's fewest points allowed (161) but lost 35-10 at SF in their last game.",
+      "story": "The Vikings are 8-3 and have allowed the NFL's fewest points (175), most recently beating ATL 28-14.",
       "player": {
         "name": "Justin Jefferson",
         "pos": "WR",
@@ -338,27 +338,27 @@
     }
   },
   "ATL": {
-    "key": "401873058|401873084",
+    "key": "401873084|401873098",
     "result": {
       "abbr": "ATL",
-      "story": "The Falcons are 3-7 and have lost three straight, getting booed in a 35-13 loss to KC.",
+      "story": "The Falcons are 3-8 on a four-game skid and released QB Tua Tagovailoa after less than nine months.",
       "player": {
-        "name": "Drake London",
-        "pos": "WR",
-        "line": "6 catches, 109 yds vs KC in Wk 10"
+        "name": "Bijan Robinson",
+        "pos": "RB",
+        "line": "151 yds and a TD vs MIN"
       },
       "source": "claude"
     }
   },
   "NO": {
-    "key": "401873071|401873087",
+    "key": "401873087|401873099",
     "result": {
       "abbr": "NO",
-      "story": "The Saints are 3-7 and have lost two straight, most recently 21-13 at CHI.",
+      "story": "The Saints have lost three straight, most recently 19-9 at CIN, and sit at 3-8.",
       "player": {
         "name": "Chris Olave",
         "pos": "WR",
-        "line": "9 catches and 102 yds vs CHI"
+        "line": "7 rec, 129 yds vs CIN"
       },
       "source": "claude"
     }

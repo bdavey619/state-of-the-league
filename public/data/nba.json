@@ -10,7 +10,7 @@
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-11-29T13:25:23.223Z",
+  "updatedAt": "2026-11-29T21:18:53.358Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -363,34 +363,6 @@
       "kind": "streak",
       "weight": 3,
       "text": "The Bulls have lost 7 straight."
-    },
-    {
-      "at": "2026-11-08T18:22:19.538Z",
-      "abbr": "SA",
-      "kind": "lead",
-      "weight": 5,
-      "text": "The Spurs took over first place in the West Southwest."
-    },
-    {
-      "at": "2026-11-08T18:22:19.538Z",
-      "abbr": "ORL",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Magic have gone cold."
-    },
-    {
-      "at": "2026-11-08T18:22:19.538Z",
-      "abbr": "HOU",
-      "kind": "rank",
-      "weight": 3,
-      "text": "The Rockets slid to No. 7 in the power rankings."
-    },
-    {
-      "at": "2026-11-08T18:22:19.538Z",
-      "abbr": "GS",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The Warriors have won 7 straight."
     }
   ],
   "recap": {
@@ -455,10 +427,10 @@
             "away",
             "home"
           ],
-          "away": 0.635,
-          "home": 0.365,
-          "volume": 88015,
-          "at": "2026-11-29T13:25:23.223Z"
+          "away": 0.645,
+          "home": 0.355,
+          "volume": 870028,
+          "at": "2026-11-29T21:18:53.358Z"
         }
       },
       {
@@ -492,10 +464,10 @@
             "away",
             "home"
           ],
-          "away": 0.345,
-          "home": 0.655,
-          "volume": 1516,
-          "at": "2026-11-29T13:25:23.223Z"
+          "away": 0.33,
+          "home": 0.67,
+          "volume": 3628,
+          "at": "2026-11-29T21:18:53.358Z"
         }
       },
       {
@@ -531,8 +503,8 @@
           ],
           "away": 0.585,
           "home": 0.415,
-          "volume": 293,
-          "at": "2026-11-29T13:25:23.223Z"
+          "volume": 742,
+          "at": "2026-11-29T21:18:53.358Z"
         }
       },
       {

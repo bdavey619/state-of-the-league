@@ -364,34 +364,6 @@
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "events": [
     {
-      "at": "2026-11-08T18:22:19.538Z",
-      "abbr": "SA",
-      "kind": "lead",
-      "weight": 5,
-      "text": "The Spurs took over first place in the West Southwest."
-    },
-    {
-      "at": "2026-11-08T18:22:19.538Z",
-      "abbr": "ORL",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Magic have gone cold."
-    },
-    {
-      "at": "2026-11-08T18:22:19.538Z",
-      "abbr": "GS",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The Warriors have won 7 straight."
-    },
-    {
-      "at": "2026-11-08T18:22:19.538Z",
-      "abbr": "HOU",
-      "kind": "rank",
-      "weight": 3,
-      "text": "The Rockets slid to No. 7 in the power rankings."
-    },
-    {
       "at": "2026-11-09T01:01:36.726Z",
       "abbr": "CHI",
       "kind": "streak",

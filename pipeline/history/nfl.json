@@ -49,16 +49,16 @@
       "seed": 14
     },
     "CIN": {
-      "w": 7,
+      "w": 8,
       "l": 3,
       "t": 0,
       "rank": 6,
       "heat": "Warm",
       "place": 1,
       "division": "AFC North",
-      "streak": "L1",
-      "pct": 0.7,
-      "seed": 5
+      "streak": "W1",
+      "pct": 0.7272727272727273,
+      "seed": 4
     },
     "PIT": {
       "w": 7,
@@ -97,16 +97,16 @@
       "seed": 10
     },
     "JAX": {
-      "w": 7,
+      "w": 8,
       "l": 3,
       "t": 0,
       "rank": 9,
       "heat": "Warm",
       "place": 1,
       "division": "AFC South",
-      "streak": "L1",
-      "pct": 0.7,
-      "seed": 4
+      "streak": "W1",
+      "pct": 0.7272727272727273,
+      "seed": 2
     },
     "HOU": {
       "w": 4,
@@ -122,27 +122,27 @@
     },
     "IND": {
       "w": 3,
-      "l": 8,
+      "l": 9,
       "t": 0,
       "rank": 28,
       "heat": "Cool",
       "place": 3,
       "division": "AFC South",
-      "streak": "L1",
-      "pct": 0.2727272727272727,
+      "streak": "L2",
+      "pct": 0.25,
       "seed": 13
     },
     "TEN": {
       "w": 1,
-      "l": 9,
+      "l": 10,
       "t": 0,
       "rank": 31,
       "heat": "Cold",
       "place": 4,
       "division": "AFC South",
-      "streak": "L4",
-      "pct": 0.1,
-      "seed": 15
+      "streak": "L5",
+      "pct": 0.09090909090909091,
+      "seed": 16
     },
     "KC": {
       "w": 8,
@@ -154,7 +154,7 @@
       "division": "AFC West",
       "streak": "L1",
       "pct": 0.7272727272727273,
-      "seed": 2
+      "seed": 3
     },
     "DEN": {
       "w": 8,
@@ -166,7 +166,7 @@
       "division": "AFC West",
       "streak": "L1",
       "pct": 0.7272727272727273,
-      "seed": 3
+      "seed": 5
     },
     "LV": {
       "w": 4,
@@ -190,18 +190,18 @@
       "division": "AFC West",
       "streak": "L1",
       "pct": 0.1,
-      "seed": 16
+      "seed": 15
     },
     "NYG": {
-      "w": 6,
+      "w": 7,
       "l": 3,
       "t": 1,
       "rank": 8,
       "heat": "Warm",
       "place": 1,
       "division": "NFC East",
-      "streak": "W1",
-      "pct": 0.65,
+      "streak": "W2",
+      "pct": 0.6818181818181818,
       "seed": 5
     },
     "WSH": {
@@ -265,15 +265,15 @@
       "seed": 3
     },
     "MIN": {
-      "w": 7,
+      "w": 8,
       "l": 3,
       "t": 0,
       "rank": 10,
-      "heat": "Cool",
+      "heat": "Warm",
       "place": 3,
       "division": "NFC North",
-      "streak": "L1",
-      "pct": 0.7,
+      "streak": "W1",
+      "pct": 0.7272727272727273,
       "seed": 4
     },
     "GB": {
@@ -314,26 +314,26 @@
     },
     "NO": {
       "w": 3,
-      "l": 7,
+      "l": 8,
       "t": 0,
       "rank": 25,
-      "heat": "Cool",
+      "heat": "Cold",
       "place": 3,
       "division": "NFC South",
-      "streak": "L2",
-      "pct": 0.3,
+      "streak": "L3",
+      "pct": 0.2727272727272727,
       "seed": 14
     },
     "ATL": {
       "w": 3,
-      "l": 7,
+      "l": 8,
       "t": 0,
       "rank": 24,
       "heat": "Cold",
       "place": 4,
       "division": "NFC South",
-      "streak": "L3",
-      "pct": 0.3,
+      "streak": "L4",
+      "pct": 0.2727272727272727,
       "seed": 15
     },
     "SF": {
@@ -750,6 +750,34 @@
       "kind": "heat",
       "weight": 3,
       "text": "The Steelers have warmed up after a rough stretch."
+    },
+    {
+      "at": "2026-11-29T21:18:03.746Z",
+      "abbr": "TEN",
+      "kind": "streak",
+      "weight": 3,
+      "text": "The Titans have lost 5 straight."
+    },
+    {
+      "at": "2026-11-29T21:18:03.746Z",
+      "abbr": "MIN",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Vikings have warmed up after a rough stretch."
+    },
+    {
+      "at": "2026-11-29T21:18:03.746Z",
+      "abbr": "NO",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Saints have gone cold."
+    },
+    {
+      "at": "2026-11-29T21:18:03.746Z",
+      "abbr": "NO",
+      "kind": "streak",
+      "weight": 3,
+      "text": "The Saints have lost 3 straight."
     }
   ],
   "recap": {
