@@ -10,10 +10,52 @@
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-11-29T21:18:03.746Z",
+  "updatedAt": "2026-11-30T02:45:36.953Z",
   "powerSource": "The Arizona Republic, Jeremy Cluff (Week 12, Nov 23)",
   "aiStorylines": true,
   "changes": [
+    {
+      "at": "2026-11-30T02:45:36.953Z",
+      "abbr": "NE",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Patriots have warmed up after a rough stretch."
+    },
+    {
+      "at": "2026-11-30T02:45:36.953Z",
+      "abbr": "NYJ",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Jets have warmed up after a rough stretch."
+    },
+    {
+      "at": "2026-11-30T02:45:36.953Z",
+      "abbr": "MIA",
+      "kind": "streak",
+      "weight": 3,
+      "text": "The Dolphins have lost 5 straight."
+    },
+    {
+      "at": "2026-11-30T02:45:36.953Z",
+      "abbr": "BAL",
+      "kind": "streak",
+      "weight": 3,
+      "text": "The Ravens have lost 7 straight."
+    },
+    {
+      "at": "2026-11-30T02:45:36.953Z",
+      "abbr": "WSH",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Commanders are now running hot."
+    },
+    {
+      "at": "2026-11-30T02:45:36.953Z",
+      "abbr": "WSH",
+      "kind": "streak",
+      "weight": 2,
+      "text": "The Commanders have won 3 straight."
+    },
     {
       "at": "2026-11-29T21:18:03.746Z",
       "abbr": "TEN",
@@ -335,76 +377,6 @@
       "kind": "lead",
       "weight": 5,
       "text": "The Panthers took over first place in the NFC South."
-    },
-    {
-      "at": "2026-11-09T00:59:44.113Z",
-      "abbr": "NE",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Patriots have cooled off."
-    },
-    {
-      "at": "2026-11-09T00:59:44.113Z",
-      "abbr": "IND",
-      "kind": "streak",
-      "weight": 3,
-      "text": "The Colts have lost 5 straight."
-    },
-    {
-      "at": "2026-11-09T00:59:44.113Z",
-      "abbr": "PHI",
-      "kind": "streak",
-      "weight": 3,
-      "text": "The Eagles have lost 7 straight."
-    },
-    {
-      "at": "2026-11-09T00:59:44.113Z",
-      "abbr": "DET",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Lions are now running hot."
-    },
-    {
-      "at": "2026-11-09T00:59:44.113Z",
-      "abbr": "CAR",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Panthers have gone cold."
-    },
-    {
-      "at": "2026-11-09T00:59:44.113Z",
-      "abbr": "CAR",
-      "kind": "streak",
-      "weight": 3,
-      "text": "The Panthers have lost 3 straight."
-    },
-    {
-      "at": "2026-11-09T00:59:44.113Z",
-      "abbr": "SEA",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Seahawks have warmed up after a rough stretch."
-    },
-    {
-      "at": "2026-11-09T00:59:44.113Z",
-      "abbr": "LAR",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Rams are now running hot."
-    },
-    {
-      "at": "2026-11-09T00:59:44.113Z",
-      "abbr": "DEN",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The Broncos have won 5 straight."
-    },
-    {
-      "at": "2026-11-09T00:59:44.113Z",
-      "abbr": "LAR",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The Rams have won 3 straight."
     }
   ],
   "recap": {
@@ -439,6 +411,43 @@
     "window": "this week",
     "games": [
       {
+        "id": "401873095",
+        "kickoff": "2026-12-06T18:00Z",
+        "network": "Fox",
+        "away": {
+          "abbr": "SF",
+          "name": "49ers",
+          "color": "#AA0000",
+          "rec": "10-1"
+        },
+        "home": {
+          "abbr": "NYG",
+          "name": "Giants",
+          "color": "#0B2265",
+          "rec": "7-3-1"
+        },
+        "score": 78,
+        "tier": "worth",
+        "reasons": [
+          "Top-8 vs top-8",
+          "Should be close",
+          "49ers have won 4 straight"
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nfl-sf-nyg-2026-12-06",
+          "slug": "nfl-sf-nyg-2026-12-06",
+          "marketSlug": "nfl-sf-nyg-2026-12-06",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.71,
+          "home": 0.29,
+          "volume": 15088,
+          "at": "2026-11-30T02:45:36.953Z"
+        }
+      },
+      {
         "id": "401873096",
         "kickoff": "2026-12-04T01:15Z",
         "network": "Prime Video",
@@ -469,47 +478,10 @@
             "away",
             "home"
           ],
-          "away": 0.54,
-          "home": 0.46,
-          "volume": 74042,
-          "at": "2026-11-29T21:18:03.746Z"
-        }
-      },
-      {
-        "id": "401873095",
-        "kickoff": "2026-12-06T18:00Z",
-        "network": "Fox",
-        "away": {
-          "abbr": "SF",
-          "name": "49ers",
-          "color": "#AA0000",
-          "rec": "9-1"
-        },
-        "home": {
-          "abbr": "NYG",
-          "name": "Giants",
-          "color": "#0B2265",
-          "rec": "7-3-1"
-        },
-        "score": 77,
-        "tier": "worth",
-        "reasons": [
-          "Top-8 vs top-8",
-          "Should be close",
-          "49ers have won 3 straight"
-        ],
-        "polymarket": {
-          "url": "https://polymarket.com/event/nfl-sf-nyg-2026-12-06",
-          "slug": "nfl-sf-nyg-2026-12-06",
-          "marketSlug": "nfl-sf-nyg-2026-12-06",
-          "sides": [
-            "away",
-            "home"
-          ],
-          "away": 0.695,
-          "home": 0.305,
-          "volume": 14798,
-          "at": "2026-11-29T21:18:03.746Z"
+          "away": 0.535,
+          "home": 0.465,
+          "volume": 74643,
+          "at": "2026-11-30T02:45:36.953Z"
         }
       },
       {
@@ -543,10 +515,10 @@
             "away",
             "home"
           ],
-          "away": 0.375,
-          "home": 0.625,
-          "volume": 19037,
-          "at": "2026-11-29T21:18:03.746Z"
+          "away": 0.36,
+          "home": 0.64,
+          "volume": 19198,
+          "at": "2026-11-30T02:45:36.953Z"
         }
       },
       {
@@ -574,27 +546,70 @@
         ]
       },
       {
-        "id": "401873091",
-        "kickoff": "2026-11-29T21:25Z",
-        "network": "Fox",
+        "id": "401873105",
+        "kickoff": "2026-12-06T21:25Z",
+        "network": "CBS",
         "away": {
-          "abbr": "SEA",
-          "name": "Seahawks",
-          "color": "#69BE28",
-          "rec": "6-4"
+          "abbr": "BUF",
+          "name": "Bills",
+          "color": "#00338D",
+          "rec": "10-1"
         },
         "home": {
-          "abbr": "SF",
-          "name": "49ers",
-          "color": "#AA0000",
-          "rec": "9-1"
+          "abbr": "NE",
+          "name": "Patriots",
+          "color": "#002244",
+          "rec": "6-5"
         },
-        "score": 72,
+        "score": 68,
         "tier": "worth",
         "reasons": [
-          "Two winning teams",
-          "49ers have won 3 straight",
-          "Both teams hot"
+          "Should be close",
+          "Bills have won 7 straight"
+        ]
+      },
+      {
+        "id": "401873106",
+        "kickoff": "2026-12-06T21:25Z",
+        "network": "CBS",
+        "away": {
+          "abbr": "CAR",
+          "name": "Panthers",
+          "color": "#0085CA",
+          "rec": "5-5"
+        },
+        "home": {
+          "abbr": "MIN",
+          "name": "Vikings",
+          "color": "#4F2683",
+          "rec": "8-3"
+        },
+        "score": 51,
+        "tier": "other",
+        "reasons": [
+          "Should be close"
+        ]
+      },
+      {
+        "id": "401873107",
+        "kickoff": "2026-12-07T01:20Z",
+        "network": "NBC",
+        "away": {
+          "abbr": "HOU",
+          "name": "Texans",
+          "color": "#03202F",
+          "rec": "5-6"
+        },
+        "home": {
+          "abbr": "PIT",
+          "name": "Steelers",
+          "color": "#FFB612",
+          "rec": "7-4"
+        },
+        "score": 49,
+        "tier": "other",
+        "reasons": [
+          "Projected coin flip"
         ]
       },
       {
@@ -620,6 +635,29 @@
         ]
       },
       {
+        "id": "401873102",
+        "kickoff": "2026-12-06T18:00Z",
+        "network": "CBS",
+        "away": {
+          "abbr": "WSH",
+          "name": "Commanders",
+          "color": "#5A1414",
+          "rec": "5-5-1"
+        },
+        "home": {
+          "abbr": "TEN",
+          "name": "Titans",
+          "color": "#4B92DB",
+          "rec": "1-10"
+        },
+        "score": 43,
+        "tier": "other",
+        "reasons": [
+          "Should be close",
+          "Commanders have won 3 straight"
+        ]
+      },
+      {
         "id": "401873086",
         "kickoff": "2026-11-30T01:20Z",
         "network": "NBC",
@@ -636,70 +674,6 @@
           "rec": "6-4"
         },
         "score": 42,
-        "tier": "other",
-        "reasons": [
-          "Should be close"
-        ]
-      },
-      {
-        "id": "401873098",
-        "kickoff": "2026-12-06T18:00Z",
-        "network": "CBS",
-        "away": {
-          "abbr": "DET",
-          "name": "Lions",
-          "color": "#0076B6",
-          "rec": "8-3"
-        },
-        "home": {
-          "abbr": "ATL",
-          "name": "Falcons",
-          "color": "#A71930",
-          "rec": "3-8"
-        },
-        "score": 41,
-        "tier": "other",
-        "reasons": []
-      },
-      {
-        "id": "401873099",
-        "kickoff": "2026-12-06T18:00Z",
-        "network": "Fox",
-        "away": {
-          "abbr": "GB",
-          "name": "Packers",
-          "color": "#203731",
-          "rec": "6-5"
-        },
-        "home": {
-          "abbr": "NO",
-          "name": "Saints",
-          "color": "#D3BC8D",
-          "rec": "3-8"
-        },
-        "score": 41,
-        "tier": "other",
-        "reasons": [
-          "Projected coin flip"
-        ]
-      },
-      {
-        "id": "401873093",
-        "kickoff": "2026-11-29T21:05Z",
-        "network": "CBS",
-        "away": {
-          "abbr": "NE",
-          "name": "Patriots",
-          "color": "#002244",
-          "rec": "5-5"
-        },
-        "home": {
-          "abbr": "LAC",
-          "name": "Chargers",
-          "color": "#0080C6",
-          "rec": "1-9"
-        },
-        "score": 32,
         "tier": "other",
         "reasons": [
           "Should be close"
@@ -771,30 +745,14 @@
               "city": "New England",
               "name": "Patriots",
               "color": "#002244",
-              "w": 5,
+              "w": 6,
               "l": 5,
               "t": 0,
-              "pf": 221,
-              "pa": 242,
+              "pf": 256,
+              "pa": 252,
               "rank": 17,
-              "heat": "Cold",
+              "heat": "Steady",
               "last3": [
-                {
-                  "week": 8,
-                  "result": "W",
-                  "for": 24,
-                  "against": 19,
-                  "opp": "MIA",
-                  "home": false
-                },
-                {
-                  "week": 9,
-                  "result": "L",
-                  "for": 27,
-                  "against": 45,
-                  "opp": "GB",
-                  "home": true
-                },
                 {
                   "week": 10,
                   "result": "L",
@@ -802,18 +760,30 @@
                   "against": 35,
                   "opp": "DET",
                   "home": false
+                },
+                {
+                  "week": 11,
+                  "result": "BYE"
+                },
+                {
+                  "week": 12,
+                  "result": "W",
+                  "for": 35,
+                  "against": 10,
+                  "opp": "LAC",
+                  "home": false
                 }
               ],
-              "story": "The Patriots have lost two straight, most recently 35-10 at DET, where QB Drake Maye was injured.",
+              "story": "The Patriots are 6-5 after a 35-10 win at LAC, with Tommy DeVito now at QB.",
               "player": {
-                "name": "Drake Maye",
-                "pos": "QB",
-                "line": "Injured at DET; threw for 321 yds and 2 TD vs CHI"
+                "name": "Rhamondre Stevenson",
+                "pos": "RB",
+                "line": "109 yds and 3 TDs on 18 carries vs LAC"
               },
               "next": {
-                "opp": "LAC",
-                "home": false,
-                "kickoff": "2026-11-29T21:05Z",
+                "opp": "BUF",
+                "home": true,
+                "kickoff": "2026-12-06T21:25Z",
                 "network": "CBS"
               }
             },
@@ -822,22 +792,14 @@
               "city": "New York",
               "name": "Jets",
               "color": "#125740",
-              "w": 3,
+              "w": 4,
               "l": 8,
               "t": 0,
-              "pf": 221,
-              "pa": 278,
+              "pf": 244,
+              "pa": 290,
               "rank": 26,
-              "heat": "Cool",
+              "heat": "Warm",
               "last3": [
-                {
-                  "week": 9,
-                  "result": "L",
-                  "for": 12,
-                  "against": 35,
-                  "opp": "KC",
-                  "home": false
-                },
                 {
                   "week": 10,
                   "result": "L",
@@ -853,18 +815,26 @@
                   "against": 24,
                   "opp": "LAC",
                   "home": false
+                },
+                {
+                  "week": 12,
+                  "result": "W",
+                  "for": 23,
+                  "against": 12,
+                  "opp": "MIA",
+                  "home": false
                 }
               ],
-              "story": "The Jets beat LAC 27-24 to snap a 5-game skid, but they are still 3-8.",
+              "story": "The Jets are 4-8 but have won 2 straight, beating MIA 23-12 for Aaron Glenn's first AFC East win.",
               "player": {
                 "name": "Geno Smith",
                 "pos": "QB",
-                "line": "17 of 21, 176 yds and 3 TD vs LAC"
+                "line": "243 yds and a TD vs MIA"
               },
               "next": {
-                "opp": "MIA",
-                "home": false,
-                "kickoff": "2026-11-29T18:00Z",
+                "opp": "DEN",
+                "home": true,
+                "kickoff": "2026-12-13T18:00Z",
                 "network": "CBS"
               }
             },
@@ -874,21 +844,13 @@
               "name": "Dolphins",
               "color": "#008E97",
               "w": 1,
-              "l": 9,
+              "l": 10,
               "t": 0,
-              "pf": 157,
-              "pa": 250,
+              "pf": 169,
+              "pa": 273,
               "rank": 32,
               "heat": "Cold",
               "last3": [
-                {
-                  "week": 9,
-                  "result": "L",
-                  "for": 9,
-                  "against": 19,
-                  "opp": "DET",
-                  "home": true
-                },
                 {
                   "week": 10,
                   "result": "L",
@@ -904,19 +866,27 @@
                   "against": 26,
                   "opp": "BUF",
                   "home": false
+                },
+                {
+                  "week": 12,
+                  "result": "L",
+                  "for": 12,
+                  "against": 23,
+                  "opp": "NYJ",
+                  "home": true
                 }
               ],
-              "story": "The Dolphins are 1-9 and have lost 4 straight, scoring a league-low 157 points.",
+              "story": "The Dolphins are 1-10 on a 5-game losing streak and have scored the fewest points in the NFL, 169.",
               "player": {
-                "name": "Caleb Douglas",
-                "pos": "WR",
-                "line": "3 catches, 71 yds vs IND in Wk 10"
+                "name": "Ollie Gordon II",
+                "pos": "RB",
+                "line": "65 yds on 16 carries vs NYJ"
               },
               "next": {
-                "opp": "NYJ",
-                "home": true,
-                "kickoff": "2026-11-29T18:00Z",
-                "network": "CBS"
+                "opp": "DEN",
+                "home": false,
+                "kickoff": "2026-12-06T21:05Z",
+                "network": "Fox"
               }
             }
           ]
@@ -1083,21 +1053,13 @@
               "name": "Ravens",
               "color": "#241773",
               "w": 4,
-              "l": 7,
+              "l": 8,
               "t": 0,
-              "pf": 242,
-              "pa": 294,
+              "pf": 265,
+              "pa": 320,
               "rank": 20,
               "heat": "Cold",
               "last3": [
-                {
-                  "week": 9,
-                  "result": "L",
-                  "for": 10,
-                  "against": 33,
-                  "opp": "JAX",
-                  "home": true
-                },
                 {
                   "week": 10,
                   "result": "L",
@@ -1113,19 +1075,27 @@
                   "against": 35,
                   "opp": "CAR",
                   "home": false
+                },
+                {
+                  "week": 12,
+                  "result": "L",
+                  "for": 23,
+                  "against": 26,
+                  "opp": "HOU",
+                  "home": false
                 }
               ],
-              "story": "The Ravens have lost six straight, the latest 35-33 at CAR, and sit 4-7 in the AFC North.",
+              "story": "The Ravens have lost 7 straight, the latest 26-23 at HOU in overtime, and sit 4-8 in last place in the AFC North.",
               "player": {
-                "name": "Jacoby Brissett",
-                "pos": "QB",
-                "line": "276 yds, 1 TD and 1 INT in the 35-33 loss at CAR"
+                "name": "Zay Flowers",
+                "pos": "WR",
+                "line": "5 REC, 110 yds and a TD vs HOU"
               },
               "next": {
-                "opp": "HOU",
-                "home": false,
-                "kickoff": "2026-11-29T18:00Z",
-                "network": "CBS"
+                "opp": "TB",
+                "home": true,
+                "kickoff": "2026-12-13T18:00Z",
+                "network": "Fox"
               }
             }
           ]
@@ -1189,22 +1159,14 @@
               "city": "Houston",
               "name": "Texans",
               "color": "#03202F",
-              "w": 4,
+              "w": 5,
               "l": 6,
               "t": 0,
-              "pf": 259,
-              "pa": 222,
+              "pf": 285,
+              "pa": 245,
               "rank": 19,
               "heat": "Warm",
               "last3": [
-                {
-                  "week": 9,
-                  "result": "W",
-                  "for": 44,
-                  "against": 22,
-                  "opp": "LAC",
-                  "home": false
-                },
                 {
                   "week": 10,
                   "result": "L",
@@ -1220,19 +1182,27 @@
                   "against": 3,
                   "opp": "IND",
                   "home": true
+                },
+                {
+                  "week": 12,
+                  "result": "W",
+                  "for": 26,
+                  "against": 23,
+                  "opp": "BAL",
+                  "home": true
                 }
               ],
-              "story": "The Texans are 4-6 but have a +37 point differential after beating IND 26-3 on Thursday night.",
+              "story": "The Texans are 5-6 but have won two straight, beating BAL 26-23, and sit at +40 in point differential.",
               "player": {
                 "name": "C.J. Stroud",
                 "pos": "QB",
-                "line": "3 TD vs IND, third straight game with 3+ TD passes"
+                "line": "346 yds and 2 TD vs BAL"
               },
               "next": {
-                "opp": "BAL",
-                "home": true,
-                "kickoff": "2026-11-29T18:00Z",
-                "network": "CBS"
+                "opp": "PIT",
+                "home": false,
+                "kickoff": "2026-12-07T01:20Z",
+                "network": "NBC"
               }
             },
             {
@@ -1497,21 +1467,13 @@
               "name": "Chargers",
               "color": "#0080C6",
               "w": 1,
-              "l": 9,
+              "l": 10,
               "t": 0,
-              "pf": 168,
-              "pa": 266,
+              "pf": 178,
+              "pa": 301,
               "rank": 30,
               "heat": "Cool",
               "last3": [
-                {
-                  "week": 9,
-                  "result": "L",
-                  "for": 22,
-                  "against": 44,
-                  "opp": "HOU",
-                  "home": true
-                },
                 {
                   "week": 10,
                   "result": "W",
@@ -1527,18 +1489,26 @@
                   "against": 27,
                   "opp": "NYJ",
                   "home": true
+                },
+                {
+                  "week": 12,
+                  "result": "L",
+                  "for": 10,
+                  "against": 35,
+                  "opp": "NE",
+                  "home": true
                 }
               ],
-              "story": "The Chargers are 1-9 after losing 27-24 to NYJ, one game after beating BAL 23-20.",
+              "story": "The Chargers are 1-10 after losing 35-10 to NE, with a -123 point differential.",
               "player": {
                 "name": "Omarion Hampton",
                 "pos": "RB",
                 "line": "14 carries for 89 yds vs NYJ"
               },
               "next": {
-                "opp": "NE",
-                "home": true,
-                "kickoff": "2026-11-29T21:05Z",
+                "opp": "TB",
+                "home": false,
+                "kickoff": "2026-12-06T18:00Z",
                 "network": "CBS"
               }
             }
@@ -1609,22 +1579,14 @@
               "city": "Washington",
               "name": "Commanders",
               "color": "#5A1414",
-              "w": 4,
+              "w": 5,
               "l": 5,
               "t": 1,
-              "pf": 218,
-              "pa": 243,
+              "pf": 245,
+              "pa": 260,
               "rank": 22,
-              "heat": "Warm",
+              "heat": "Hot",
               "last3": [
-                {
-                  "week": 9,
-                  "result": "L",
-                  "for": 13,
-                  "against": 20,
-                  "opp": "LAR",
-                  "home": true
-                },
                 {
                   "week": 10,
                   "result": "W",
@@ -1640,19 +1602,27 @@
                   "against": 20,
                   "opp": "CIN",
                   "home": true
+                },
+                {
+                  "week": 12,
+                  "result": "W",
+                  "for": 27,
+                  "against": 17,
+                  "opp": "ARI",
+                  "home": false
                 }
               ],
-              "story": "The Commanders are 4-5-1 and have won two straight, beating CIN 22-20 on a field goal as time expired.",
+              "story": "The Commanders have won three straight but are still 5-5-1 with a -15 point differential.",
               "player": {
                 "name": "Jayden Daniels",
                 "pos": "QB",
-                "line": "Led a 64-yard drive in 34 seconds to beat CIN"
+                "line": "21/30 for 160 yds in the Wk 12 win at ARI"
               },
               "next": {
-                "opp": "ARI",
+                "opp": "TEN",
                 "home": false,
-                "kickoff": "2026-11-29T21:25Z",
-                "network": "Fox"
+                "kickoff": "2026-12-06T18:00Z",
+                "network": "CBS"
               }
             },
             {
@@ -2165,22 +2135,14 @@
               "city": "San Francisco",
               "name": "49ers",
               "color": "#AA0000",
-              "w": 9,
+              "w": 10,
               "l": 1,
               "t": 0,
-              "pf": 316,
-              "pa": 206,
+              "pf": 336,
+              "pa": 223,
               "rank": 1,
               "heat": "Hot",
               "last3": [
-                {
-                  "week": 9,
-                  "result": "W",
-                  "for": 38,
-                  "against": 17,
-                  "opp": "LV",
-                  "home": true
-                },
                 {
                   "week": 10,
                   "result": "W",
@@ -2196,18 +2158,26 @@
                   "against": 10,
                   "opp": "MIN",
                   "home": true
+                },
+                {
+                  "week": 12,
+                  "result": "W",
+                  "for": 20,
+                  "against": 17,
+                  "opp": "SEA",
+                  "home": true
                 }
               ],
-              "story": "The 49ers are 9-1 on a three-game win streak after beating MIN 35-10 in Mexico City.",
+              "story": "The 49ers are 10-1 after beating SEA 20-17 from 14 down, with Mac Jones rallying them in his first start.",
               "player": {
                 "name": "Brock Purdy",
                 "pos": "QB",
-                "line": "21/26, 255 yds and 3 TD vs MIN"
+                "line": "21/26, 255 yds and 3 TD vs MIN in Wk 11"
               },
               "next": {
-                "opp": "SEA",
-                "home": true,
-                "kickoff": "2026-11-29T21:25Z",
+                "opp": "NYG",
+                "home": false,
+                "kickoff": "2026-12-06T18:00Z",
                 "network": "Fox"
               }
             },
@@ -2264,29 +2234,13 @@
               "name": "Seahawks",
               "color": "#69BE28",
               "w": 6,
-              "l": 4,
+              "l": 5,
               "t": 0,
-              "pf": 223,
-              "pa": 175,
+              "pf": 240,
+              "pa": 195,
               "rank": 11,
-              "heat": "Warm",
+              "heat": "Steady",
               "last3": [
-                {
-                  "week": 8,
-                  "result": "L",
-                  "for": 17,
-                  "against": 34,
-                  "opp": "CHI",
-                  "home": true
-                },
-                {
-                  "week": 9,
-                  "result": "W",
-                  "for": 17,
-                  "against": 3,
-                  "opp": "ARI",
-                  "home": true
-                },
                 {
                   "week": 10,
                   "result": "W",
@@ -2294,19 +2248,31 @@
                   "against": 13,
                   "opp": "LV",
                   "home": false
+                },
+                {
+                  "week": 11,
+                  "result": "BYE"
+                },
+                {
+                  "week": 12,
+                  "result": "L",
+                  "for": 17,
+                  "against": 20,
+                  "opp": "SF",
+                  "home": false
                 }
               ],
-              "story": "The Seahawks have won two straight, beating LV 21-13 last week, and now visit SF at 6-4.",
+              "story": "The Seahawks are 6-5 after losing 20-17 at SF, having led by 14 at halftime.",
               "player": {
                 "name": "Jaxon Smith-Njigba",
                 "pos": "WR",
-                "line": "171 yds and a TD vs LV, including a 71-yard score"
+                "line": "7 rec, 138 yds and a TD vs SF"
               },
               "next": {
-                "opp": "SF",
-                "home": false,
-                "kickoff": "2026-11-29T21:25Z",
-                "network": "Fox"
+                "opp": "DAL",
+                "home": true,
+                "kickoff": "2026-12-08T01:15Z",
+                "network": "ESPN"
               }
             },
             {
@@ -2315,21 +2281,13 @@
               "name": "Cardinals",
               "color": "#97233F",
               "w": 3,
-              "l": 8,
+              "l": 9,
               "t": 0,
-              "pf": 191,
-              "pa": 323,
+              "pf": 208,
+              "pa": 350,
               "rank": 29,
               "heat": "Cold",
               "last3": [
-                {
-                  "week": 9,
-                  "result": "L",
-                  "for": 3,
-                  "against": 17,
-                  "opp": "SEA",
-                  "home": false
-                },
                 {
                   "week": 10,
                   "result": "L",
@@ -2345,18 +2303,26 @@
                   "against": 34,
                   "opp": "KC",
                   "home": false
+                },
+                {
+                  "week": 12,
+                  "result": "L",
+                  "for": 17,
+                  "against": 27,
+                  "opp": "WSH",
+                  "home": true
                 }
               ],
-              "story": "The Cardinals are 3-8 and have lost three straight, the latest 34-7 at KC.",
+              "story": "The Cardinals are 3-9 on a 4-game skid, and their QB situation is week-to-week after Johnson's benching.",
               "player": {
                 "name": "Trey McBride",
                 "pos": "TE",
-                "line": "10 catches, 111 yds and a TD vs DEN"
+                "line": "6 rec, 67 yds and a TD vs WSH in Wk 12"
               },
               "next": {
-                "opp": "WSH",
+                "opp": "PHI",
                 "home": true,
-                "kickoff": "2026-11-29T21:25Z",
+                "kickoff": "2026-12-06T21:05Z",
                 "network": "Fox"
               }
             }

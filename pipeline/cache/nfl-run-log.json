@@ -1,13 +1,13 @@
 {
-  "at": "2026-11-29T21:18:03.746Z",
+  "at": "2026-11-30T02:45:36.953Z",
   "model": "claude-sonnet-5-5",
   "claudeStories": 32,
   "recap": "claude",
-  "newChanges": 4,
+  "newChanges": 6,
   "polymarket": [
-    "KC@LAR: 54-46 via slug (0h)",
-    "SF@NYG: 70-31 via slug (0h)",
-    "JAX@CHI: 38-63 via slug (0h)"
+    "SF@NYG: 71-29 via slug (0h)",
+    "KC@LAR: 54-47 via slug (0h)",
+    "JAX@CHI: 36-64 via slug (0h)"
   ],
   "issues": []
 }

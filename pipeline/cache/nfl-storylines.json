@@ -13,40 +13,40 @@
     }
   },
   "NE": {
-    "key": "401873053|401873093",
+    "key": "401873093|401873105",
     "result": {
       "abbr": "NE",
-      "story": "The Patriots have lost two straight, most recently 35-10 at DET, where QB Drake Maye was injured.",
+      "story": "The Patriots are 6-5 after a 35-10 win at LAC, with Tommy DeVito now at QB.",
       "player": {
-        "name": "Drake Maye",
-        "pos": "QB",
-        "line": "Injured at DET; threw for 321 yds and 2 TD vs CHI"
+        "name": "Rhamondre Stevenson",
+        "pos": "RB",
+        "line": "109 yds and 3 TDs on 18 carries vs LAC"
       },
       "source": "claude"
     }
   },
   "NYJ": {
-    "key": "401873074|401873089",
+    "key": "401873089|401873112",
     "result": {
       "abbr": "NYJ",
-      "story": "The Jets beat LAC 27-24 to snap a 5-game skid, but they are still 3-8.",
+      "story": "The Jets are 4-8 but have won 2 straight, beating MIA 23-12 for Aaron Glenn's first AFC East win.",
       "player": {
         "name": "Geno Smith",
         "pos": "QB",
-        "line": "17 of 21, 176 yds and 3 TD vs LAC"
+        "line": "243 yds and a TD vs MIA"
       },
       "source": "claude"
     }
   },
   "MIA": {
-    "key": "401873070|401873089",
+    "key": "401873089|401873103",
     "result": {
       "abbr": "MIA",
-      "story": "The Dolphins are 1-9 and have lost 4 straight, scoring a league-low 157 points.",
+      "story": "The Dolphins are 1-10 on a 5-game losing streak and have scored the fewest points in the NFL, 169.",
       "player": {
-        "name": "Caleb Douglas",
-        "pos": "WR",
-        "line": "3 catches, 71 yds vs IND in Wk 10"
+        "name": "Ollie Gordon II",
+        "pos": "RB",
+        "line": "65 yds on 16 carries vs NYJ"
       },
       "source": "claude"
     }
@@ -91,14 +91,14 @@
     }
   },
   "BAL": {
-    "key": "401873068|401873085",
+    "key": "401873085|401873116",
     "result": {
       "abbr": "BAL",
-      "story": "The Ravens have lost six straight, the latest 35-33 at CAR, and sit 4-7 in the AFC North.",
+      "story": "The Ravens have lost 7 straight, the latest 26-23 at HOU in overtime, and sit 4-8 in last place in the AFC North.",
       "player": {
-        "name": "Jacoby Brissett",
-        "pos": "QB",
-        "line": "276 yds, 1 TD and 1 INT in the 35-33 loss at CAR"
+        "name": "Zay Flowers",
+        "pos": "WR",
+        "line": "5 REC, 110 yds and a TD vs HOU"
       },
       "source": "claude"
     }
@@ -117,14 +117,14 @@
     }
   },
   "HOU": {
-    "key": "401873066|401873085",
+    "key": "401873085|401873107",
     "result": {
       "abbr": "HOU",
-      "story": "The Texans are 4-6 but have a +37 point differential after beating IND 26-3 on Thursday night.",
+      "story": "The Texans are 5-6 but have won two straight, beating BAL 26-23, and sit at +40 in point differential.",
       "player": {
         "name": "C.J. Stroud",
         "pos": "QB",
-        "line": "3 TD vs IND, third straight game with 3+ TD passes"
+        "line": "346 yds and 2 TD vs BAL"
       },
       "source": "claude"
     }
@@ -195,10 +195,10 @@
     }
   },
   "LAC": {
-    "key": "401873074|401873093",
+    "key": "401873093|401873101",
     "result": {
       "abbr": "LAC",
-      "story": "The Chargers are 1-9 after losing 27-24 to NYJ, one game after beating BAL 23-20.",
+      "story": "The Chargers are 1-10 after losing 35-10 to NE, with a -123 point differential.",
       "player": {
         "name": "Omarion Hampton",
         "pos": "RB",
@@ -234,14 +234,14 @@
     }
   },
   "WSH": {
-    "key": "401873078|401873092",
+    "key": "401873092|401873102",
     "result": {
       "abbr": "WSH",
-      "story": "The Commanders are 4-5-1 and have won two straight, beating CIN 22-20 on a field goal as time expired.",
+      "story": "The Commanders have won three straight but are still 5-5-1 with a -15 point differential.",
       "player": {
         "name": "Jayden Daniels",
         "pos": "QB",
-        "line": "Led a 64-yard drive in 34 seconds to beat CIN"
+        "line": "21/30 for 160 yds in the Wk 12 win at ARI"
       },
       "source": "claude"
     }
@@ -364,14 +364,14 @@
     }
   },
   "SF": {
-    "key": "401873077|401873091",
+    "key": "401873091|401873095",
     "result": {
       "abbr": "SF",
-      "story": "The 49ers are 9-1 on a three-game win streak after beating MIN 35-10 in Mexico City.",
+      "story": "The 49ers are 10-1 after beating SEA 20-17 from 14 down, with Mac Jones rallying them in his first start.",
       "player": {
         "name": "Brock Purdy",
         "pos": "QB",
-        "line": "21/26, 255 yds and 3 TD vs MIN"
+        "line": "21/26, 255 yds and 3 TD vs MIN in Wk 11"
       },
       "source": "claude"
     }
@@ -390,27 +390,27 @@
     }
   },
   "SEA": {
-    "key": "401873062|401873091",
+    "key": "401873091|401873108",
     "result": {
       "abbr": "SEA",
-      "story": "The Seahawks have won two straight, beating LV 21-13 last week, and now visit SF at 6-4.",
+      "story": "The Seahawks are 6-5 after losing 20-17 at SF, having led by 14 at halftime.",
       "player": {
         "name": "Jaxon Smith-Njigba",
         "pos": "WR",
-        "line": "171 yds and a TD vs LV, including a 71-yard score"
+        "line": "7 rec, 138 yds and a TD vs SF"
       },
       "source": "claude"
     }
   },
   "ARI": {
-    "key": "401873067|401873092",
+    "key": "401873092|401873104",
     "result": {
       "abbr": "ARI",
-      "story": "The Cardinals are 3-8 and have lost three straight, the latest 34-7 at KC.",
+      "story": "The Cardinals are 3-9 on a 4-game skid, and their QB situation is week-to-week after Johnson's benching.",
       "player": {
         "name": "Trey McBride",
         "pos": "TE",
-        "line": "10 catches, 111 yds and a TD vs DEN"
+        "line": "6 rec, 67 yds and a TD vs WSH in Wk 12"
       },
       "source": "claude"
     }

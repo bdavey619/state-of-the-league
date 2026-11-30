@@ -13,39 +13,39 @@
       "seed": 1
     },
     "NE": {
-      "w": 5,
+      "w": 6,
       "l": 5,
       "t": 0,
       "rank": 17,
-      "heat": "Cold",
+      "heat": "Steady",
       "place": 2,
       "division": "AFC East",
-      "streak": "L2",
-      "pct": 0.5,
+      "streak": "W1",
+      "pct": 0.5454545454545454,
       "seed": 8
     },
     "NYJ": {
-      "w": 3,
+      "w": 4,
       "l": 8,
       "t": 0,
       "rank": 26,
-      "heat": "Cool",
+      "heat": "Warm",
       "place": 3,
       "division": "AFC East",
-      "streak": "W1",
-      "pct": 0.2727272727272727,
-      "seed": 12
+      "streak": "W2",
+      "pct": 0.3333333333333333,
+      "seed": 11
     },
     "MIA": {
       "w": 1,
-      "l": 9,
+      "l": 10,
       "t": 0,
       "rank": 32,
       "heat": "Cold",
       "place": 4,
       "division": "AFC East",
-      "streak": "L4",
-      "pct": 0.1,
+      "streak": "L5",
+      "pct": 0.09090909090909091,
       "seed": 14
     },
     "CIN": {
@@ -86,15 +86,15 @@
     },
     "BAL": {
       "w": 4,
-      "l": 7,
+      "l": 8,
       "t": 0,
       "rank": 20,
       "heat": "Cold",
       "place": 4,
       "division": "AFC North",
-      "streak": "L6",
-      "pct": 0.36363636363636365,
-      "seed": 10
+      "streak": "L7",
+      "pct": 0.3333333333333333,
+      "seed": 12
     },
     "JAX": {
       "w": 8,
@@ -109,15 +109,15 @@
       "seed": 2
     },
     "HOU": {
-      "w": 4,
+      "w": 5,
       "l": 6,
       "t": 0,
       "rank": 19,
       "heat": "Warm",
       "place": 2,
       "division": "AFC South",
-      "streak": "W1",
-      "pct": 0.4,
+      "streak": "W2",
+      "pct": 0.45454545454545453,
       "seed": 9
     },
     "IND": {
@@ -142,7 +142,7 @@
       "division": "AFC South",
       "streak": "L5",
       "pct": 0.09090909090909091,
-      "seed": 16
+      "seed": 15
     },
     "KC": {
       "w": 8,
@@ -178,19 +178,19 @@
       "division": "AFC West",
       "streak": "L3",
       "pct": 0.36363636363636365,
-      "seed": 11
+      "seed": 10
     },
     "LAC": {
       "w": 1,
-      "l": 9,
+      "l": 10,
       "t": 0,
       "rank": 30,
       "heat": "Cool",
       "place": 4,
       "division": "AFC West",
-      "streak": "L1",
-      "pct": 0.1,
-      "seed": 15
+      "streak": "L2",
+      "pct": 0.09090909090909091,
+      "seed": 16
     },
     "NYG": {
       "w": 7,
@@ -205,15 +205,15 @@
       "seed": 5
     },
     "WSH": {
-      "w": 4,
+      "w": 5,
       "l": 5,
       "t": 1,
       "rank": 22,
-      "heat": "Warm",
+      "heat": "Hot",
       "place": 2,
       "division": "NFC East",
-      "streak": "W2",
-      "pct": 0.45,
+      "streak": "W3",
+      "pct": 0.5,
       "seed": 10
     },
     "DAL": {
@@ -337,15 +337,15 @@
       "seed": 15
     },
     "SF": {
-      "w": 9,
+      "w": 10,
       "l": 1,
       "t": 0,
       "rank": 1,
       "heat": "Hot",
       "place": 1,
       "division": "NFC West",
-      "streak": "W3",
-      "pct": 0.9,
+      "streak": "W4",
+      "pct": 0.9090909090909091,
       "seed": 1
     },
     "LAR": {
@@ -362,101 +362,31 @@
     },
     "SEA": {
       "w": 6,
-      "l": 4,
+      "l": 5,
       "t": 0,
       "rank": 11,
-      "heat": "Warm",
+      "heat": "Steady",
       "place": 3,
       "division": "NFC West",
-      "streak": "W2",
-      "pct": 0.6,
+      "streak": "L1",
+      "pct": 0.5454545454545454,
       "seed": 7
     },
     "ARI": {
       "w": 3,
-      "l": 8,
+      "l": 9,
       "t": 0,
       "rank": 29,
       "heat": "Cold",
       "place": 4,
       "division": "NFC West",
-      "streak": "L3",
-      "pct": 0.2727272727272727,
+      "streak": "L4",
+      "pct": 0.25,
       "seed": 16
     }
   },
   "powerSource": "The Arizona Republic, Jeremy Cluff (Week 12, Nov 23)",
   "events": [
-    {
-      "at": "2026-11-09T00:59:44.113Z",
-      "abbr": "NE",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Patriots have cooled off."
-    },
-    {
-      "at": "2026-11-09T00:59:44.113Z",
-      "abbr": "IND",
-      "kind": "streak",
-      "weight": 3,
-      "text": "The Colts have lost 5 straight."
-    },
-    {
-      "at": "2026-11-09T00:59:44.113Z",
-      "abbr": "DEN",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The Broncos have won 5 straight."
-    },
-    {
-      "at": "2026-11-09T00:59:44.113Z",
-      "abbr": "PHI",
-      "kind": "streak",
-      "weight": 3,
-      "text": "The Eagles have lost 7 straight."
-    },
-    {
-      "at": "2026-11-09T00:59:44.113Z",
-      "abbr": "DET",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Lions are now running hot."
-    },
-    {
-      "at": "2026-11-09T00:59:44.113Z",
-      "abbr": "CAR",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Panthers have gone cold."
-    },
-    {
-      "at": "2026-11-09T00:59:44.113Z",
-      "abbr": "CAR",
-      "kind": "streak",
-      "weight": 3,
-      "text": "The Panthers have lost 3 straight."
-    },
-    {
-      "at": "2026-11-09T00:59:44.113Z",
-      "abbr": "SEA",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Seahawks have warmed up after a rough stretch."
-    },
-    {
-      "at": "2026-11-09T00:59:44.113Z",
-      "abbr": "LAR",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Rams are now running hot."
-    },
-    {
-      "at": "2026-11-09T00:59:44.113Z",
-      "abbr": "LAR",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The Rams have won 3 straight."
-    },
     {
       "at": "2026-11-09T16:51:29.726Z",
       "abbr": "CAR",
@@ -778,6 +708,48 @@
       "kind": "streak",
       "weight": 3,
       "text": "The Saints have lost 3 straight."
+    },
+    {
+      "at": "2026-11-30T02:45:36.953Z",
+      "abbr": "NE",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Patriots have warmed up after a rough stretch."
+    },
+    {
+      "at": "2026-11-30T02:45:36.953Z",
+      "abbr": "NYJ",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Jets have warmed up after a rough stretch."
+    },
+    {
+      "at": "2026-11-30T02:45:36.953Z",
+      "abbr": "MIA",
+      "kind": "streak",
+      "weight": 3,
+      "text": "The Dolphins have lost 5 straight."
+    },
+    {
+      "at": "2026-11-30T02:45:36.953Z",
+      "abbr": "BAL",
+      "kind": "streak",
+      "weight": 3,
+      "text": "The Ravens have lost 7 straight."
+    },
+    {
+      "at": "2026-11-30T02:45:36.953Z",
+      "abbr": "WSH",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Commanders are now running hot."
+    },
+    {
+      "at": "2026-11-30T02:45:36.953Z",
+      "abbr": "WSH",
+      "kind": "streak",
+      "weight": 2,
+      "text": "The Commanders have won 3 straight."
     }
   ],
   "recap": {
