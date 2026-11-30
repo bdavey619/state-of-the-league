@@ -364,20 +364,6 @@
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "events": [
     {
-      "at": "2026-11-09T16:51:56.123Z",
-      "abbr": "BOS",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Celtics are now running hot."
-    },
-    {
-      "at": "2026-11-09T16:51:56.123Z",
-      "abbr": "LAL",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The Lakers have won 5 straight."
-    },
-    {
       "at": "2026-11-10T15:15:06.695Z",
       "abbr": "GS",
       "kind": "heat",

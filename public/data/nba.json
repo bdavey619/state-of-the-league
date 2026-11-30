@@ -10,7 +10,7 @@
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-11-30T13:25:54.878Z",
+  "updatedAt": "2026-11-30T19:43:50.233Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -370,20 +370,6 @@
       "kind": "heat",
       "weight": 3,
       "text": "The Warriors are now running hot."
-    },
-    {
-      "at": "2026-11-09T16:51:56.123Z",
-      "abbr": "BOS",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Celtics are now running hot."
-    },
-    {
-      "at": "2026-11-09T16:51:56.123Z",
-      "abbr": "LAL",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The Lakers have won 5 straight."
     }
   ],
   "recap": {
@@ -448,10 +434,10 @@
             "away",
             "home"
           ],
-          "away": 0.39,
-          "home": 0.61,
-          "volume": 541,
-          "at": "2026-11-30T13:25:54.878Z"
+          "away": 0.395,
+          "home": 0.605,
+          "volume": 2736,
+          "at": "2026-11-30T19:43:50.233Z"
         }
       },
       {
@@ -485,10 +471,10 @@
             "away",
             "home"
           ],
-          "away": 0.445,
-          "home": 0.555,
-          "volume": 933,
-          "at": "2026-11-30T13:25:54.878Z"
+          "away": 0.455,
+          "home": 0.545,
+          "volume": 3027,
+          "at": "2026-11-30T19:43:50.233Z"
         }
       },
       {
@@ -522,10 +508,10 @@
             "away",
             "home"
           ],
-          "away": 0.325,
-          "home": 0.675,
-          "volume": 75968,
-          "at": "2026-11-30T13:25:54.878Z"
+          "away": 0.335,
+          "home": 0.665,
+          "volume": 447202,
+          "at": "2026-11-30T19:43:50.233Z"
         }
       },
       {
