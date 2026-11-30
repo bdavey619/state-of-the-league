@@ -148,7 +148,7 @@
       "w": 9,
       "l": 10,
       "t": 0,
-      "rank": 18,
+      "rank": 19,
       "heat": "Warm",
       "place": 3,
       "division": "East Southeast",
@@ -181,16 +181,16 @@
       "seed": 14
     },
     "MIN": {
-      "w": 14,
+      "w": 15,
       "l": 6,
       "t": 0,
       "rank": 3,
       "heat": "Warm",
       "place": 1,
       "division": "West Northwest",
-      "streak": "L1",
-      "pct": 0.7,
-      "seed": 5
+      "streak": "W1",
+      "pct": 0.7142857142857143,
+      "seed": 4
     },
     "POR": {
       "w": 14,
@@ -253,22 +253,22 @@
       "seed": 2
     },
     "GS": {
-      "w": 10,
+      "w": 11,
       "l": 9,
       "t": 0,
-      "rank": 19,
+      "rank": 17,
       "heat": "Cool",
       "place": 2,
       "division": "West Pacific",
-      "streak": "L1",
-      "pct": 0.5263157894736842,
+      "streak": "W1",
+      "pct": 0.55,
       "seed": 9
     },
     "PHX": {
       "w": 9,
       "l": 10,
       "t": 0,
-      "rank": 17,
+      "rank": 18,
       "heat": "Steady",
       "place": 3,
       "division": "West Pacific",
@@ -278,26 +278,26 @@
     },
     "LAC": {
       "w": 4,
-      "l": 14,
+      "l": 15,
       "t": 0,
       "rank": 27,
-      "heat": "Cool",
+      "heat": "Cold",
       "place": 4,
       "division": "West Pacific",
-      "streak": "L6",
-      "pct": 0.2222222222222222,
+      "streak": "L7",
+      "pct": 0.21052631578947367,
       "seed": 13
     },
     "SAC": {
       "w": 2,
-      "l": 16,
+      "l": 17,
       "t": 0,
       "rank": 30,
       "heat": "Cold",
       "place": 5,
       "division": "West Pacific",
-      "streak": "L2",
-      "pct": 0.1111111111111111,
+      "streak": "L3",
+      "pct": 0.10526315789473684,
       "seed": 15
     },
     "SA": {
@@ -334,7 +334,7 @@
       "division": "West Southwest",
       "streak": "L1",
       "pct": 0.7142857142857143,
-      "seed": 4
+      "seed": 5
     },
     "DAL": {
       "w": 12,
@@ -719,33 +719,47 @@
       "kind": "heat",
       "weight": 3,
       "text": "The Heat are now running hot."
+    },
+    {
+      "at": "2026-11-30T13:25:54.878Z",
+      "abbr": "LAC",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Clippers have gone cold."
+    },
+    {
+      "at": "2026-11-30T13:25:54.878Z",
+      "abbr": "LAC",
+      "kind": "streak",
+      "weight": 3,
+      "text": "The Clippers have lost 7 straight."
     }
   ],
   "recap": {
-    "key": "wk-2026-11-23",
-    "label": "Week of Nov 23",
-    "at": "2026-11-23T13:29:15.829Z",
+    "key": "wk-2026-11-30",
+    "label": "Week of Nov 30",
+    "at": "2026-11-30T13:25:54.878Z",
     "bullets": [
       {
-        "text": "The Bucks are 1-16 after 13 straight losses, the league's deepest slide by a wide margin.",
-        "teams": [
-          "MIL"
-        ]
-      },
-      {
-        "text": "The Spurs, Lakers and 76ers are all 14-3, with the Spurs holding the NBA's best point margin at +11.9 per game.",
+        "text": "The Spurs lead the power rankings at 17-4 with the league's best scoring margin, and the Rockets are right behind at 15-5.",
         "teams": [
           "SA",
-          "LAL",
-          "PHI"
+          "HOU"
         ]
       },
       {
-        "text": "The Heat and 76ers are winning on thin margins, +20 and +50, while the Celtics are +155 but only 11-6 after four straight losses.",
+        "text": "The 76ers lead the East at 16-5 with only a +26 point differential, while the Celtics are 12-8 despite a +148 differential.",
         "teams": [
-          "MIA",
           "PHI",
           "BOS"
+        ]
+      },
+      {
+        "text": "The Clippers (4-15) and Hornets (4-14) have each lost 7 straight, while the Kings sit at 2-17.",
+        "teams": [
+          "LAC",
+          "CHA",
+          "SAC"
         ]
       }
     ],

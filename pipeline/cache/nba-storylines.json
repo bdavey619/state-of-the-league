@@ -221,14 +221,14 @@
     }
   },
   "MIN": {
-    "key": "401909331|401910060",
+    "key": "401910060|401910074",
     "result": {
       "abbr": "MIN",
-      "story": "The Timberwolves are 14-6 but lost 114-109 to MEM, and LaMelo Ball was ruled out with an ankle sprain.",
+      "story": "The Timberwolves are 15-6 and beat SAC 116-98 while LaMelo Ball missed a second straight game.",
       "player": {
         "name": "Ayo Dosunmu",
         "pos": "G",
-        "line": "27 pts and 8 ast vs MEM"
+        "line": "Season-high 34 pts, 6 reb and 6 ast vs SAC"
       },
       "source": "claude"
     }
@@ -273,14 +273,14 @@
     }
   },
   "GS": {
-    "key": "401909336|401910059",
+    "key": "401910059|401910075",
     "result": {
       "abbr": "GS",
-      "story": "The Warriors are 10-9 and lost 116-94 at POR, with Steph Curry ruled out for three more games.",
+      "story": "The Warriors are 11-9 despite a -15 point differential, and Stephen Curry is targeting a Dec. 7 return.",
       "player": {
         "name": "Yaxel Lendeborg",
         "pos": "F",
-        "line": "18.9 pts and 7.4 reb per game; 18 pts vs POR"
+        "line": "26 pts, 8 reb and 6 ast vs LAC"
       },
       "source": "claude"
     }
@@ -299,27 +299,27 @@
     }
   },
   "LAC": {
-    "key": "401909335|401910059",
+    "key": "401910059|401910073",
     "result": {
       "abbr": "LAC",
-      "story": "The Clippers are 4-14 and have lost six straight, most recently 105-104 to NO.",
+      "story": "The Clippers are 4-15 and have lost 7 straight, the latest 105-103 at GS on a buzzer-beater.",
       "player": {
         "name": "Darius Garland",
         "pos": "G",
-        "line": "20.6 pts per game; 19 pts and 9 ast vs NO"
+        "line": "20.1 pts and 6.6 ast per game; 8 ast vs GS"
       },
       "source": "claude"
     }
   },
   "SAC": {
-    "key": "401909324|401910060",
+    "key": "401910060|401910067",
     "result": {
       "abbr": "SAC",
-      "story": "The Kings are 2-16 with the NBA's worst point differential per game at -12.9, after a 129-110 loss at GS.",
+      "story": "The Kings are 2-17 with the NBA's worst scoring margin at -13.2 per game, after a 116-98 loss to MIN.",
       "player": {
         "name": "Darius Acuff Jr.",
         "pos": "G",
-        "line": "24.4 pts, 7.3 ast a game; 22 pts and 9 ast vs GS"
+        "line": "31 pts and 6 reb vs MIN; 24.8 pts per game"
       },
       "source": "claude"
     }

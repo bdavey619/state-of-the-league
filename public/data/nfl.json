@@ -10,7 +10,7 @@
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-11-30T02:45:36.953Z",
+  "updatedAt": "2026-11-30T13:25:31.650Z",
   "powerSource": "The Arizona Republic, Jeremy Cluff (Week 12, Nov 23)",
   "aiStorylines": true,
   "changes": [
@@ -441,10 +441,10 @@
             "away",
             "home"
           ],
-          "away": 0.71,
-          "home": 0.29,
-          "volume": 15088,
-          "at": "2026-11-30T02:45:36.953Z"
+          "away": 0.715,
+          "home": 0.285,
+          "volume": 19616,
+          "at": "2026-11-30T13:25:31.650Z"
         }
       },
       {
@@ -480,8 +480,8 @@
           ],
           "away": 0.535,
           "home": 0.465,
-          "volume": 74643,
-          "at": "2026-11-30T02:45:36.953Z"
+          "volume": 79913,
+          "at": "2026-11-30T13:25:31.650Z"
         }
       },
       {
@@ -515,35 +515,11 @@
             "away",
             "home"
           ],
-          "away": 0.36,
-          "home": 0.64,
-          "volume": 19198,
-          "at": "2026-11-30T02:45:36.953Z"
+          "away": 0.355,
+          "home": 0.645,
+          "volume": 23698,
+          "at": "2026-11-30T13:25:31.650Z"
         }
-      },
-      {
-        "id": "401873097",
-        "kickoff": "2026-12-06T18:00Z",
-        "network": "CBS",
-        "away": {
-          "abbr": "CIN",
-          "name": "Bengals",
-          "color": "#FB4F14",
-          "rec": "8-3"
-        },
-        "home": {
-          "abbr": "CLE",
-          "name": "Browns",
-          "color": "#FF3C00",
-          "rec": "6-4"
-        },
-        "score": 73,
-        "tier": "worth",
-        "reasons": [
-          "Two winning teams",
-          "AFC North lead on the line",
-          "Should be close"
-        ]
       },
       {
         "id": "401873105",
@@ -566,6 +542,29 @@
         "reasons": [
           "Should be close",
           "Bills have won 7 straight"
+        ]
+      },
+      {
+        "id": "401873097",
+        "kickoff": "2026-12-06T18:00Z",
+        "network": "CBS",
+        "away": {
+          "abbr": "CIN",
+          "name": "Bengals",
+          "color": "#FB4F14",
+          "rec": "8-3"
+        },
+        "home": {
+          "abbr": "CLE",
+          "name": "Browns",
+          "color": "#FF3C00",
+          "rec": "6-5"
+        },
+        "score": 61,
+        "tier": "other",
+        "reasons": [
+          "Two winning teams",
+          "Should be close"
         ]
       },
       {
@@ -658,26 +657,24 @@
         ]
       },
       {
-        "id": "401873086",
-        "kickoff": "2026-11-30T01:20Z",
-        "network": "NBC",
+        "id": "401873098",
+        "kickoff": "2026-12-06T18:00Z",
+        "network": "CBS",
         "away": {
-          "abbr": "LV",
-          "name": "Raiders",
-          "color": "#A5ACAF",
-          "rec": "4-7"
+          "abbr": "DET",
+          "name": "Lions",
+          "color": "#0076B6",
+          "rec": "8-3"
         },
         "home": {
-          "abbr": "CLE",
-          "name": "Browns",
-          "color": "#FF3C00",
-          "rec": "6-4"
+          "abbr": "ATL",
+          "name": "Falcons",
+          "color": "#A71930",
+          "rec": "3-8"
         },
-        "score": 42,
+        "score": 41,
         "tier": "other",
-        "reasons": [
-          "Should be close"
-        ]
+        "reasons": []
       }
     ]
   },
@@ -1002,29 +999,13 @@
               "name": "Browns",
               "color": "#FF3C00",
               "w": 6,
-              "l": 4,
+              "l": 5,
               "t": 0,
-              "pf": 188,
-              "pa": 220,
+              "pf": 201,
+              "pa": 236,
               "rank": 13,
-              "heat": "Cool",
+              "heat": "Steady",
               "last3": [
-                {
-                  "week": 8,
-                  "result": "L",
-                  "for": 6,
-                  "against": 27,
-                  "opp": "PIT",
-                  "home": false
-                },
-                {
-                  "week": 9,
-                  "result": "L",
-                  "for": 22,
-                  "against": 23,
-                  "opp": "NO",
-                  "home": false
-                },
                 {
                   "week": 10,
                   "result": "W",
@@ -1032,19 +1013,31 @@
                   "against": 24,
                   "opp": "HOU",
                   "home": true
+                },
+                {
+                  "week": 11,
+                  "result": "BYE"
+                },
+                {
+                  "week": 12,
+                  "result": "L",
+                  "for": 13,
+                  "against": 16,
+                  "opp": "LV",
+                  "home": true
                 }
               ],
-              "story": "The Browns are 6-4 despite being outscored by 32 points, and they beat HOU 27-24 in Week 10.",
+              "story": "The Browns lost 16-13 to LV, and QB Deshaun Watson suffered a knee injury the team calls significant.",
               "player": {
                 "name": "Deshaun Watson",
                 "pos": "QB",
-                "line": "312 yds and the winning drive vs HOU"
+                "line": "270 yds and a TD vs LV before a knee injury"
               },
               "next": {
-                "opp": "LV",
+                "opp": "CIN",
                 "home": true,
-                "kickoff": "2026-11-30T01:20Z",
-                "network": "NBC"
+                "kickoff": "2026-12-06T18:00Z",
+                "network": "CBS"
               }
             },
             {
@@ -1415,22 +1408,14 @@
               "city": "Las Vegas",
               "name": "Raiders",
               "color": "#A5ACAF",
-              "w": 4,
+              "w": 5,
               "l": 7,
               "t": 0,
-              "pf": 275,
-              "pa": 327,
+              "pf": 291,
+              "pa": 340,
               "rank": 21,
-              "heat": "Cold",
+              "heat": "Cool",
               "last3": [
-                {
-                  "week": 9,
-                  "result": "L",
-                  "for": 17,
-                  "against": 38,
-                  "opp": "SF",
-                  "home": false
-                },
                 {
                   "week": 10,
                   "result": "L",
@@ -1446,19 +1431,27 @@
                   "against": 38,
                   "opp": "DEN",
                   "home": false
+                },
+                {
+                  "week": 12,
+                  "result": "W",
+                  "for": 16,
+                  "against": 13,
+                  "opp": "CLE",
+                  "home": false
                 }
               ],
-              "story": "The Raiders have lost three straight, the latest 38-24 at DEN, and have allowed a league-high 327 points.",
+              "story": "The Raiders beat CLE 16-13 as rookie QB Fernando Mendoza earned his first win as a starter.",
               "player": {
                 "name": "Fernando Mendoza",
                 "pos": "QB",
-                "line": "267 yds, 3 TD and an INT vs DEN"
+                "line": "First career win as a starter, at CLE in Wk 12"
               },
               "next": {
-                "opp": "CLE",
-                "home": false,
-                "kickoff": "2026-11-30T01:20Z",
-                "network": "NBC"
+                "opp": "LAC",
+                "home": true,
+                "kickoff": "2026-12-13T21:05Z",
+                "network": "CBS"
               }
             },
             {

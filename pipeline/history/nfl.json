@@ -22,7 +22,7 @@
       "division": "AFC East",
       "streak": "W1",
       "pct": 0.5454545454545454,
-      "seed": 8
+      "seed": 7
     },
     "NYJ": {
       "w": 4,
@@ -74,15 +74,15 @@
     },
     "CLE": {
       "w": 6,
-      "l": 4,
+      "l": 5,
       "t": 0,
       "rank": 13,
-      "heat": "Cool",
+      "heat": "Steady",
       "place": 3,
       "division": "AFC North",
-      "streak": "W1",
-      "pct": 0.6,
-      "seed": 7
+      "streak": "L1",
+      "pct": 0.5454545454545454,
+      "seed": 8
     },
     "BAL": {
       "w": 4,
@@ -169,15 +169,15 @@
       "seed": 5
     },
     "LV": {
-      "w": 4,
+      "w": 5,
       "l": 7,
       "t": 0,
       "rank": 21,
-      "heat": "Cold",
+      "heat": "Cool",
       "place": 3,
       "division": "AFC West",
-      "streak": "L3",
-      "pct": 0.36363636363636365,
+      "streak": "W1",
+      "pct": 0.4166666666666667,
       "seed": 10
     },
     "LAC": {

@@ -78,14 +78,14 @@
     }
   },
   "CLE": {
-    "key": "401873056|401873086",
+    "key": "401873086|401873097",
     "result": {
       "abbr": "CLE",
-      "story": "The Browns are 6-4 despite being outscored by 32 points, and they beat HOU 27-24 in Week 10.",
+      "story": "The Browns lost 16-13 to LV, and QB Deshaun Watson suffered a knee injury the team calls significant.",
       "player": {
         "name": "Deshaun Watson",
         "pos": "QB",
-        "line": "312 yds and the winning drive vs HOU"
+        "line": "270 yds and a TD vs LV before a knee injury"
       },
       "source": "claude"
     }
@@ -182,14 +182,14 @@
     }
   },
   "LV": {
-    "key": "401873075|401873086",
+    "key": "401873086|401873118",
     "result": {
       "abbr": "LV",
-      "story": "The Raiders have lost three straight, the latest 38-24 at DEN, and have allowed a league-high 327 points.",
+      "story": "The Raiders beat CLE 16-13 as rookie QB Fernando Mendoza earned his first win as a starter.",
       "player": {
         "name": "Fernando Mendoza",
         "pos": "QB",
-        "line": "267 yds, 3 TD and an INT vs DEN"
+        "line": "First career win as a starter, at CLE in Wk 12"
       },
       "source": "claude"
     }
