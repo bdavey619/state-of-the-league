@@ -1,10 +1,10 @@
 {
-  "week": 12,
-  "source": "The Arizona Republic, Jeremy Cluff (Week 12, Nov 23)",
+  "week": 13,
+  "source": "ESPN NFL Nation (Week 13, Dec 1)",
   "ranks": {
-    "SF": 1, "BUF": 2, "DEN": 3, "CHI": 4, "KC": 5, "CIN": 6, "DET": 7, "NYG": 8,
-    "JAX": 9, "MIN": 10, "SEA": 11, "LAR": 12, "CLE": 13, "GB": 14, "PIT": 15, "CAR": 16,
-    "NE": 17, "DAL": 18, "HOU": 19, "BAL": 20, "LV": 21, "WSH": 22, "TB": 23, "ATL": 24,
-    "NO": 25, "NYJ": 26, "PHI": 27, "IND": 28, "ARI": 29, "LAC": 30, "TEN": 31, "MIA": 32
+    "SF": 1, "BUF": 2, "CHI": 3, "KC": 4, "DET": 5, "JAX": 6, "MIN": 7, "CIN": 8,
+    "DEN": 9, "LAR": 10, "SEA": 11, "GB": 12, "NYG": 13, "PIT": 14, "HOU": 15, "CAR": 16,
+    "CLE": 17, "WSH": 18, "NE": 19, "DAL": 20, "LV": 21, "TB": 22, "PHI": 23, "ATL": 24,
+    "NYJ": 25, "BAL": 26, "NO": 27, "ARI": 28, "IND": 29, "MIA": 30, "LAC": 31, "TEN": 32
   }
 }
