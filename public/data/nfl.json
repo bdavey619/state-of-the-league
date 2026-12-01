@@ -2,18 +2,46 @@
   "league": "NFL",
   "season": 2026,
   "seasonLabel": "2026",
-  "week": 12,
-  "badge": "WK 12",
-  "kicker": "Week 12 · through Sun, Nov 29",
-  "throughLabel": "through Sun, Nov 29",
+  "week": 13,
+  "badge": "WK 13",
+  "kicker": "Week 13 · through Mon, Nov 30",
+  "throughLabel": "through Mon, Nov 30",
   "formNote": "Hot/cold reads each team's last three weeks, weighting the latest game most and factoring in margin.",
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-12-01T03:51:45.437Z",
-  "powerSource": "The Arizona Republic, Jeremy Cluff (Week 12, Nov 23)",
+  "updatedAt": "2026-12-01T09:58:48.468Z",
+  "powerSource": "computed from point differential (45%), record (35%) and recent form (20%)",
   "aiStorylines": true,
   "changes": [
+    {
+      "at": "2026-12-01T09:58:48.468Z",
+      "abbr": "CAR",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Panthers are now running hot."
+    },
+    {
+      "at": "2026-12-01T09:58:48.468Z",
+      "abbr": "TB",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Buccaneers have gone cold."
+    },
+    {
+      "at": "2026-12-01T09:58:48.468Z",
+      "abbr": "TB",
+      "kind": "streak",
+      "weight": 3,
+      "text": "The Buccaneers have lost 3 straight."
+    },
+    {
+      "at": "2026-12-01T09:58:48.468Z",
+      "abbr": "CAR",
+      "kind": "streak",
+      "weight": 2,
+      "text": "The Panthers have won 3 straight."
+    },
     {
       "at": "2026-11-30T02:45:36.953Z",
       "abbr": "NE",
@@ -373,29 +401,29 @@
     }
   ],
   "recap": {
-    "label": "Week 11 recap",
-    "at": "2026-11-27T13:25:19.225Z",
+    "label": "Week 12 recap",
+    "at": "2026-12-01T09:58:48.468Z",
     "bullets": [
       {
-        "text": "The Bears took over first place in the NFC North at 9-2, pushing the Lions down to second at 8-3.",
+        "text": "The Bears lead the NFC North at 9-2, with the Lions and Vikings both 8-3 and still close behind.",
         "teams": [
           "CHI",
-          "DET"
+          "DET",
+          "MIN"
         ]
       },
       {
-        "text": "Records and margins disagree: the Browns are 6-4 while being outscored, and the Texans (4-6) and Cowboys (5-7) are both in the plus.",
-        "teams": [
-          "CLE",
-          "HOU",
-          "DAL"
-        ]
-      },
-      {
-        "text": "The Ravens have lost six straight and sit 4-7 in the AFC North, a collapse that leaves them well behind the 7-3 Bengals.",
+        "text": "The Ravens have lost seven straight and sit 4-8, last in an AFC North led by the 8-3 Bengals.",
         "teams": [
           "BAL",
           "CIN"
+        ]
+      },
+      {
+        "text": "The Broncos are 8-3 on only a +4 point differential, while the Cowboys are 5-7 despite a +24 mark.",
+        "teams": [
+          "DEN",
+          "DAL"
         ]
       }
     ]
@@ -403,43 +431,6 @@
   "mustWatch": {
     "window": "this week",
     "games": [
-      {
-        "id": "401873095",
-        "kickoff": "2026-12-06T18:00Z",
-        "network": "Fox",
-        "away": {
-          "abbr": "SF",
-          "name": "49ers",
-          "color": "#AA0000",
-          "rec": "10-1"
-        },
-        "home": {
-          "abbr": "NYG",
-          "name": "Giants",
-          "color": "#0B2265",
-          "rec": "7-3-1"
-        },
-        "score": 78,
-        "tier": "worth",
-        "reasons": [
-          "Top-8 vs top-8",
-          "Should be close",
-          "49ers have won 4 straight"
-        ],
-        "polymarket": {
-          "url": "https://polymarket.com/event/nfl-sf-nyg-2026-12-06",
-          "slug": "nfl-sf-nyg-2026-12-06",
-          "marketSlug": "nfl-sf-nyg-2026-12-06",
-          "sides": [
-            "away",
-            "home"
-          ],
-          "away": 0.705,
-          "home": 0.295,
-          "volume": 27826,
-          "at": "2026-12-01T03:51:45.437Z"
-        }
-      },
       {
         "id": "401873096",
         "kickoff": "2026-12-04T01:15Z",
@@ -456,10 +447,10 @@
           "color": "#003594",
           "rec": "7-4"
         },
-        "score": 77,
-        "tier": "worth",
+        "score": 82,
+        "tier": "must",
         "reasons": [
-          "Two winning teams",
+          "Top-8 vs top-8",
           "Projected coin flip",
           "Rams have won 5 straight"
         ],
@@ -473,8 +464,8 @@
           ],
           "away": 0.555,
           "home": 0.445,
-          "volume": 83412,
-          "at": "2026-12-01T03:51:45.437Z"
+          "volume": 87297,
+          "at": "2026-12-01T09:58:48.468Z"
         }
       },
       {
@@ -493,10 +484,10 @@
           "color": "#0B162A",
           "rec": "9-2"
         },
-        "score": 76,
-        "tier": "worth",
+        "score": 80,
+        "tier": "must",
         "reasons": [
-          "Two winning teams",
+          "Top-8 vs top-8",
           "Projected coin flip",
           "Bears have won 6 straight"
         ],
@@ -508,11 +499,72 @@
             "away",
             "home"
           ],
-          "away": 0.365,
-          "home": 0.635,
-          "volume": 27340,
-          "at": "2026-12-01T03:51:45.437Z"
+          "away": 0.375,
+          "home": 0.625,
+          "volume": 40410,
+          "at": "2026-12-01T09:58:48.468Z"
         }
+      },
+      {
+        "id": "401873095",
+        "kickoff": "2026-12-06T18:00Z",
+        "network": "Fox",
+        "away": {
+          "abbr": "SF",
+          "name": "49ers",
+          "color": "#AA0000",
+          "rec": "10-1"
+        },
+        "home": {
+          "abbr": "NYG",
+          "name": "Giants",
+          "color": "#0B2265",
+          "rec": "7-3-1"
+        },
+        "score": 76,
+        "tier": "worth",
+        "reasons": [
+          "Two winning teams",
+          "Should be close",
+          "49ers have won 4 straight"
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nfl-sf-nyg-2026-12-06",
+          "slug": "nfl-sf-nyg-2026-12-06",
+          "marketSlug": "nfl-sf-nyg-2026-12-06",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.705,
+          "home": 0.295,
+          "volume": 31218,
+          "at": "2026-12-01T09:58:48.468Z"
+        }
+      },
+      {
+        "id": "401873106",
+        "kickoff": "2026-12-06T21:25Z",
+        "network": "CBS",
+        "away": {
+          "abbr": "CAR",
+          "name": "Panthers",
+          "color": "#0085CA",
+          "rec": "6-5"
+        },
+        "home": {
+          "abbr": "MIN",
+          "name": "Vikings",
+          "color": "#4F2683",
+          "rec": "8-3"
+        },
+        "score": 69,
+        "tier": "worth",
+        "reasons": [
+          "Two winning teams",
+          "Should be close",
+          "Panthers have won 3 straight"
+        ]
       },
       {
         "id": "401873105",
@@ -530,56 +582,12 @@
           "color": "#002244",
           "rec": "6-5"
         },
-        "score": 68,
+        "score": 69,
         "tier": "worth",
         "reasons": [
+          "Two winning teams",
           "Should be close",
           "Bills have won 7 straight"
-        ]
-      },
-      {
-        "id": "401873097",
-        "kickoff": "2026-12-06T18:00Z",
-        "network": "CBS",
-        "away": {
-          "abbr": "CIN",
-          "name": "Bengals",
-          "color": "#FB4F14",
-          "rec": "8-3"
-        },
-        "home": {
-          "abbr": "CLE",
-          "name": "Browns",
-          "color": "#FF3C00",
-          "rec": "6-5"
-        },
-        "score": 61,
-        "tier": "other",
-        "reasons": [
-          "Two winning teams",
-          "Should be close"
-        ]
-      },
-      {
-        "id": "401873106",
-        "kickoff": "2026-12-06T21:25Z",
-        "network": "CBS",
-        "away": {
-          "abbr": "CAR",
-          "name": "Panthers",
-          "color": "#0085CA",
-          "rec": "5-5"
-        },
-        "home": {
-          "abbr": "MIN",
-          "name": "Vikings",
-          "color": "#4F2683",
-          "rec": "8-3"
-        },
-        "score": 51,
-        "tier": "other",
-        "reasons": [
-          "Should be close"
         ]
       },
       {
@@ -598,10 +606,32 @@
           "color": "#FFB612",
           "rec": "7-4"
         },
-        "score": 49,
+        "score": 57,
         "tier": "other",
         "reasons": [
           "Projected coin flip"
+        ]
+      },
+      {
+        "id": "401873097",
+        "kickoff": "2026-12-06T18:00Z",
+        "network": "CBS",
+        "away": {
+          "abbr": "CIN",
+          "name": "Bengals",
+          "color": "#FB4F14",
+          "rec": "8-3"
+        },
+        "home": {
+          "abbr": "CLE",
+          "name": "Browns",
+          "color": "#FF3C00",
+          "rec": "6-5"
+        },
+        "score": 56,
+        "tier": "other",
+        "reasons": [
+          "Should be close"
         ]
       },
       {
@@ -620,29 +650,7 @@
           "color": "#69BE28",
           "rec": "6-5"
         },
-        "score": 49,
-        "tier": "other",
-        "reasons": [
-          "Should be close"
-        ]
-      },
-      {
-        "id": "401873094",
-        "kickoff": "2026-12-01T01:15Z",
-        "network": "ESPN",
-        "away": {
-          "abbr": "CAR",
-          "name": "Panthers",
-          "color": "#0085CA",
-          "rec": "5-5"
-        },
-        "home": {
-          "abbr": "TB",
-          "name": "Buccaneers",
-          "color": "#D50A0A",
-          "rec": "3-7"
-        },
-        "score": 48,
+        "score": 47,
         "tier": "other",
         "reasons": [
           "Should be close"
@@ -664,12 +672,32 @@
           "color": "#4B92DB",
           "rec": "1-10"
         },
-        "score": 43,
+        "score": 45,
         "tier": "other",
         "reasons": [
           "Should be close",
           "Commanders have won 3 straight"
         ]
+      },
+      {
+        "id": "401873098",
+        "kickoff": "2026-12-06T18:00Z",
+        "network": "CBS",
+        "away": {
+          "abbr": "DET",
+          "name": "Lions",
+          "color": "#0076B6",
+          "rec": "8-3"
+        },
+        "home": {
+          "abbr": "ATL",
+          "name": "Falcons",
+          "color": "#A71930",
+          "rec": "3-8"
+        },
+        "score": 38,
+        "tier": "other",
+        "reasons": []
       }
     ]
   },
@@ -742,7 +770,7 @@
               "t": 0,
               "pf": 256,
               "pa": 252,
-              "rank": 17,
+              "rank": 16,
               "heat": "Steady",
               "last3": [
                 {
@@ -789,7 +817,7 @@
               "t": 0,
               "pf": 244,
               "pa": 290,
-              "rank": 26,
+              "rank": 21,
               "heat": "Warm",
               "last3": [
                 {
@@ -840,7 +868,7 @@
               "t": 0,
               "pf": 169,
               "pa": 273,
-              "rank": 32,
+              "rank": 30,
               "heat": "Cold",
               "last3": [
                 {
@@ -947,7 +975,7 @@
               "t": 0,
               "pf": 241,
               "pa": 206,
-              "rank": 15,
+              "rank": 11,
               "heat": "Steady",
               "last3": [
                 {
@@ -998,7 +1026,7 @@
               "t": 0,
               "pf": 201,
               "pa": 236,
-              "rank": 13,
+              "rank": 19,
               "heat": "Steady",
               "last3": [
                 {
@@ -1045,7 +1073,7 @@
               "t": 0,
               "pf": 265,
               "pa": 320,
-              "rank": 20,
+              "rank": 25,
               "heat": "Cold",
               "last3": [
                 {
@@ -1101,7 +1129,7 @@
               "t": 0,
               "pf": 324,
               "pa": 187,
-              "rank": 9,
+              "rank": 3,
               "heat": "Warm",
               "last3": [
                 {
@@ -1152,7 +1180,7 @@
               "t": 0,
               "pf": 285,
               "pa": 245,
-              "rank": 19,
+              "rank": 13,
               "heat": "Warm",
               "last3": [
                 {
@@ -1254,7 +1282,7 @@
               "t": 0,
               "pf": 217,
               "pa": 327,
-              "rank": 31,
+              "rank": 32,
               "heat": "Cold",
               "last3": [
                 {
@@ -1310,7 +1338,7 @@
               "t": 0,
               "pf": 281,
               "pa": 176,
-              "rank": 5,
+              "rank": 4,
               "heat": "Warm",
               "last3": [
                 {
@@ -1361,7 +1389,7 @@
               "t": 0,
               "pf": 241,
               "pa": 237,
-              "rank": 3,
+              "rank": 15,
               "heat": "Steady",
               "last3": [
                 {
@@ -1408,7 +1436,7 @@
               "t": 0,
               "pf": 291,
               "pa": 340,
-              "rank": 21,
+              "rank": 23,
               "heat": "Cool",
               "last3": [
                 {
@@ -1459,7 +1487,7 @@
               "t": 0,
               "pf": 178,
               "pa": 301,
-              "rank": 30,
+              "rank": 31,
               "heat": "Cool",
               "last3": [
                 {
@@ -1521,7 +1549,7 @@
               "t": 1,
               "pf": 260,
               "pa": 244,
-              "rank": 8,
+              "rank": 10,
               "heat": "Warm",
               "last3": [
                 {
@@ -1572,7 +1600,7 @@
               "t": 1,
               "pf": 245,
               "pa": 260,
-              "rank": 22,
+              "rank": 17,
               "heat": "Hot",
               "last3": [
                 {
@@ -1674,7 +1702,7 @@
               "t": 0,
               "pf": 206,
               "pa": 275,
-              "rank": 27,
+              "rank": 22,
               "heat": "Warm",
               "last3": [
                 {
@@ -1726,7 +1754,7 @@
               "t": 0,
               "pf": 301,
               "pa": 232,
-              "rank": 4,
+              "rank": 5,
               "heat": "Warm",
               "last3": [
                 {
@@ -1773,7 +1801,7 @@
               "t": 0,
               "pf": 323,
               "pa": 259,
-              "rank": 7,
+              "rank": 8,
               "heat": "Warm",
               "last3": [
                 {
@@ -1824,7 +1852,7 @@
               "t": 0,
               "pf": 214,
               "pa": 175,
-              "rank": 10,
+              "rank": 9,
               "heat": "Warm",
               "last3": [
                 {
@@ -1875,7 +1903,7 @@
               "t": 0,
               "pf": 239,
               "pa": 247,
-              "rank": 14,
+              "rank": 20,
               "heat": "Cold",
               "last3": [
                 {
@@ -1922,22 +1950,14 @@
               "city": "Carolina",
               "name": "Panthers",
               "color": "#0085CA",
-              "w": 5,
+              "w": 6,
               "l": 5,
               "t": 0,
-              "pf": 254,
-              "pa": 269,
-              "rank": 16,
-              "heat": "Warm",
+              "pf": 292,
+              "pa": 289,
+              "rank": 12,
+              "heat": "Hot",
               "last3": [
-                {
-                  "week": 9,
-                  "result": "L",
-                  "for": 21,
-                  "against": 26,
-                  "opp": "DEN",
-                  "home": true
-                },
                 {
                   "week": 10,
                   "result": "W",
@@ -1953,19 +1973,27 @@
                   "against": 33,
                   "opp": "BAL",
                   "home": true
+                },
+                {
+                  "week": 12,
+                  "result": "W",
+                  "for": 38,
+                  "against": 20,
+                  "opp": "TB",
+                  "home": false
                 }
               ],
-              "story": "The Panthers are 5-5 and atop the NFC South after beating BAL 35-33 for their second straight win.",
+              "story": "The Panthers have won three straight, the latest 38-20 at TB, and lead the NFC South at 6-5.",
               "player": {
                 "name": "Chuba Hubbard",
                 "pos": "RB",
-                "line": "120 yds and 2 TD vs BAL"
+                "line": "198 yds and 3 TD at TB"
               },
               "next": {
-                "opp": "TB",
+                "opp": "MIN",
                 "home": false,
-                "kickoff": "2026-12-01T01:15Z",
-                "network": "ESPN"
+                "kickoff": "2026-12-06T21:25Z",
+                "network": "CBS"
               }
             },
             {
@@ -1974,21 +2002,13 @@
               "name": "Buccaneers",
               "color": "#D50A0A",
               "w": 3,
-              "l": 7,
+              "l": 8,
               "t": 0,
-              "pf": 223,
-              "pa": 209,
-              "rank": 23,
-              "heat": "Cool",
+              "pf": 243,
+              "pa": 247,
+              "rank": 24,
+              "heat": "Cold",
               "last3": [
-                {
-                  "week": 9,
-                  "result": "L",
-                  "for": 24,
-                  "against": 27,
-                  "opp": "CHI",
-                  "home": false
-                },
                 {
                   "week": 10,
                   "result": "BYE"
@@ -2000,19 +2020,27 @@
                   "against": 31,
                   "opp": "DET",
                   "home": false
+                },
+                {
+                  "week": 12,
+                  "result": "L",
+                  "for": 20,
+                  "against": 38,
+                  "opp": "CAR",
+                  "home": true
                 }
               ],
-              "story": "The Buccaneers are 3-7 despite a +14 point differential, and lost 31-21 at DET last time out.",
+              "story": "The Buccaneers have lost three straight, the latest 38-20 to CAR, and are 3-8 with a -4 point differential.",
               "player": {
-                "name": "Bucky Irving",
-                "pos": "RB",
-                "line": "97 yds and 2 TD vs CHI in Wk 9"
+                "name": "Baker Mayfield",
+                "pos": "QB",
+                "line": "323 yds, 1 TD and 2 INT in the loss to CAR"
               },
               "next": {
-                "opp": "CAR",
+                "opp": "LAC",
                 "home": true,
-                "kickoff": "2026-12-01T01:15Z",
-                "network": "ESPN"
+                "kickoff": "2026-12-06T18:00Z",
+                "network": "CBS"
               }
             },
             {
@@ -2025,7 +2053,7 @@
               "t": 0,
               "pf": 224,
               "pa": 276,
-              "rank": 25,
+              "rank": 26,
               "heat": "Cold",
               "last3": [
                 {
@@ -2076,7 +2104,7 @@
               "t": 0,
               "pf": 215,
               "pa": 286,
-              "rank": 24,
+              "rank": 27,
               "heat": "Cold",
               "last3": [
                 {
@@ -2179,7 +2207,7 @@
               "t": 0,
               "pf": 274,
               "pa": 200,
-              "rank": 12,
+              "rank": 7,
               "heat": "Hot",
               "last3": [
                 {
@@ -2226,7 +2254,7 @@
               "t": 0,
               "pf": 240,
               "pa": 195,
-              "rank": 11,
+              "rank": 14,
               "heat": "Steady",
               "last3": [
                 {

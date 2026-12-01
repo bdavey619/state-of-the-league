@@ -312,14 +312,14 @@
     }
   },
   "SAC": {
-    "key": "401910060|401910067",
+    "key": "401910067|401910083",
     "result": {
       "abbr": "SAC",
-      "story": "The Kings are 2-17 with the NBA's worst scoring margin at -13.2 per game, after a 116-98 loss to MIN.",
+      "story": "The Kings are 2-18 with the NBA's worst scoring margin, -12.9 per game, and have lost four straight.",
       "player": {
         "name": "Darius Acuff Jr.",
         "pos": "G",
-        "line": "31 pts and 6 reb vs MIN; 24.8 pts per game"
+        "line": "25.2 pts per game; 32 pts vs NO in the latest loss"
       },
       "source": "claude"
     }
@@ -377,14 +377,14 @@
     }
   },
   "NO": {
-    "key": "401910058|401910067",
+    "key": "401910067|401910081",
     "result": {
       "abbr": "NO",
-      "story": "The Pelicans are 6-15 and 2-8 in their last 10, most recently losing 112-109 at POR.",
+      "story": "The Pelicans are 7-15 with a -6.6 margin, but beat SAC 113-105 behind Zion Williamson's 34 points.",
       "player": {
-        "name": "Trey Murphy III",
+        "name": "Zion Williamson",
         "pos": "F",
-        "line": "30 pts vs POR, though only 13 games played"
+        "line": "34 pts and 12 reb vs SAC"
       },
       "source": "claude"
     }

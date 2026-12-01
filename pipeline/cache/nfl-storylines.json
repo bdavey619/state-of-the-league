@@ -312,27 +312,27 @@
     }
   },
   "CAR": {
-    "key": "401873068|401873094",
+    "key": "401873094|401873106",
     "result": {
       "abbr": "CAR",
-      "story": "The Panthers are 5-5 and atop the NFC South after beating BAL 35-33 for their second straight win.",
+      "story": "The Panthers have won three straight, the latest 38-20 at TB, and lead the NFC South at 6-5.",
       "player": {
         "name": "Chuba Hubbard",
         "pos": "RB",
-        "line": "120 yds and 2 TD vs BAL"
+        "line": "198 yds and 3 TD at TB"
       },
       "source": "claude"
     }
   },
   "TB": {
-    "key": "401873072|401873094",
+    "key": "401873094|401873101",
     "result": {
       "abbr": "TB",
-      "story": "The Buccaneers are 3-7 despite a +14 point differential, and lost 31-21 at DET last time out.",
+      "story": "The Buccaneers have lost three straight, the latest 38-20 to CAR, and are 3-8 with a -4 point differential.",
       "player": {
-        "name": "Bucky Irving",
-        "pos": "RB",
-        "line": "97 yds and 2 TD vs CHI in Wk 9"
+        "name": "Baker Mayfield",
+        "pos": "QB",
+        "line": "323 yds, 1 TD and 2 INT in the loss to CAR"
       },
       "source": "claude"
     }

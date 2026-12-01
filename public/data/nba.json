@@ -10,7 +10,7 @@
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-01T03:51:47.642Z",
+  "updatedAt": "2026-12-01T09:59:04.786Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -434,10 +434,10 @@
             "away",
             "home"
           ],
-          "away": 0.445,
-          "home": 0.555,
-          "volume": 22131,
-          "at": "2026-12-01T03:51:47.642Z"
+          "away": 0.455,
+          "home": 0.545,
+          "volume": 41451,
+          "at": "2026-12-01T09:59:04.786Z"
         }
       },
       {
@@ -471,10 +471,10 @@
             "away",
             "home"
           ],
-          "away": 0.455,
-          "home": 0.545,
-          "volume": 13921,
-          "at": "2026-12-01T03:51:47.642Z"
+          "away": 0.435,
+          "home": 0.565,
+          "volume": 27392,
+          "at": "2026-12-01T09:59:04.786Z"
         }
       },
       {
@@ -508,10 +508,10 @@
             "away",
             "home"
           ],
-          "away": 0.275,
-          "home": 0.725,
-          "volume": 706,
-          "at": "2026-12-01T03:51:47.642Z"
+          "away": 0.295,
+          "home": 0.705,
+          "volume": 746,
+          "at": "2026-12-01T09:59:04.786Z"
         }
       },
       {
@@ -606,29 +606,6 @@
         ]
       },
       {
-        "id": "401910085",
-        "kickoff": "2026-12-03T01:00Z",
-        "network": "",
-        "away": {
-          "abbr": "IND",
-          "name": "Pacers",
-          "color": "#FDBB30",
-          "rec": "6-14"
-        },
-        "home": {
-          "abbr": "ATL",
-          "name": "Hawks",
-          "color": "#E03A3E",
-          "rec": "13-6"
-        },
-        "score": 49,
-        "tier": "other",
-        "reasons": [
-          "Hawks have won 6 straight",
-          "Jalen Johnson"
-        ]
-      },
-      {
         "id": "401910079",
         "kickoff": "2026-12-03T01:00Z",
         "network": "KFAA-TV",
@@ -644,7 +621,7 @@
           "color": "#00538C",
           "rec": "12-8"
         },
-        "score": 48,
+        "score": 49,
         "tier": "other",
         "reasons": [
           "Should be close",
@@ -665,13 +642,36 @@
           "abbr": "NO",
           "name": "Pelicans",
           "color": "#0C2340",
-          "rec": "6-15"
+          "rec": "7-15"
         },
-        "score": 48,
+        "score": 49,
         "tier": "other",
         "reasons": [
           "Should be close",
           "Doncic vs Williamson"
+        ]
+      },
+      {
+        "id": "401910085",
+        "kickoff": "2026-12-03T01:00Z",
+        "network": "",
+        "away": {
+          "abbr": "IND",
+          "name": "Pacers",
+          "color": "#FDBB30",
+          "rec": "6-14"
+        },
+        "home": {
+          "abbr": "ATL",
+          "name": "Hawks",
+          "color": "#E03A3E",
+          "rec": "13-6"
+        },
+        "score": 49,
+        "tier": "other",
+        "reasons": [
+          "Hawks have won 6 straight",
+          "Jalen Johnson"
         ]
       }
     ]
@@ -1489,7 +1489,7 @@
               "t": 0,
               "pf": 2050,
               "pa": 2102,
-              "rank": 18,
+              "rank": 17,
               "heat": "Warm",
               "seed": 7,
               "form": "7-3",
@@ -1537,7 +1537,7 @@
               "t": 0,
               "pf": 2296,
               "pa": 2439,
-              "rank": 23,
+              "rank": 24,
               "heat": "Cool",
               "seed": 11,
               "form": "3-7",
@@ -1948,7 +1948,7 @@
               "t": 0,
               "pf": 2219,
               "pa": 2234,
-              "rank": 17,
+              "rank": 18,
               "heat": "Cool",
               "seed": 9,
               "form": "4-6",
@@ -2089,10 +2089,10 @@
               "name": "Kings",
               "color": "#5A2D81",
               "w": 2,
-              "l": 17,
+              "l": 18,
               "t": 0,
-              "pf": 2024,
-              "pa": 2274,
+              "pf": 2129,
+              "pa": 2387,
               "rank": 30,
               "heat": "Cold",
               "seed": 15,
@@ -2116,19 +2116,20 @@
                 -12,
                 -13,
                 -14,
-                -15
+                -15,
+                -16
               ],
-              "story": "The Kings are 2-17 with the NBA's worst scoring margin at -13.2 per game, after a 116-98 loss to MIN.",
+              "story": "The Kings are 2-18 with the NBA's worst scoring margin, -12.9 per game, and have lost four straight.",
               "player": {
                 "name": "Darius Acuff Jr.",
                 "pos": "G",
-                "line": "31 pts and 6 reb vs MIN; 24.8 pts per game"
+                "line": "25.2 pts per game; 32 pts vs NO in the latest loss"
               },
               "next": {
-                "opp": "NO",
-                "home": true,
-                "kickoff": "2026-12-01T03:00Z",
-                "network": "GCSEN"
+                "opp": "PHX",
+                "home": false,
+                "kickoff": "2026-12-03T02:00Z",
+                "network": "Arizona's Family 3TV"
               }
             }
           ]
@@ -2341,15 +2342,15 @@
               "city": "New Orleans",
               "name": "Pelicans",
               "color": "#0C2340",
-              "w": 6,
+              "w": 7,
               "l": 15,
               "t": 0,
-              "pf": 2390,
-              "pa": 2544,
-              "rank": 24,
+              "pf": 2503,
+              "pa": 2649,
+              "rank": 23,
               "heat": "Cool",
               "seed": 12,
-              "form": "2-8",
+              "form": "3-7",
               "trend": [
                 -1,
                 -2,
@@ -2371,19 +2372,20 @@
                 -8,
                 -9,
                 -8,
-                -9
+                -9,
+                -8
               ],
-              "story": "The Pelicans are 6-15 and 2-8 in their last 10, most recently losing 112-109 at POR.",
+              "story": "The Pelicans are 7-15 with a -6.6 margin, but beat SAC 113-105 behind Zion Williamson's 34 points.",
               "player": {
-                "name": "Trey Murphy III",
+                "name": "Zion Williamson",
                 "pos": "F",
-                "line": "30 pts vs POR, though only 13 games played"
+                "line": "34 pts and 12 reb vs SAC"
               },
               "next": {
-                "opp": "SAC",
-                "home": false,
-                "kickoff": "2026-12-01T03:00Z",
-                "network": "GCSEN"
+                "opp": "LAL",
+                "home": true,
+                "kickoff": "2026-12-03T01:00Z",
+                "network": "Spectrum Sports Net"
               }
             }
           ]
