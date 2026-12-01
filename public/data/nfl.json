@@ -10,8 +10,8 @@
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-12-01T09:58:48.468Z",
-  "powerSource": "computed from point differential (45%), record (35%) and recent form (20%)",
+  "updatedAt": "2026-12-01T13:26:20.733Z",
+  "powerSource": "ESPN NFL Nation (Week 13, Dec 1)",
   "aiStorylines": true,
   "changes": [
     {
@@ -447,10 +447,10 @@
           "color": "#003594",
           "rec": "7-4"
         },
-        "score": 82,
-        "tier": "must",
+        "score": 79,
+        "tier": "worth",
         "reasons": [
-          "Top-8 vs top-8",
+          "Two winning teams",
           "Projected coin flip",
           "Rams have won 5 straight"
         ],
@@ -464,8 +464,8 @@
           ],
           "away": 0.555,
           "home": 0.445,
-          "volume": 87297,
-          "at": "2026-12-01T09:58:48.468Z"
+          "volume": 90153,
+          "at": "2026-12-01T13:26:20.733Z"
         }
       },
       {
@@ -484,8 +484,8 @@
           "color": "#0B162A",
           "rec": "9-2"
         },
-        "score": 80,
-        "tier": "must",
+        "score": 79,
+        "tier": "worth",
         "reasons": [
           "Top-8 vs top-8",
           "Projected coin flip",
@@ -501,8 +501,8 @@
           ],
           "away": 0.375,
           "home": 0.625,
-          "volume": 40410,
-          "at": "2026-12-01T09:58:48.468Z"
+          "volume": 43615,
+          "at": "2026-12-01T13:26:20.733Z"
         }
       },
       {
@@ -521,7 +521,7 @@
           "color": "#0B2265",
           "rec": "7-3-1"
         },
-        "score": 76,
+        "score": 74,
         "tier": "worth",
         "reasons": [
           "Two winning teams",
@@ -538,8 +538,8 @@
           ],
           "away": 0.705,
           "home": 0.295,
-          "volume": 31218,
-          "at": "2026-12-01T09:58:48.468Z"
+          "volume": 33026,
+          "at": "2026-12-01T13:26:20.733Z"
         }
       },
       {
@@ -558,12 +558,12 @@
           "color": "#4F2683",
           "rec": "8-3"
         },
-        "score": 69,
+        "score": 67,
         "tier": "worth",
         "reasons": [
-          "Two winning teams",
           "Should be close",
-          "Panthers have won 3 straight"
+          "Panthers have won 3 straight",
+          "Both teams hot"
         ]
       },
       {
@@ -582,34 +582,11 @@
           "color": "#002244",
           "rec": "6-5"
         },
-        "score": 69,
+        "score": 66,
         "tier": "worth",
         "reasons": [
-          "Two winning teams",
           "Should be close",
           "Bills have won 7 straight"
-        ]
-      },
-      {
-        "id": "401873107",
-        "kickoff": "2026-12-07T01:20Z",
-        "network": "NBC",
-        "away": {
-          "abbr": "HOU",
-          "name": "Texans",
-          "color": "#03202F",
-          "rec": "5-6"
-        },
-        "home": {
-          "abbr": "PIT",
-          "name": "Steelers",
-          "color": "#FFB612",
-          "rec": "7-4"
-        },
-        "score": 57,
-        "tier": "other",
-        "reasons": [
-          "Projected coin flip"
         ]
       },
       {
@@ -632,6 +609,28 @@
         "tier": "other",
         "reasons": [
           "Should be close"
+        ]
+      },
+      {
+        "id": "401873107",
+        "kickoff": "2026-12-07T01:20Z",
+        "network": "NBC",
+        "away": {
+          "abbr": "HOU",
+          "name": "Texans",
+          "color": "#03202F",
+          "rec": "5-6"
+        },
+        "home": {
+          "abbr": "PIT",
+          "name": "Steelers",
+          "color": "#FFB612",
+          "rec": "7-4"
+        },
+        "score": 53,
+        "tier": "other",
+        "reasons": [
+          "Projected coin flip"
         ]
       },
       {
@@ -672,7 +671,7 @@
           "color": "#4B92DB",
           "rec": "1-10"
         },
-        "score": 45,
+        "score": 44,
         "tier": "other",
         "reasons": [
           "Should be close",
@@ -695,7 +694,7 @@
           "color": "#A71930",
           "rec": "3-8"
         },
-        "score": 38,
+        "score": 43,
         "tier": "other",
         "reasons": []
       }
@@ -770,7 +769,7 @@
               "t": 0,
               "pf": 256,
               "pa": 252,
-              "rank": 16,
+              "rank": 19,
               "heat": "Steady",
               "last3": [
                 {
@@ -817,7 +816,7 @@
               "t": 0,
               "pf": 244,
               "pa": 290,
-              "rank": 21,
+              "rank": 25,
               "heat": "Warm",
               "last3": [
                 {
@@ -924,7 +923,7 @@
               "t": 0,
               "pf": 317,
               "pa": 224,
-              "rank": 6,
+              "rank": 8,
               "heat": "Warm",
               "last3": [
                 {
@@ -975,7 +974,7 @@
               "t": 0,
               "pf": 241,
               "pa": 206,
-              "rank": 11,
+              "rank": 14,
               "heat": "Steady",
               "last3": [
                 {
@@ -1026,7 +1025,7 @@
               "t": 0,
               "pf": 201,
               "pa": 236,
-              "rank": 19,
+              "rank": 17,
               "heat": "Steady",
               "last3": [
                 {
@@ -1073,7 +1072,7 @@
               "t": 0,
               "pf": 265,
               "pa": 320,
-              "rank": 25,
+              "rank": 26,
               "heat": "Cold",
               "last3": [
                 {
@@ -1129,7 +1128,7 @@
               "t": 0,
               "pf": 324,
               "pa": 187,
-              "rank": 3,
+              "rank": 6,
               "heat": "Warm",
               "last3": [
                 {
@@ -1180,7 +1179,7 @@
               "t": 0,
               "pf": 285,
               "pa": 245,
-              "rank": 13,
+              "rank": 15,
               "heat": "Warm",
               "last3": [
                 {
@@ -1231,7 +1230,7 @@
               "t": 0,
               "pf": 241,
               "pa": 331,
-              "rank": 28,
+              "rank": 29,
               "heat": "Cool",
               "last3": [
                 {
@@ -1389,7 +1388,7 @@
               "t": 0,
               "pf": 241,
               "pa": 237,
-              "rank": 15,
+              "rank": 9,
               "heat": "Steady",
               "last3": [
                 {
@@ -1436,7 +1435,7 @@
               "t": 0,
               "pf": 291,
               "pa": 340,
-              "rank": 23,
+              "rank": 21,
               "heat": "Cool",
               "last3": [
                 {
@@ -1549,7 +1548,7 @@
               "t": 1,
               "pf": 260,
               "pa": 244,
-              "rank": 10,
+              "rank": 13,
               "heat": "Warm",
               "last3": [
                 {
@@ -1600,7 +1599,7 @@
               "t": 1,
               "pf": 245,
               "pa": 260,
-              "rank": 17,
+              "rank": 18,
               "heat": "Hot",
               "last3": [
                 {
@@ -1651,7 +1650,7 @@
               "t": 0,
               "pf": 375,
               "pa": 351,
-              "rank": 18,
+              "rank": 20,
               "heat": "Steady",
               "last3": [
                 {
@@ -1702,7 +1701,7 @@
               "t": 0,
               "pf": 206,
               "pa": 275,
-              "rank": 22,
+              "rank": 23,
               "heat": "Warm",
               "last3": [
                 {
@@ -1754,7 +1753,7 @@
               "t": 0,
               "pf": 301,
               "pa": 232,
-              "rank": 5,
+              "rank": 3,
               "heat": "Warm",
               "last3": [
                 {
@@ -1801,7 +1800,7 @@
               "t": 0,
               "pf": 323,
               "pa": 259,
-              "rank": 8,
+              "rank": 5,
               "heat": "Warm",
               "last3": [
                 {
@@ -1852,7 +1851,7 @@
               "t": 0,
               "pf": 214,
               "pa": 175,
-              "rank": 9,
+              "rank": 7,
               "heat": "Warm",
               "last3": [
                 {
@@ -1903,7 +1902,7 @@
               "t": 0,
               "pf": 239,
               "pa": 247,
-              "rank": 20,
+              "rank": 12,
               "heat": "Cold",
               "last3": [
                 {
@@ -1955,7 +1954,7 @@
               "t": 0,
               "pf": 292,
               "pa": 289,
-              "rank": 12,
+              "rank": 16,
               "heat": "Hot",
               "last3": [
                 {
@@ -2006,7 +2005,7 @@
               "t": 0,
               "pf": 243,
               "pa": 247,
-              "rank": 24,
+              "rank": 22,
               "heat": "Cold",
               "last3": [
                 {
@@ -2053,7 +2052,7 @@
               "t": 0,
               "pf": 224,
               "pa": 276,
-              "rank": 26,
+              "rank": 27,
               "heat": "Cold",
               "last3": [
                 {
@@ -2104,7 +2103,7 @@
               "t": 0,
               "pf": 215,
               "pa": 286,
-              "rank": 27,
+              "rank": 24,
               "heat": "Cold",
               "last3": [
                 {
@@ -2207,7 +2206,7 @@
               "t": 0,
               "pf": 274,
               "pa": 200,
-              "rank": 7,
+              "rank": 10,
               "heat": "Hot",
               "last3": [
                 {
@@ -2254,7 +2253,7 @@
               "t": 0,
               "pf": 240,
               "pa": 195,
-              "rank": 14,
+              "rank": 11,
               "heat": "Steady",
               "last3": [
                 {
@@ -2301,7 +2300,7 @@
               "t": 0,
               "pf": 208,
               "pa": 350,
-              "rank": 29,
+              "rank": 28,
               "heat": "Cold",
               "last3": [
                 {
