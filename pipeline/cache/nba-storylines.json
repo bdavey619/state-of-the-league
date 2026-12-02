@@ -26,14 +26,14 @@
     }
   },
   "TOR": {
-    "key": "401910057|401910072",
+    "key": "401910072|401910088",
     "result": {
       "abbr": "TOR",
-      "story": "The Raptors are 8-11 with a +35 differential and have won two straight, beating DEN 118-105.",
+      "story": "The Raptors are 8-12 despite a +30 point differential; their coach blasted officiating after the HOU loss.",
       "player": {
         "name": "Scottie Barnes",
         "pos": "F",
-        "line": "41 pts and 10 reb vs DEN, matching his career high"
+        "line": "39 pts, 4 reb, 9 ast in the loss at HOU"
       },
       "source": "claude"
     }
@@ -208,27 +208,27 @@
     }
   },
   "POR": {
-    "key": "401910058|401910074",
+    "key": "401910074|401910089",
     "result": {
       "abbr": "POR",
-      "story": "The Trail Blazers have won 4 straight, the latest 112-109 over NO, but Deni Avdija left that game hurt.",
+      "story": "The Trail Blazers are 14-7 with a +6.2 margin per game, and lost 113-104 to MIN on Tuesday.",
       "player": {
-        "name": "Ja Morant",
-        "pos": "G",
-        "line": "Back from a hamstring strain: 24 pts, 10 ast vs NO"
+        "name": "Deni Avdija",
+        "pos": "F",
+        "line": "20 pts, 15 reb and 7 ast vs MIN"
       },
       "source": "claude"
     }
   },
   "MIN": {
-    "key": "401910060|401910074",
+    "key": "401910074|401910084",
     "result": {
       "abbr": "MIN",
-      "story": "The Timberwolves are 15-6 and beat SAC 116-98 while LaMelo Ball missed a second straight game.",
+      "story": "The Timberwolves are 16-6 and outscoring teams by 10 a game, with LaMelo Ball out three straight games.",
       "player": {
-        "name": "Ayo Dosunmu",
+        "name": "Anthony Edwards",
         "pos": "G",
-        "line": "Season-high 34 pts, 6 reb and 6 ast vs SAC"
+        "line": "47 pts vs CLE; 33.3 ppg, but only 4 games played"
       },
       "source": "claude"
     }
@@ -247,14 +247,14 @@
     }
   },
   "UTAH": {
-    "key": "401910053|401910075",
+    "key": "401910075|401910089",
     "result": {
       "abbr": "UTAH",
-      "story": "The Jazz are 4-17 with a -149 point differential, but beat PHX 112-105 to end a four-game losing streak.",
+      "story": "The Jazz are 5-17 but have won two straight, beating GS 114-110 after trailing by 21.",
       "player": {
         "name": "Keyonte George",
         "pos": "G",
-        "line": "21.2 pts and 6.6 ast per game over 20 games"
+        "line": "21 pts and 6.5 ast per game; 18 pts vs GS"
       },
       "source": "claude"
     }
@@ -273,40 +273,40 @@
     }
   },
   "GS": {
-    "key": "401910059|401910075",
+    "key": "401910075|401937106",
     "result": {
       "abbr": "GS",
-      "story": "The Warriors are 11-9 despite a -15 point differential, and Stephen Curry is targeting a Dec. 7 return.",
+      "story": "The Warriors are 11-10 but 3-7 in their last 10 after a 114-110 loss to UTAH.",
       "player": {
         "name": "Yaxel Lendeborg",
         "pos": "F",
-        "line": "26 pts, 8 reb and 6 ast vs LAC"
+        "line": "22 pts and 8 reb vs UTAH; 19.4 pts per game"
       },
       "source": "claude"
     }
   },
   "PHX": {
-    "key": "401910053|401910073",
+    "key": "401910073|401910083",
     "result": {
       "abbr": "PHX",
-      "story": "The Suns are 9-10 on a three-game skid, the latest a 112-105 loss at UTAH, now 4-17.",
+      "story": "The Suns have lost 4 straight, most recently 104-94 to LAC, and sit at 9-11.",
       "player": {
         "name": "Devin Booker",
         "pos": "G",
-        "line": "24.8 pts per game; 23 pts vs UTAH"
+        "line": "24.2 pts per game; 13 pts and 6 ast vs LAC"
       },
       "source": "claude"
     }
   },
   "LAC": {
-    "key": "401910059|401910073",
+    "key": "401910073|401910084",
     "result": {
       "abbr": "LAC",
-      "story": "The Clippers are 4-15 and have lost 7 straight, the latest 105-103 at GS on a buzzer-beater.",
+      "story": "The Clippers are 5-15 but beat PHX 104-94 for their first road win of the season.",
       "player": {
         "name": "Darius Garland",
         "pos": "G",
-        "line": "20.1 pts and 6.6 ast per game; 8 ast vs GS"
+        "line": "28 pts and 7 ast vs PHX; 20.5 pts per game"
       },
       "source": "claude"
     }
@@ -325,14 +325,14 @@
     }
   },
   "HOU": {
-    "key": "401910064|401910072",
+    "key": "401910072|401937096",
     "result": {
       "abbr": "HOU",
-      "story": "The Rockets have won 4 straight, latest 110-105 over LAL, and are 16-5 with a +9.4 per-game margin.",
+      "story": "The Rockets are 17-5 on a five-game win streak, the latest 119-114 over TOR.",
       "player": {
         "name": "Alperen Sengun",
         "pos": "C",
-        "line": "22.2 pts, 7.1 ast a game; 27 pts vs LAL"
+        "line": "22.1 pts, 9 reb and 7.2 ast per game"
       },
       "source": "claude"
     }
