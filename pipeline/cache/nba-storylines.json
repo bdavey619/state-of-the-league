@@ -1,13 +1,13 @@
 {
   "PHI": {
-    "key": "401910050|401910069",
+    "key": "401910069|401910077",
     "result": {
       "abbr": "PHI",
-      "story": "The 76ers lead the East at 16-5 but are only +26 in point differential after a 131-93 loss at HOU.",
+      "story": "The 76ers are 17-5 with a +32 point differential, a record that runs ahead of their scoring.",
       "player": {
         "name": "Tyrese Maxey",
         "pos": "G",
-        "line": "24.9 pts per game; 17 pts and 7 ast vs HOU"
+        "line": "29 pts vs MEM, averaging 25.1 per game"
       },
       "source": "claude"
     }
@@ -39,14 +39,14 @@
     }
   },
   "NY": {
-    "key": "401910056|401910071",
+    "key": "401910071|401910080",
     "result": {
       "abbr": "NY",
-      "story": "The Knicks are 12-8, have lost two straight, and Mike Brown wants more consistency on offense.",
+      "story": "The Knicks have lost 3 straight, most recently 123-117 at CHI, and sit at 12-9.",
       "player": {
         "name": "Karl-Anthony Towns",
         "pos": "C",
-        "line": "13.3 reb per game; 27 pts and 11 reb vs ATL"
+        "line": "23 pts and 13 reb at CHI, 13.3 reb per game"
       },
       "source": "claude"
     }
@@ -78,40 +78,40 @@
     }
   },
   "CLE": {
-    "key": "401910054|401910068",
+    "key": "401910068|401910087",
     "result": {
       "abbr": "CLE",
-      "story": "The Cavaliers are 9-11 with a +2 point differential and have lost three straight.",
+      "story": "The Cavaliers have lost 4 straight and sit 9-12, with Evan Mobley expected back in 1-2 weeks.",
       "player": {
-        "name": "Donovan Mitchell",
-        "pos": "G",
-        "line": "25.1 pts a game; 27 pts and 9 ast vs MIA"
+        "name": "Evan Mobley",
+        "pos": "C",
+        "line": "Expected back in 1-2 weeks; 16.9 pts in 12 games"
       },
       "source": "claude"
     }
   },
   "IND": {
-    "key": "401910048|401910068",
+    "key": "401910068|401910085",
     "result": {
       "abbr": "IND",
-      "story": "The Pacers are 6-14, 12th in the East, and lost 108-107 at CHI for their second straight loss.",
+      "story": "The Pacers are 7-14, but Tyrese Haliburton returned from a 16-game absence in a 124-107 win at CLE.",
       "player": {
         "name": "Tyrese Haliburton",
         "pos": "G",
-        "line": "21.8 pts, 9.5 ast in only 4 games this season"
+        "line": "12 pts in 15 minutes in his first game back vs CLE"
       },
       "source": "claude"
     }
   },
   "CHI": {
-    "key": "401910048|401910071",
+    "key": "401910071|401910087",
     "result": {
       "abbr": "CHI",
-      "story": "The Bulls are 7-12 with a -110 point differential, yet beat IND 108-107 for a third straight win.",
+      "story": "The Bulls have won 4 straight to reach 8-12, though their point differential is still -104.",
       "player": {
-        "name": "Josh Giddey",
-        "pos": "G",
-        "line": "9.2 ast a game; 12 pts, 11 reb, 7 ast vs CHA"
+        "name": "Matas Buzelis",
+        "pos": "F",
+        "line": "26 pts vs NY; 16.5 pts per game across 20 games"
       },
       "source": "claude"
     }
@@ -130,14 +130,14 @@
     }
   },
   "ATL": {
-    "key": "401910056|401910070",
+    "key": "401910070|401910085",
     "result": {
       "abbr": "ATL",
-      "story": "The Hawks are 13-6 and have won 6 straight, the latest a 132-108 win at NY.",
+      "story": "The Hawks are 13-7 with a +73 point differential but lost 105-100 at MIA, snapping a winning streak.",
       "player": {
         "name": "Jalen Johnson",
         "pos": "F",
-        "line": "26 pts, 12 reb and 7 ast vs NY"
+        "line": "29 pts, 9 reb and 7 ast vs MIA"
       },
       "source": "claude"
     }
@@ -156,14 +156,14 @@
     }
   },
   "MIA": {
-    "key": "401910054|401910070",
+    "key": "401910070|401910086",
     "result": {
       "abbr": "MIA",
-      "story": "The Heat are 12-7 and have won 9 of their last 10, but their point differential is only +21.",
+      "story": "The Heat are 13-7 and 9-1 in their last 10, though the +26 point differential is modest.",
       "player": {
         "name": "Giannis Antetokounmpo",
         "pos": "F",
-        "line": "36 pts off the bench vs CLE, averaging 28.5 pts"
+        "line": "28.4 pts and 12.8 reb per game over 19 games"
       },
       "source": "claude"
     }
@@ -351,14 +351,14 @@
     }
   },
   "MEM": {
-    "key": "401910051|401910069",
+    "key": "401910069|401910076",
     "result": {
       "abbr": "MEM",
-      "story": "The Grizzlies are 15-6 and 8-2 in their last 10, but lost 103-95 to LAL on Nov 29.",
+      "story": "The Grizzlies are 15-7 but have dropped two straight, 103-95 vs LAL and 103-97 at PHI.",
       "player": {
         "name": "Ty Jerome",
         "pos": "G",
-        "line": "23.3 pts and 5.1 ast per game over 16 games"
+        "line": "22.6 pts per game over 17 games"
       },
       "source": "claude"
     }

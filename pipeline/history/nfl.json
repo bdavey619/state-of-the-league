@@ -388,13 +388,6 @@
   "powerSource": "ESPN NFL Nation (Week 13, Dec 1)",
   "events": [
     {
-      "at": "2026-11-10T15:14:38.114Z",
-      "abbr": "CHI",
-      "kind": "lead",
-      "weight": 5,
-      "text": "The Bears took over first place in the NFC North."
-    },
-    {
       "at": "2026-11-15T19:22:40.904Z",
       "abbr": "NE",
       "kind": "heat",

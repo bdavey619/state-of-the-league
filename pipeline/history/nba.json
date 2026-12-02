@@ -1,22 +1,22 @@
 {
   "snapshot": {
     "PHI": {
-      "w": 16,
+      "w": 17,
       "l": 5,
       "t": 0,
-      "rank": 11,
+      "rank": 9,
       "heat": "Warm",
       "place": 1,
       "division": "East Atlantic",
-      "streak": "L1",
-      "pct": 0.7619047619047619,
+      "streak": "W1",
+      "pct": 0.7727272727272727,
       "seed": 1
     },
     "BOS": {
       "w": 13,
       "l": 8,
       "t": 0,
-      "rank": 9,
+      "rank": 8,
       "heat": "Steady",
       "place": 2,
       "division": "East Atlantic",
@@ -26,14 +26,14 @@
     },
     "NY": {
       "w": 12,
-      "l": 8,
+      "l": 9,
       "t": 0,
       "rank": 12,
       "heat": "Steady",
       "place": 3,
       "division": "East Atlantic",
-      "streak": "L2",
-      "pct": 0.6,
+      "streak": "L3",
+      "pct": 0.5714285714285714,
       "seed": 6
     },
     "TOR": {
@@ -64,49 +64,49 @@
       "w": 13,
       "l": 7,
       "t": 0,
-      "rank": 8,
+      "rank": 7,
       "heat": "Warm",
       "place": 1,
       "division": "East Central",
       "streak": "W1",
       "pct": 0.65,
-      "seed": 3
+      "seed": 2
     },
     "CLE": {
       "w": 9,
-      "l": 11,
+      "l": 12,
       "t": 0,
       "rank": 20,
       "heat": "Cool",
       "place": 2,
       "division": "East Central",
-      "streak": "L3",
-      "pct": 0.45,
+      "streak": "L4",
+      "pct": 0.42857142857142855,
       "seed": 8
     },
     "CHI": {
-      "w": 7,
+      "w": 8,
       "l": 12,
       "t": 0,
       "rank": 21,
       "heat": "Warm",
       "place": 3,
       "division": "East Central",
-      "streak": "W3",
-      "pct": 0.3684210526315789,
+      "streak": "W4",
+      "pct": 0.4,
       "seed": 10
     },
     "IND": {
-      "w": 6,
+      "w": 7,
       "l": 14,
       "t": 0,
       "rank": 22,
       "heat": "Cool",
       "place": 4,
       "division": "East Central",
-      "streak": "L2",
-      "pct": 0.3,
-      "seed": 12
+      "streak": "W1",
+      "pct": 0.3333333333333333,
+      "seed": 11
     },
     "MIL": {
       "w": 4,
@@ -122,26 +122,26 @@
     },
     "ATL": {
       "w": 13,
-      "l": 6,
-      "t": 0,
-      "rank": 7,
-      "heat": "Hot",
-      "place": 1,
-      "division": "East Southeast",
-      "streak": "W6",
-      "pct": 0.6842105263157895,
-      "seed": 2
-    },
-    "MIA": {
-      "w": 12,
       "l": 7,
       "t": 0,
       "rank": 10,
+      "heat": "Warm",
+      "place": 1,
+      "division": "East Southeast",
+      "streak": "L1",
+      "pct": 0.65,
+      "seed": 3
+    },
+    "MIA": {
+      "w": 13,
+      "l": 7,
+      "t": 0,
+      "rank": 11,
       "heat": "Hot",
       "place": 2,
       "division": "East Southeast",
-      "streak": "W2",
-      "pct": 0.631578947368421,
+      "streak": "W3",
+      "pct": 0.65,
       "seed": 4
     },
     "ORL": {
@@ -166,7 +166,7 @@
       "division": "East Southeast",
       "streak": "L3",
       "pct": 0.3333333333333333,
-      "seed": 11
+      "seed": 12
     },
     "CHA": {
       "w": 5,
@@ -196,13 +196,13 @@
       "w": 14,
       "l": 6,
       "t": 0,
-      "rank": 5,
+      "rank": 4,
       "heat": "Warm",
       "place": 2,
       "division": "West Northwest",
       "streak": "W4",
       "pct": 0.7,
-      "seed": 6
+      "seed": 5
     },
     "DEN": {
       "w": 11,
@@ -256,7 +256,7 @@
       "w": 11,
       "l": 9,
       "t": 0,
-      "rank": 18,
+      "rank": 19,
       "heat": "Cool",
       "place": 2,
       "division": "West Pacific",
@@ -268,7 +268,7 @@
       "w": 9,
       "l": 10,
       "t": 0,
-      "rank": 19,
+      "rank": 18,
       "heat": "Steady",
       "place": 3,
       "division": "West Pacific",
@@ -326,15 +326,15 @@
     },
     "MEM": {
       "w": 15,
-      "l": 6,
+      "l": 7,
       "t": 0,
-      "rank": 4,
+      "rank": 5,
       "heat": "Warm",
       "place": 3,
       "division": "West Southwest",
-      "streak": "L1",
-      "pct": 0.7142857142857143,
-      "seed": 5
+      "streak": "L2",
+      "pct": 0.6818181818181818,
+      "seed": 6
     },
     "DAL": {
       "w": 12,
@@ -363,13 +363,6 @@
   },
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "events": [
-    {
-      "at": "2026-11-10T15:15:06.695Z",
-      "abbr": "GS",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Warriors are now running hot."
-    },
     {
       "at": "2026-11-11T20:12:33.993Z",
       "abbr": "BOS",

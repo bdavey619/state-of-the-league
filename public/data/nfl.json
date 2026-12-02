@@ -10,7 +10,7 @@
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-12-01T13:26:20.733Z",
+  "updatedAt": "2026-12-02T03:35:14.614Z",
   "powerSource": "ESPN NFL Nation (Week 13, Dec 1)",
   "aiStorylines": true,
   "changes": [
@@ -391,13 +391,6 @@
       "kind": "streak",
       "weight": 2,
       "text": "The Lions have won 5 straight."
-    },
-    {
-      "at": "2026-11-10T15:14:38.114Z",
-      "abbr": "CHI",
-      "kind": "lead",
-      "weight": 5,
-      "text": "The Bears took over first place in the NFC North."
     }
   ],
   "recap": {
@@ -464,8 +457,8 @@
           ],
           "away": 0.555,
           "home": 0.445,
-          "volume": 90153,
-          "at": "2026-12-01T13:26:20.733Z"
+          "volume": 121944,
+          "at": "2026-12-02T03:35:14.614Z"
         }
       },
       {
@@ -501,8 +494,8 @@
           ],
           "away": 0.375,
           "home": 0.625,
-          "volume": 43615,
-          "at": "2026-12-01T13:26:20.733Z"
+          "volume": 44748,
+          "at": "2026-12-02T03:35:14.614Z"
         }
       },
       {
@@ -536,10 +529,10 @@
             "away",
             "home"
           ],
-          "away": 0.705,
-          "home": 0.295,
-          "volume": 33026,
-          "at": "2026-12-01T13:26:20.733Z"
+          "away": 0.715,
+          "home": 0.285,
+          "volume": 34235,
+          "at": "2026-12-02T03:35:14.614Z"
         }
       },
       {
