@@ -10,7 +10,7 @@
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-03T13:25:03.242Z",
+  "updatedAt": "2026-12-03T15:53:30.666Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -335,41 +335,6 @@
       "kind": "streak",
       "weight": 2,
       "text": "The Timberwolves have won 5 straight."
-    },
-    {
-      "at": "2026-11-12T13:25:30.997Z",
-      "abbr": "WSH",
-      "kind": "streak",
-      "weight": 3,
-      "text": "The Wizards have lost 5 straight."
-    },
-    {
-      "at": "2026-11-12T13:25:30.997Z",
-      "abbr": "UTAH",
-      "kind": "streak",
-      "weight": 3,
-      "text": "The Jazz have lost 10 straight."
-    },
-    {
-      "at": "2026-11-12T13:25:30.997Z",
-      "abbr": "BOS",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The Celtics have won 5 straight."
-    },
-    {
-      "at": "2026-11-12T13:25:30.997Z",
-      "abbr": "LAL",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The Lakers have won 7 straight."
-    },
-    {
-      "at": "2026-11-12T13:25:30.997Z",
-      "abbr": "SA",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The Spurs have won 10 straight."
     }
   ],
   "recap": {
@@ -439,8 +404,8 @@
           ],
           "away": 0.745,
           "home": 0.255,
-          "volume": 9025,
-          "at": "2026-12-03T13:25:03.242Z"
+          "volume": 9325,
+          "at": "2026-12-03T15:53:30.666Z"
         }
       },
       {
@@ -476,8 +441,8 @@
           ],
           "away": 0.555,
           "home": 0.445,
-          "volume": 8602,
-          "at": "2026-12-03T13:25:03.242Z"
+          "volume": 8850,
+          "at": "2026-12-03T15:53:30.666Z"
         }
       },
       {
@@ -511,8 +476,8 @@
           ],
           "away": 0.205,
           "home": 0.795,
-          "volume": 93890,
-          "at": "2026-12-03T13:25:03.242Z"
+          "volume": 144305,
+          "at": "2026-12-03T15:53:30.666Z"
         }
       },
       {

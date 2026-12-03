@@ -364,41 +364,6 @@
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "events": [
     {
-      "at": "2026-11-12T13:25:30.997Z",
-      "abbr": "BOS",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The Celtics have won 5 straight."
-    },
-    {
-      "at": "2026-11-12T13:25:30.997Z",
-      "abbr": "WSH",
-      "kind": "streak",
-      "weight": 3,
-      "text": "The Wizards have lost 5 straight."
-    },
-    {
-      "at": "2026-11-12T13:25:30.997Z",
-      "abbr": "UTAH",
-      "kind": "streak",
-      "weight": 3,
-      "text": "The Jazz have lost 10 straight."
-    },
-    {
-      "at": "2026-11-12T13:25:30.997Z",
-      "abbr": "LAL",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The Lakers have won 7 straight."
-    },
-    {
-      "at": "2026-11-12T13:25:30.997Z",
-      "abbr": "SA",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The Spurs have won 10 straight."
-    },
-    {
       "at": "2026-11-13T13:39:46.335Z",
       "abbr": "WSH",
       "kind": "heat",
