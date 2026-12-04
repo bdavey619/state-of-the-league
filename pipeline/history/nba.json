@@ -364,34 +364,6 @@
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "events": [
     {
-      "at": "2026-11-13T13:39:46.335Z",
-      "abbr": "WSH",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Wizards have gone cold."
-    },
-    {
-      "at": "2026-11-13T13:39:46.335Z",
-      "abbr": "MIN",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Timberwolves are now running hot."
-    },
-    {
-      "at": "2026-11-13T13:39:46.335Z",
-      "abbr": "MIN",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The Timberwolves have won 5 straight."
-    },
-    {
-      "at": "2026-11-13T13:39:46.335Z",
-      "abbr": "DAL",
-      "kind": "rank",
-      "weight": 3,
-      "text": "The Mavericks slid to No. 15 in the power rankings."
-    },
-    {
       "at": "2026-11-14T13:25:08.108Z",
       "abbr": "SAC",
       "kind": "streak",
