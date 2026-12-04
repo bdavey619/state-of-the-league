@@ -106,7 +106,7 @@
       "division": "AFC South",
       "streak": "W1",
       "pct": 0.7272727272727273,
-      "seed": 2
+      "seed": 3
     },
     "HOU": {
       "w": 5,
@@ -145,16 +145,16 @@
       "seed": 15
     },
     "KC": {
-      "w": 8,
+      "w": 9,
       "l": 3,
       "t": 0,
       "rank": 4,
       "heat": "Warm",
       "place": 1,
       "division": "AFC West",
-      "streak": "L1",
-      "pct": 0.7272727272727273,
-      "seed": 3
+      "streak": "W1",
+      "pct": 0.75,
+      "seed": 2
     },
     "DEN": {
       "w": 8,
@@ -350,14 +350,14 @@
     },
     "LAR": {
       "w": 7,
-      "l": 4,
+      "l": 5,
       "t": 0,
       "rank": 10,
-      "heat": "Hot",
+      "heat": "Steady",
       "place": 2,
       "division": "NFC West",
-      "streak": "W5",
-      "pct": 0.6363636363636364,
+      "streak": "L1",
+      "pct": 0.5833333333333334,
       "seed": 6
     },
     "SEA": {
@@ -764,6 +764,13 @@
       "kind": "streak",
       "weight": 3,
       "text": "The Buccaneers have lost 3 straight."
+    },
+    {
+      "at": "2026-12-04T10:41:32.949Z",
+      "abbr": "LAR",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Rams have cooled off."
     }
   ],
   "recap": {

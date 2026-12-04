@@ -169,14 +169,14 @@
     }
   },
   "KC": {
-    "key": "401873082|401873096",
+    "key": "401873096|401873119",
     "result": {
       "abbr": "KC",
-      "story": "The Chiefs are 8-3 but lost 13-10 at BUF on a 57-yard field goal as time expired.",
+      "story": "The Chiefs are 9-3 after beating LAR 17-10 in Justin Tucker's debut, where he hit three field goals.",
       "player": {
         "name": "Patrick Mahomes",
         "pos": "QB",
-        "line": "16/29 for 174 yds in the 13-10 loss at BUF"
+        "line": "315 yds and 2 INT in the 17-10 win at LAR"
       },
       "source": "claude"
     }
@@ -377,14 +377,14 @@
     }
   },
   "LAR": {
-    "key": "401873079|401873096",
+    "key": "401873096|401873120",
     "result": {
       "abbr": "LAR",
-      "story": "The Rams have won five straight, beating GB 26-13 after rushing for a season-high 241 yards.",
+      "story": "The Rams are 7-5 after a 17-10 loss to KC, and Stafford downplayed injury concerns afterward.",
       "player": {
         "name": "Blake Corum",
         "pos": "RB",
-        "line": "32 carries, 184 yds and a TD vs GB"
+        "line": "107 yds on 19 carries vs KC"
       },
       "source": "claude"
     }

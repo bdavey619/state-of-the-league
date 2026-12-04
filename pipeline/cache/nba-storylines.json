@@ -78,14 +78,14 @@
     }
   },
   "CLE": {
-    "key": "401910068|401910087",
+    "key": "401910087|401937098",
     "result": {
       "abbr": "CLE",
-      "story": "The Cavaliers have lost 4 straight and sit 9-12, with Evan Mobley expected back in 1-2 weeks.",
+      "story": "The Cavaliers are 10-12 with a -3 point differential and just snapped a 4-game skid, beating CHI 116-104.",
       "player": {
-        "name": "Evan Mobley",
-        "pos": "C",
-        "line": "Expected back in 1-2 weeks; 16.9 pts in 12 games"
+        "name": "Donovan Mitchell",
+        "pos": "G",
+        "line": "25 pts per game and 22 in the win over CHI"
       },
       "source": "claude"
     }
@@ -104,14 +104,14 @@
     }
   },
   "CHI": {
-    "key": "401910071|401910087",
+    "key": "401910087|401937105",
     "result": {
       "abbr": "CHI",
-      "story": "The Bulls have won 4 straight to reach 8-12, though their point differential is still -104.",
+      "story": "The Bulls are 8-13 with a -5.5 point differential per game despite going 6-4 over their last 10.",
       "player": {
-        "name": "Matas Buzelis",
+        "name": "Jalen Smith",
         "pos": "F",
-        "line": "26 pts vs NY; 16.5 pts per game across 20 games"
+        "line": "14.4 pts and 7.6 reb per game; 13 pts, 10 reb vs CLE"
       },
       "source": "claude"
     }
@@ -143,27 +143,27 @@
     }
   },
   "WSH": {
-    "key": "401910061|401910086",
+    "key": "401910086|401937099",
     "result": {
       "abbr": "WSH",
-      "story": "The Wizards are 7-14 and lost 115-103 at CHA in interim coach Adam Caporn's debut after Keefe's firing.",
+      "story": "The Wizards are 7-15 and have lost 4 straight, most recently 125-121 at MIA.",
       "player": {
         "name": "Anthony Davis",
         "pos": "F",
-        "line": "20 pts, 10 reb and 7 ast vs CHA"
+        "line": "19 pts and 14 reb vs MIA"
       },
       "source": "claude"
     }
   },
   "MIA": {
-    "key": "401910070|401910086",
+    "key": "401910086|401937103",
     "result": {
       "abbr": "MIA",
-      "story": "The Heat are 13-7 and 9-1 in their last 10, though the +26 point differential is modest.",
+      "story": "The Heat have won 4 straight and are 14-7, but their +30 point differential is modest for that record.",
       "player": {
         "name": "Giannis Antetokounmpo",
         "pos": "F",
-        "line": "28.4 pts and 12.8 reb per game over 19 games"
+        "line": "29 pts and 13 reb vs WSH"
       },
       "source": "claude"
     }
@@ -208,14 +208,14 @@
     }
   },
   "POR": {
-    "key": "401910074|401910089",
+    "key": "401910089|401909453",
     "result": {
       "abbr": "POR",
-      "story": "The Trail Blazers are 14-7 with a +6.2 margin per game, and lost 113-104 to MIN on Tuesday.",
+      "story": "The Trail Blazers are 15-7 with a +140 point differential and beat UTAH 118-109 on Dec 3.",
       "player": {
         "name": "Deni Avdija",
         "pos": "F",
-        "line": "20 pts, 15 reb and 7 ast vs MIN"
+        "line": "27 pts, 8 reb and 10 ast vs UTAH"
       },
       "source": "claude"
     }
@@ -247,14 +247,14 @@
     }
   },
   "UTAH": {
-    "key": "401910075|401910089",
+    "key": "401910089|401937097",
     "result": {
       "abbr": "UTAH",
-      "story": "The Jazz are 5-17 but have won two straight, beating GS 114-110 after trailing by 21.",
+      "story": "The Jazz are 5-18 with a -154 point differential, though they are 4-6 in their last 10.",
       "player": {
         "name": "Keyonte George",
         "pos": "G",
-        "line": "21 pts and 6.5 ast per game; 18 pts vs GS"
+        "line": "21 pts and 6.3 ast per game; 19 pts vs POR"
       },
       "source": "claude"
     }

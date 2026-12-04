@@ -4,16 +4,23 @@
   "seasonLabel": "2026",
   "week": 13,
   "badge": "WK 13",
-  "kicker": "Week 13 · through Mon, Nov 30",
-  "throughLabel": "through Mon, Nov 30",
+  "kicker": "Week 13 · through Thu, Dec 3",
+  "throughLabel": "through Thu, Dec 3",
   "formNote": "Hot/cold reads each team's last three weeks, weighting the latest game most and factoring in margin.",
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-12-03T21:02:02.823Z",
+  "updatedAt": "2026-12-04T10:41:32.949Z",
   "powerSource": "ESPN NFL Nation (Week 13, Dec 1)",
   "aiStorylines": true,
   "changes": [
+    {
+      "at": "2026-12-04T10:41:32.949Z",
+      "abbr": "LAR",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Rams have cooled off."
+    },
     {
       "at": "2026-12-01T09:58:48.468Z",
       "abbr": "CAR",
@@ -425,43 +432,6 @@
     "window": "this week",
     "games": [
       {
-        "id": "401873096",
-        "kickoff": "2026-12-04T01:15Z",
-        "network": "Prime Video",
-        "away": {
-          "abbr": "KC",
-          "name": "Chiefs",
-          "color": "#E31837",
-          "rec": "8-3"
-        },
-        "home": {
-          "abbr": "LAR",
-          "name": "Rams",
-          "color": "#003594",
-          "rec": "7-4"
-        },
-        "score": 79,
-        "tier": "worth",
-        "reasons": [
-          "Two winning teams",
-          "Projected coin flip",
-          "Rams have won 5 straight"
-        ],
-        "polymarket": {
-          "url": "https://polymarket.com/event/nfl-kc-la-2026-12-04",
-          "slug": "nfl-kc-la-2026-12-04",
-          "marketSlug": "nfl-kc-la-2026-12-04",
-          "sides": [
-            "away",
-            "home"
-          ],
-          "away": 0.505,
-          "home": 0.495,
-          "volume": 897188,
-          "at": "2026-12-03T21:02:02.823Z"
-        }
-      },
-      {
         "id": "401873100",
         "kickoff": "2026-12-06T18:00Z",
         "network": "Fox",
@@ -492,10 +462,10 @@
             "away",
             "home"
           ],
-          "away": 0.405,
-          "home": 0.595,
-          "volume": 80501,
-          "at": "2026-12-03T21:02:02.823Z"
+          "away": 0.395,
+          "home": 0.605,
+          "volume": 86957,
+          "at": "2026-12-04T10:41:32.949Z"
         }
       },
       {
@@ -531,8 +501,8 @@
           ],
           "away": 0.715,
           "home": 0.285,
-          "volume": 40190,
-          "at": "2026-12-03T21:02:02.823Z"
+          "volume": 47237,
+          "at": "2026-12-04T10:41:32.949Z"
         }
       },
       {
@@ -557,7 +527,20 @@
           "Should be close",
           "Panthers have won 3 straight",
           "Both teams hot"
-        ]
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nfl-car-min-2026-12-06",
+          "slug": "nfl-car-min-2026-12-06",
+          "marketSlug": "nfl-car-min-2026-12-06",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.265,
+          "home": 0.735,
+          "volume": 89580,
+          "at": "2026-12-04T10:41:32.949Z"
+        }
       },
       {
         "id": "401873105",
@@ -602,6 +585,28 @@
         "tier": "other",
         "reasons": [
           "Should be close"
+        ]
+      },
+      {
+        "id": "401873109",
+        "kickoff": "2026-12-11T01:15Z",
+        "network": "Prime Video",
+        "away": {
+          "abbr": "MIN",
+          "name": "Vikings",
+          "color": "#4F2683",
+          "rec": "8-3"
+        },
+        "home": {
+          "abbr": "NE",
+          "name": "Patriots",
+          "color": "#002244",
+          "rec": "6-5"
+        },
+        "score": 56,
+        "tier": "other",
+        "reasons": [
+          "Projected coin flip"
         ]
       },
       {
@@ -1325,22 +1330,14 @@
               "city": "Kansas City",
               "name": "Chiefs",
               "color": "#E31837",
-              "w": 8,
+              "w": 9,
               "l": 3,
               "t": 0,
-              "pf": 281,
-              "pa": 176,
+              "pf": 298,
+              "pa": 186,
               "rank": 4,
               "heat": "Warm",
               "last3": [
-                {
-                  "week": 10,
-                  "result": "W",
-                  "for": 35,
-                  "against": 13,
-                  "opp": "ATL",
-                  "home": false
-                },
                 {
                   "week": 11,
                   "result": "W",
@@ -1356,19 +1353,27 @@
                   "against": 13,
                   "opp": "BUF",
                   "home": false
+                },
+                {
+                  "week": 13,
+                  "result": "W",
+                  "for": 17,
+                  "against": 10,
+                  "opp": "LAR",
+                  "home": false
                 }
               ],
-              "story": "The Chiefs are 8-3 but lost 13-10 at BUF on a 57-yard field goal as time expired.",
+              "story": "The Chiefs are 9-3 after beating LAR 17-10 in Justin Tucker's debut, where he hit three field goals.",
               "player": {
                 "name": "Patrick Mahomes",
                 "pos": "QB",
-                "line": "16/29 for 174 yds in the 13-10 loss at BUF"
+                "line": "315 yds and 2 INT in the 17-10 win at LAR"
               },
               "next": {
-                "opp": "LAR",
+                "opp": "CIN",
                 "home": false,
-                "kickoff": "2026-12-04T01:15Z",
-                "network": "Prime Video"
+                "kickoff": "2026-12-13T18:00Z",
+                "network": "Fox"
               }
             },
             {
@@ -2195,21 +2200,13 @@
               "name": "Rams",
               "color": "#003594",
               "w": 7,
-              "l": 4,
+              "l": 5,
               "t": 0,
-              "pf": 274,
-              "pa": 200,
+              "pf": 284,
+              "pa": 217,
               "rank": 10,
-              "heat": "Hot",
+              "heat": "Steady",
               "last3": [
-                {
-                  "week": 10,
-                  "result": "W",
-                  "for": 34,
-                  "against": 6,
-                  "opp": "ARI",
-                  "home": false
-                },
                 {
                   "week": 11,
                   "result": "BYE"
@@ -2221,19 +2218,27 @@
                   "against": 13,
                   "opp": "GB",
                   "home": true
+                },
+                {
+                  "week": 13,
+                  "result": "L",
+                  "for": 10,
+                  "against": 17,
+                  "opp": "KC",
+                  "home": true
                 }
               ],
-              "story": "The Rams have won five straight, beating GB 26-13 after rushing for a season-high 241 yards.",
+              "story": "The Rams are 7-5 after a 17-10 loss to KC, and Stafford downplayed injury concerns afterward.",
               "player": {
                 "name": "Blake Corum",
                 "pos": "RB",
-                "line": "32 carries, 184 yds and a TD vs GB"
+                "line": "107 yds on 19 carries vs KC"
               },
               "next": {
-                "opp": "KC",
-                "home": true,
-                "kickoff": "2026-12-04T01:15Z",
-                "network": "Prime Video"
+                "opp": "SF",
+                "home": false,
+                "kickoff": "2026-12-13T21:25Z",
+                "network": "Fox"
               }
             },
             {

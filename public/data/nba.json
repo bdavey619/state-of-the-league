@@ -4,13 +4,13 @@
   "seasonLabel": "2026-27",
   "week": null,
   "badge": "2026-27",
-  "kicker": "2026-27 · through Wed, Dec 2",
-  "throughLabel": "through Wed, Dec 2",
+  "kicker": "2026-27 · through Thu, Dec 3",
+  "throughLabel": "through Thu, Dec 3",
   "formNote": "Hot/cold reads each team's last 10 games, weighting recent games more and factoring in margin.",
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-03T21:02:07.223Z",
+  "updatedAt": "2026-12-04T10:41:57.851Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -372,6 +372,80 @@
     "window": "next 48 hours",
     "games": [
       {
+        "id": "401909452",
+        "kickoff": "2026-12-06T00:30Z",
+        "network": "Prime Video",
+        "away": {
+          "abbr": "BOS",
+          "name": "Celtics",
+          "color": "#007A33",
+          "rec": "14-8"
+        },
+        "home": {
+          "abbr": "DET",
+          "name": "Pistons",
+          "color": "#C8102E",
+          "rec": "14-7"
+        },
+        "score": 75,
+        "tier": "worth",
+        "reasons": [
+          "Top-8 vs top-8",
+          "Projected coin flip",
+          "East seeding battle"
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nba-bos-det-2026-12-05",
+          "slug": "nba-bos-det-2026-12-05",
+          "marketSlug": "nba-bos-det-2026-12-05",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.575,
+          "home": 0.425,
+          "volume": 7284,
+          "at": "2026-12-04T10:41:57.851Z"
+        }
+      },
+      {
+        "id": "401909453",
+        "kickoff": "2026-12-06T03:00Z",
+        "network": "Prime Video",
+        "away": {
+          "abbr": "MEM",
+          "name": "Grizzlies",
+          "color": "#5D76A9",
+          "rec": "15-8"
+        },
+        "home": {
+          "abbr": "POR",
+          "name": "Trail Blazers",
+          "color": "#E03A3E",
+          "rec": "15-7"
+        },
+        "score": 71,
+        "tier": "worth",
+        "reasons": [
+          "Top-8 vs top-8",
+          "Should be close",
+          "West seeding battle"
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nba-mem-por-2026-12-05",
+          "slug": "nba-mem-por-2026-12-05",
+          "marketSlug": "nba-mem-por-2026-12-05",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.365,
+          "home": 0.635,
+          "volume": 1868,
+          "at": "2026-12-04T10:41:57.851Z"
+        }
+      },
+      {
         "id": "401909451",
         "kickoff": "2026-12-05T02:30Z",
         "network": "Prime Video",
@@ -404,8 +478,8 @@
           ],
           "away": 0.755,
           "home": 0.245,
-          "volume": 9821,
-          "at": "2026-12-03T21:02:07.223Z"
+          "volume": 63050,
+          "at": "2026-12-04T10:41:57.851Z"
         }
       },
       {
@@ -430,99 +504,6 @@
           "Two winning teams",
           "Should be close",
           "Maxey vs Johnson"
-        ],
-        "polymarket": {
-          "url": "https://polymarket.com/event/nba-phi-atl-2026-12-04",
-          "slug": "nba-phi-atl-2026-12-04",
-          "marketSlug": "nba-phi-atl-2026-12-04",
-          "sides": [
-            "away",
-            "home"
-          ],
-          "away": 0.545,
-          "home": 0.455,
-          "volume": 11828,
-          "at": "2026-12-03T21:02:07.223Z"
-        }
-      },
-      {
-        "id": "401910086",
-        "kickoff": "2026-12-04T00:30Z",
-        "network": "MNMT",
-        "away": {
-          "abbr": "WSH",
-          "name": "Wizards",
-          "color": "#002B5C",
-          "rec": "7-14"
-        },
-        "home": {
-          "abbr": "MIA",
-          "name": "Heat",
-          "color": "#98002E",
-          "rec": "13-7"
-        },
-        "score": 49,
-        "tier": "other",
-        "reasons": [
-          "Davis vs Antetokounmpo"
-        ],
-        "polymarket": {
-          "url": "https://polymarket.com/event/nba-was-mia-2026-12-03",
-          "slug": "nba-was-mia-2026-12-03",
-          "marketSlug": "nba-was-mia-2026-12-03",
-          "sides": [
-            "away",
-            "home"
-          ],
-          "away": 0.205,
-          "home": 0.795,
-          "volume": 207483,
-          "at": "2026-12-03T21:02:07.223Z"
-        }
-      },
-      {
-        "id": "401910087",
-        "kickoff": "2026-12-04T01:00Z",
-        "network": "NBA TV",
-        "away": {
-          "abbr": "CLE",
-          "name": "Cavaliers",
-          "color": "#860038",
-          "rec": "9-12"
-        },
-        "home": {
-          "abbr": "CHI",
-          "name": "Bulls",
-          "color": "#CE1141",
-          "rec": "8-12"
-        },
-        "score": 49,
-        "tier": "other",
-        "reasons": [
-          "Projected coin flip",
-          "Donovan Mitchell"
-        ]
-      },
-      {
-        "id": "401910089",
-        "kickoff": "2026-12-04T03:00Z",
-        "network": "KUNP 16",
-        "away": {
-          "abbr": "UTAH",
-          "name": "Jazz",
-          "color": "#3E2680",
-          "rec": "5-17"
-        },
-        "home": {
-          "abbr": "POR",
-          "name": "Trail Blazers",
-          "color": "#E03A3E",
-          "rec": "14-7"
-        },
-        "score": 40,
-        "tier": "other",
-        "reasons": [
-          "Deni Avdija"
         ]
       }
     ]
@@ -559,12 +540,12 @@
       "name": "Giannis Antetokounmpo",
       "pos": "F",
       "team": "MIA",
-      "gp": 19,
-      "ppg": 28.4,
-      "rpg": 12.8,
-      "apg": 5.2,
+      "gp": 20,
+      "ppg": 28.5,
+      "rpg": 12.9,
+      "apg": 5.1,
       "ts": 63.8,
-      "gs": 25,
+      "gs": 24.8,
       "trend": "flat"
     },
     {
@@ -621,19 +602,6 @@
     },
     {
       "rank": 8,
-      "name": "Anthony Davis",
-      "pos": "F",
-      "team": "WSH",
-      "gp": 18,
-      "ppg": 25.3,
-      "rpg": 10.1,
-      "apg": 2.3,
-      "ts": 60.4,
-      "gs": 20.9,
-      "trend": "flat"
-    },
-    {
-      "rank": 9,
       "name": "Alperen Sengun",
       "pos": "C",
       "team": "HOU",
@@ -646,7 +614,7 @@
       "trend": "flat"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "name": "Scottie Barnes",
       "pos": "F",
       "team": "TOR",
@@ -657,6 +625,19 @@
       "ts": 56.5,
       "gs": 20.8,
       "trend": "up"
+    },
+    {
+      "rank": 10,
+      "name": "Anthony Davis",
+      "pos": "F",
+      "team": "WSH",
+      "gp": 19,
+      "ppg": 24.9,
+      "rpg": 10.3,
+      "apg": 2.4,
+      "ts": 59.8,
+      "gs": 20.7,
+      "trend": "flat"
     },
     {
       "rank": 11,
@@ -896,9 +877,9 @@
               "t": 0,
               "pf": 2361,
               "pa": 2342,
-              "rank": 18,
+              "rank": 19,
               "heat": "Cool",
-              "seed": 10,
+              "seed": 9,
               "form": "3-7",
               "trend": [
                 1,
@@ -1046,12 +1027,12 @@
               "city": "Cleveland",
               "name": "Cavaliers",
               "color": "#860038",
-              "w": 9,
+              "w": 10,
               "l": 12,
               "t": 0,
-              "pf": 2456,
-              "pa": 2471,
-              "rank": 20,
+              "pf": 2572,
+              "pa": 2575,
+              "rank": 18,
               "heat": "Cool",
               "seed": 8,
               "form": "4-6",
@@ -1076,19 +1057,20 @@
                 0,
                 -1,
                 -2,
-                -3
+                -3,
+                -2
               ],
-              "story": "The Cavaliers have lost 4 straight and sit 9-12, with Evan Mobley expected back in 1-2 weeks.",
+              "story": "The Cavaliers are 10-12 with a -3 point differential and just snapped a 4-game skid, beating CHI 116-104.",
               "player": {
-                "name": "Evan Mobley",
-                "pos": "C",
-                "line": "Expected back in 1-2 weeks; 16.9 pts in 12 games"
+                "name": "Donovan Mitchell",
+                "pos": "G",
+                "line": "25 pts per game and 22 in the win over CHI"
               },
               "next": {
-                "opp": "CHI",
-                "home": false,
-                "kickoff": "2026-12-04T01:00Z",
-                "network": "NBA TV"
+                "opp": "ORL",
+                "home": true,
+                "kickoff": "2026-12-06T23:00Z",
+                "network": "DAZN CLE"
               }
             },
             {
@@ -1097,14 +1079,14 @@
               "name": "Bulls",
               "color": "#CE1141",
               "w": 8,
-              "l": 12,
+              "l": 13,
               "t": 0,
-              "pf": 2326,
-              "pa": 2430,
-              "rank": 21,
-              "heat": "Warm",
-              "seed": 9,
-              "form": "7-3",
+              "pf": 2430,
+              "pa": 2546,
+              "rank": 22,
+              "heat": "Steady",
+              "seed": 10,
+              "form": "6-4",
               "trend": [
                 -1,
                 0,
@@ -1125,19 +1107,20 @@
                 -7,
                 -6,
                 -5,
-                -4
+                -4,
+                -5
               ],
-              "story": "The Bulls have won 4 straight to reach 8-12, though their point differential is still -104.",
+              "story": "The Bulls are 8-13 with a -5.5 point differential per game despite going 6-4 over their last 10.",
               "player": {
-                "name": "Matas Buzelis",
+                "name": "Jalen Smith",
                 "pos": "F",
-                "line": "26 pts vs NY; 16.5 pts per game across 20 games"
+                "line": "14.4 pts and 7.6 reb per game; 13 pts, 10 reb vs CLE"
               },
               "next": {
-                "opp": "CLE",
+                "opp": "BKN",
                 "home": true,
-                "kickoff": "2026-12-04T01:00Z",
-                "network": "NBA TV"
+                "kickoff": "2026-12-08T01:00Z",
+                "network": "DAZN (YES)"
               }
             },
             {
@@ -1150,7 +1133,7 @@
               "t": 0,
               "pf": 2468,
               "pa": 2528,
-              "rank": 22,
+              "rank": 21,
               "heat": "Steady",
               "seed": 11,
               "form": "4-6",
@@ -1253,11 +1236,11 @@
               "city": "Miami",
               "name": "Heat",
               "color": "#98002E",
-              "w": 13,
+              "w": 14,
               "l": 7,
               "t": 0,
-              "pf": 2372,
-              "pa": 2346,
+              "pf": 2497,
+              "pa": 2467,
               "rank": 10,
               "heat": "Hot",
               "seed": 3,
@@ -1282,19 +1265,20 @@
                 3,
                 4,
                 5,
-                6
+                6,
+                7
               ],
-              "story": "The Heat are 13-7 and 9-1 in their last 10, though the +26 point differential is modest.",
+              "story": "The Heat have won 4 straight and are 14-7, but their +30 point differential is modest for that record.",
               "player": {
                 "name": "Giannis Antetokounmpo",
                 "pos": "F",
-                "line": "28.4 pts and 12.8 reb per game over 19 games"
+                "line": "29 pts and 13 reb vs WSH"
               },
               "next": {
-                "opp": "WSH",
-                "home": true,
-                "kickoff": "2026-12-04T00:30Z",
-                "network": "MNMT"
+                "opp": "IND",
+                "home": false,
+                "kickoff": "2026-12-08T00:00Z",
+                "network": "Peacock"
               }
             },
             {
@@ -1357,7 +1341,7 @@
               "t": 0,
               "pf": 2154,
               "pa": 2198,
-              "rank": 15,
+              "rank": 14,
               "heat": "Warm",
               "seed": 7,
               "form": "7-3",
@@ -1402,11 +1386,11 @@
               "name": "Wizards",
               "color": "#002B5C",
               "w": 7,
-              "l": 14,
+              "l": 15,
               "t": 0,
-              "pf": 2296,
-              "pa": 2439,
-              "rank": 25,
+              "pf": 2417,
+              "pa": 2564,
+              "rank": 24,
               "heat": "Cool",
               "seed": 12,
               "form": "3-7",
@@ -1431,18 +1415,19 @@
                 -4,
                 -5,
                 -6,
-                -7
+                -7,
+                -8
               ],
-              "story": "The Wizards are 7-14 and lost 115-103 at CHA in interim coach Adam Caporn's debut after Keefe's firing.",
+              "story": "The Wizards are 7-15 and have lost 4 straight, most recently 125-121 at MIA.",
               "player": {
                 "name": "Anthony Davis",
                 "pos": "F",
-                "line": "20 pts, 10 reb and 7 ast vs CHA"
+                "line": "19 pts and 14 reb vs MIA"
               },
               "next": {
-                "opp": "MIA",
+                "opp": "NY",
                 "home": false,
-                "kickoff": "2026-12-04T00:30Z",
+                "kickoff": "2026-12-06T23:00Z",
                 "network": "MNMT"
               }
             },
@@ -1563,11 +1548,11 @@
               "city": "Portland",
               "name": "Trail Blazers",
               "color": "#E03A3E",
-              "w": 14,
+              "w": 15,
               "l": 7,
               "t": 0,
-              "pf": 2434,
-              "pa": 2303,
+              "pf": 2552,
+              "pa": 2412,
               "rank": 5,
               "heat": "Warm",
               "seed": 5,
@@ -1593,19 +1578,20 @@
                 6,
                 7,
                 8,
-                7
+                7,
+                8
               ],
-              "story": "The Trail Blazers are 14-7 with a +6.2 margin per game, and lost 113-104 to MIN on Tuesday.",
+              "story": "The Trail Blazers are 15-7 with a +140 point differential and beat UTAH 118-109 on Dec 3.",
               "player": {
                 "name": "Deni Avdija",
                 "pos": "F",
-                "line": "20 pts, 15 reb and 7 ast vs MIN"
+                "line": "27 pts, 8 reb and 10 ast vs UTAH"
               },
               "next": {
-                "opp": "UTAH",
+                "opp": "MEM",
                 "home": true,
-                "kickoff": "2026-12-04T03:00Z",
-                "network": "KUNP 16"
+                "kickoff": "2026-12-06T03:00Z",
+                "network": "Prime Video"
               }
             },
             {
@@ -1667,7 +1653,7 @@
               "t": 0,
               "pf": 2478,
               "pa": 2436,
-              "rank": 14,
+              "rank": 15,
               "heat": "Cool",
               "seed": 10,
               "form": "3-7",
@@ -1714,12 +1700,12 @@
               "name": "Jazz",
               "color": "#3E2680",
               "w": 5,
-              "l": 17,
+              "l": 18,
               "t": 0,
-              "pf": 2382,
-              "pa": 2527,
-              "rank": 24,
-              "heat": "Steady",
+              "pf": 2491,
+              "pa": 2645,
+              "rank": 25,
+              "heat": "Cool",
               "seed": 14,
               "form": "4-6",
               "trend": [
@@ -1744,19 +1730,20 @@
                 -13,
                 -14,
                 -13,
-                -12
+                -12,
+                -13
               ],
-              "story": "The Jazz are 5-17 but have won two straight, beating GS 114-110 after trailing by 21.",
+              "story": "The Jazz are 5-18 with a -154 point differential, though they are 4-6 in their last 10.",
               "player": {
                 "name": "Keyonte George",
                 "pos": "G",
-                "line": "21 pts and 6.5 ast per game; 18 pts vs GS"
+                "line": "21 pts and 6.3 ast per game; 19 pts vs POR"
               },
               "next": {
-                "opp": "POR",
-                "home": false,
-                "kickoff": "2026-12-04T03:00Z",
-                "network": "KUNP 16"
+                "opp": "MIL",
+                "home": true,
+                "kickoff": "2026-12-06T22:00Z",
+                "network": "KJZZ-TV"
               }
             }
           ]
@@ -1825,7 +1812,7 @@
               "t": 0,
               "pf": 2329,
               "pa": 2348,
-              "rank": 19,
+              "rank": 20,
               "heat": "Cool",
               "seed": 9,
               "form": "3-7",
