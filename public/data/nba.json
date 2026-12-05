@@ -10,7 +10,7 @@
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-05T13:24:55.736Z",
+  "updatedAt": "2026-12-05T21:17:23.100Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -293,20 +293,6 @@
       "kind": "lead",
       "weight": 5,
       "text": "The Trail Blazers took over first place in the West Northwest."
-    },
-    {
-      "at": "2026-11-14T13:25:08.108Z",
-      "abbr": "SAC",
-      "kind": "streak",
-      "weight": 3,
-      "text": "The Kings have lost 5 straight."
-    },
-    {
-      "at": "2026-11-14T13:25:08.108Z",
-      "abbr": "NO",
-      "kind": "streak",
-      "weight": 3,
-      "text": "The Pelicans have lost 5 straight."
     }
   ],
   "recap": {
@@ -376,8 +362,8 @@
           ],
           "away": 0.655,
           "home": 0.345,
-          "volume": 217348,
-          "at": "2026-12-05T13:24:55.736Z"
+          "volume": 377869,
+          "at": "2026-12-05T21:17:23.100Z"
         }
       },
       {
@@ -411,10 +397,10 @@
             "away",
             "home"
           ],
-          "away": 0.385,
-          "home": 0.615,
-          "volume": 52248,
-          "at": "2026-12-05T13:24:55.736Z"
+          "away": 0.395,
+          "home": 0.605,
+          "volume": 248547,
+          "at": "2026-12-05T21:17:23.100Z"
         }
       },
       {

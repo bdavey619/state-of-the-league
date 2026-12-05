@@ -364,20 +364,6 @@
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "events": [
     {
-      "at": "2026-11-14T13:25:08.108Z",
-      "abbr": "SAC",
-      "kind": "streak",
-      "weight": 3,
-      "text": "The Kings have lost 5 straight."
-    },
-    {
-      "at": "2026-11-14T13:25:08.108Z",
-      "abbr": "NO",
-      "kind": "streak",
-      "weight": 3,
-      "text": "The Pelicans have lost 5 straight."
-    },
-    {
       "at": "2026-11-15T13:25:38.302Z",
       "abbr": "POR",
       "kind": "lead",
