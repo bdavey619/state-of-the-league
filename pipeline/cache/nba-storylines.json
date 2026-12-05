@@ -338,14 +338,14 @@
     }
   },
   "SA": {
-    "key": "401910088|401909451",
+    "key": "401909451|401910102",
     "result": {
       "abbr": "SA",
-      "story": "The Spurs are 18-5 and lead the West with the league's best point differential, +10.5 per game.",
+      "story": "The Spurs are 19-5 with the NBA's best margin, +10.4 per game, and beat DAL 129-122 in the Cup quarters.",
       "player": {
         "name": "Victor Wembanyama",
         "pos": "F",
-        "line": "34 pts and 11 reb vs TOR"
+        "line": "40 pts vs DAL; 31.4 pts and 12.2 reb per game this season"
       },
       "source": "claude"
     }
@@ -364,14 +364,14 @@
     }
   },
   "DAL": {
-    "key": "401910079|401909451",
+    "key": "401909451|none",
     "result": {
       "abbr": "DAL",
-      "story": "The Mavericks are 12-9 despite a -10 point differential, and have lost 2 straight.",
+      "story": "The Mavericks are 12-10 with a -17 point differential and have lost 3 straight, the last 129-122 to SA.",
       "player": {
         "name": "Cooper Flagg",
         "pos": "F",
-        "line": "28 pts, 8 reb and 10 ast vs ORL"
+        "line": "38 pts, 7 reb, 8 ast vs SA; 25.2 pts per game"
       },
       "source": "claude"
     }

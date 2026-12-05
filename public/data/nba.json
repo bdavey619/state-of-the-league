@@ -10,7 +10,7 @@
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-05T02:56:25.937Z",
+  "updatedAt": "2026-12-05T13:24:55.736Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -374,10 +374,10 @@
             "away",
             "home"
           ],
-          "away": 0.625,
-          "home": 0.375,
-          "volume": 63480,
-          "at": "2026-12-05T02:56:25.937Z"
+          "away": 0.655,
+          "home": 0.345,
+          "volume": 217348,
+          "at": "2026-12-05T13:24:55.736Z"
         }
       },
       {
@@ -411,47 +411,10 @@
             "away",
             "home"
           ],
-          "away": 0.395,
-          "home": 0.605,
-          "volume": 6269,
-          "at": "2026-12-05T02:56:25.937Z"
-        }
-      },
-      {
-        "id": "401909451",
-        "kickoff": "2026-12-05T02:30Z",
-        "network": "Prime Video",
-        "away": {
-          "abbr": "SA",
-          "name": "Spurs",
-          "color": "#8A8D8F",
-          "rec": "18-5"
-        },
-        "home": {
-          "abbr": "DAL",
-          "name": "Mavericks",
-          "color": "#00538C",
-          "rec": "12-9"
-        },
-        "score": 68,
-        "tier": "worth",
-        "reasons": [
-          "Two winning teams",
-          "Should be close",
-          "Wembanyama vs Flagg"
-        ],
-        "polymarket": {
-          "url": "https://polymarket.com/event/nba-sas-dal-2026-12-04",
-          "slug": "nba-sas-dal-2026-12-04",
-          "marketSlug": "nba-sas-dal-2026-12-04",
-          "sides": [
-            "away",
-            "home"
-          ],
-          "away": 0.775,
-          "home": 0.225,
-          "volume": 1117425,
-          "at": "2026-12-05T02:56:25.937Z"
+          "away": 0.385,
+          "home": 0.615,
+          "volume": 52248,
+          "at": "2026-12-05T13:24:55.736Z"
         }
       },
       {
@@ -470,11 +433,11 @@
           "color": "#007AC1",
           "rec": "11-11"
         },
-        "score": 61,
+        "score": 62,
         "tier": "other",
         "reasons": [
-          "Projected coin flip",
           "Two winning teams",
+          "Projected coin flip",
           "Doncic vs Gilgeous-Alexander"
         ]
       },
@@ -517,7 +480,7 @@
           "color": "#860038",
           "rec": "10-12"
         },
-        "score": 44,
+        "score": 45,
         "tier": "other",
         "reasons": [
           "Should be close",
@@ -618,13 +581,13 @@
       "name": "Victor Wembanyama",
       "pos": "F",
       "team": "SA",
-      "gp": 21,
-      "ppg": 31,
-      "rpg": 12.5,
-      "apg": 3.2,
-      "ts": 62.6,
-      "gs": 28.2,
-      "trend": "up"
+      "gp": 22,
+      "ppg": 31.4,
+      "rpg": 12.2,
+      "apg": 3.1,
+      "ts": 63.2,
+      "gs": 28.4,
+      "trend": "flat"
     },
     {
       "rank": 2,
@@ -696,13 +659,13 @@
       "name": "Cooper Flagg",
       "pos": "F",
       "team": "DAL",
-      "gp": 20,
-      "ppg": 24.6,
+      "gp": 21,
+      "ppg": 25.2,
       "rpg": 6.5,
       "apg": 6.9,
-      "ts": 58.6,
-      "gs": 21.2,
-      "trend": "flat"
+      "ts": 59,
+      "gs": 21.6,
+      "trend": "up"
     },
     {
       "rank": 8,
@@ -1447,7 +1410,7 @@
               "t": 0,
               "pf": 2154,
               "pa": 2198,
-              "rank": 14,
+              "rank": 13,
               "heat": "Warm",
               "seed": 7,
               "form": "7-3",
@@ -1712,7 +1675,7 @@
               "pa": 2304,
               "rank": 16,
               "heat": "Cool",
-              "seed": 8,
+              "seed": 7,
               "form": "5-5",
               "trend": [
                 -1,
@@ -1759,7 +1722,7 @@
               "t": 0,
               "pf": 2478,
               "pa": 2436,
-              "rank": 15,
+              "rank": 14,
               "heat": "Cool",
               "seed": 10,
               "form": "3-7",
@@ -2118,11 +2081,11 @@
               "city": "San Antonio",
               "name": "Spurs",
               "color": "#8A8D8F",
-              "w": 18,
+              "w": 19,
               "l": 5,
               "t": 0,
-              "pf": 2698,
-              "pa": 2456,
+              "pf": 2827,
+              "pa": 2578,
               "rank": 1,
               "heat": "Warm",
               "seed": 1,
@@ -2150,19 +2113,20 @@
                 12,
                 13,
                 12,
-                13
+                13,
+                14
               ],
-              "story": "The Spurs are 18-5 and lead the West with the league's best point differential, +10.5 per game.",
+              "story": "The Spurs are 19-5 with the NBA's best margin, +10.4 per game, and beat DAL 129-122 in the Cup quarters.",
               "player": {
                 "name": "Victor Wembanyama",
                 "pos": "F",
-                "line": "34 pts and 11 reb vs TOR"
+                "line": "40 pts vs DAL; 31.4 pts and 12.2 reb per game this season"
               },
               "next": {
-                "opp": "DAL",
-                "home": false,
-                "kickoff": "2026-12-05T02:30Z",
-                "network": "Prime Video"
+                "opp": "LAC",
+                "home": true,
+                "kickoff": "2026-12-14T00:00Z",
+                "network": "DAZN SAS"
               }
             },
             {
@@ -2274,13 +2238,13 @@
               "name": "Mavericks",
               "color": "#00538C",
               "w": 12,
-              "l": 9,
+              "l": 10,
               "t": 0,
-              "pf": 2341,
-              "pa": 2351,
-              "rank": 13,
+              "pf": 2463,
+              "pa": 2480,
+              "rank": 15,
               "heat": "Steady",
-              "seed": 7,
+              "seed": 8,
               "form": "5-5",
               "trend": [
                 -1,
@@ -2303,20 +2267,16 @@
                 4,
                 5,
                 4,
-                3
+                3,
+                2
               ],
-              "story": "The Mavericks are 12-9 despite a -10 point differential, and have lost 2 straight.",
+              "story": "The Mavericks are 12-10 with a -17 point differential and have lost 3 straight, the last 129-122 to SA.",
               "player": {
                 "name": "Cooper Flagg",
                 "pos": "F",
-                "line": "28 pts, 8 reb and 10 ast vs ORL"
+                "line": "38 pts, 7 reb, 8 ast vs SA; 25.2 pts per game"
               },
-              "next": {
-                "opp": "SA",
-                "home": true,
-                "kickoff": "2026-12-05T02:30Z",
-                "network": "Prime Video"
-              }
+              "next": null
             },
             {
               "abbr": "NO",

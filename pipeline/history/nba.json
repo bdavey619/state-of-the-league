@@ -148,7 +148,7 @@
       "w": 10,
       "l": 10,
       "t": 0,
-      "rank": 14,
+      "rank": 13,
       "heat": "Warm",
       "place": 3,
       "division": "East Southeast",
@@ -214,13 +214,13 @@
       "division": "West Northwest",
       "streak": "L3",
       "pct": 0.55,
-      "seed": 8
+      "seed": 7
     },
     "OKC": {
       "w": 11,
       "l": 11,
       "t": 0,
-      "rank": 15,
+      "rank": 14,
       "heat": "Cool",
       "place": 4,
       "division": "West Northwest",
@@ -301,15 +301,15 @@
       "seed": 15
     },
     "SA": {
-      "w": 18,
+      "w": 19,
       "l": 5,
       "t": 0,
       "rank": 1,
       "heat": "Warm",
       "place": 1,
       "division": "West Southwest",
-      "streak": "W1",
-      "pct": 0.782608695652174,
+      "streak": "W2",
+      "pct": 0.7916666666666666,
       "seed": 1
     },
     "HOU": {
@@ -338,15 +338,15 @@
     },
     "DAL": {
       "w": 12,
-      "l": 9,
+      "l": 10,
       "t": 0,
-      "rank": 13,
+      "rank": 15,
       "heat": "Steady",
       "place": 4,
       "division": "West Southwest",
-      "streak": "L2",
-      "pct": 0.5714285714285714,
-      "seed": 7
+      "streak": "L3",
+      "pct": 0.5454545454545454,
+      "seed": 8
     },
     "NO": {
       "w": 7,
