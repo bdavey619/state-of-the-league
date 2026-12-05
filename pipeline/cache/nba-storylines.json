@@ -1,13 +1,13 @@
 {
   "PHI": {
-    "key": "401910077|401909450",
+    "key": "401909450|401910092",
     "result": {
       "abbr": "PHI",
-      "story": "The 76ers are 18-5 and first in the East, but their +48 point differential is modest for that record.",
+      "story": "The 76ers are 18-6 and first in the East, but a +39 point differential suggests the record flatters them.",
       "player": {
         "name": "Tyrese Maxey",
         "pos": "G",
-        "line": "25.1 ppg; 26 pts, 11 reb, 7 ast vs DEN"
+        "line": "24.7 ppg and 5.7 apg across 23 games"
       },
       "source": "claude"
     }
@@ -130,14 +130,14 @@
     }
   },
   "ATL": {
-    "key": "401910085|401909450",
+    "key": "401909450|401910097",
     "result": {
       "abbr": "ATL",
-      "story": "The Hawks are 13-8 with a +65 differential but lost 105-100 at MIA and 127-119 to IND.",
+      "story": "The Hawks are 14-8 with a +74 point differential and beat PHI 107-98 on Dec 4 after consecutive losses.",
       "player": {
         "name": "Jalen Johnson",
         "pos": "F",
-        "line": "26 pts and 8 reb vs IND; 20.7 pts per game this year"
+        "line": "23 pts, 9 reb and 6 ast vs PHI"
       },
       "source": "claude"
     }

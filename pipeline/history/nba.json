@@ -2,14 +2,14 @@
   "snapshot": {
     "PHI": {
       "w": 18,
-      "l": 5,
+      "l": 6,
       "t": 0,
-      "rank": 9,
+      "rank": 11,
       "heat": "Warm",
       "place": 1,
       "division": "East Atlantic",
-      "streak": "W2",
-      "pct": 0.782608695652174,
+      "streak": "L1",
+      "pct": 0.75,
       "seed": 1
     },
     "BOS": {
@@ -124,7 +124,7 @@
       "w": 14,
       "l": 7,
       "t": 0,
-      "rank": 10,
+      "rank": 9,
       "heat": "Hot",
       "place": 1,
       "division": "East Southeast",
@@ -133,15 +133,15 @@
       "seed": 3
     },
     "ATL": {
-      "w": 13,
+      "w": 14,
       "l": 8,
       "t": 0,
-      "rank": 11,
+      "rank": 10,
       "heat": "Warm",
       "place": 2,
       "division": "East Southeast",
-      "streak": "L2",
-      "pct": 0.6190476190476191,
+      "streak": "W1",
+      "pct": 0.6363636363636364,
       "seed": 5
     },
     "ORL": {
