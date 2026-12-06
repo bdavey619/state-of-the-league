@@ -4,13 +4,13 @@
   "seasonLabel": "2026-27",
   "week": null,
   "badge": "2026-27",
-  "kicker": "2026-27 · through Fri, Dec 4",
-  "throughLabel": "through Fri, Dec 4",
+  "kicker": "2026-27 · through Sat, Dec 5",
+  "throughLabel": "through Sat, Dec 5",
   "formNote": "Hot/cold reads each team's last 10 games, weighting recent games more and factoring in margin.",
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-06T02:26:48.100Z",
+  "updatedAt": "2026-12-06T13:24:59.797Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -330,80 +330,6 @@
     "window": "next 48 hours",
     "games": [
       {
-        "id": "401909452",
-        "kickoff": "2026-12-06T00:30Z",
-        "network": "Prime Video",
-        "away": {
-          "abbr": "BOS",
-          "name": "Celtics",
-          "color": "#007A33",
-          "rec": "14-8"
-        },
-        "home": {
-          "abbr": "DET",
-          "name": "Pistons",
-          "color": "#C8102E",
-          "rec": "14-7"
-        },
-        "score": 75,
-        "tier": "worth",
-        "reasons": [
-          "Top-8 vs top-8",
-          "Projected coin flip",
-          "East seeding battle"
-        ],
-        "polymarket": {
-          "url": "https://polymarket.com/event/nba-bos-det-2026-12-05",
-          "slug": "nba-bos-det-2026-12-05",
-          "marketSlug": "nba-bos-det-2026-12-05",
-          "sides": [
-            "away",
-            "home"
-          ],
-          "away": 0.785,
-          "home": 0.215,
-          "volume": 3068417,
-          "at": "2026-12-06T02:26:48.100Z"
-        }
-      },
-      {
-        "id": "401909453",
-        "kickoff": "2026-12-06T03:00Z",
-        "network": "Prime Video",
-        "away": {
-          "abbr": "MEM",
-          "name": "Grizzlies",
-          "color": "#5D76A9",
-          "rec": "15-8"
-        },
-        "home": {
-          "abbr": "POR",
-          "name": "Trail Blazers",
-          "color": "#E03A3E",
-          "rec": "15-7"
-        },
-        "score": 71,
-        "tier": "worth",
-        "reasons": [
-          "Top-8 vs top-8",
-          "Should be close",
-          "West seeding battle"
-        ],
-        "polymarket": {
-          "url": "https://polymarket.com/event/nba-mem-por-2026-12-05",
-          "slug": "nba-mem-por-2026-12-05",
-          "marketSlug": "nba-mem-por-2026-12-05",
-          "sides": [
-            "away",
-            "home"
-          ],
-          "away": 0.405,
-          "home": 0.595,
-          "volume": 498850,
-          "at": "2026-12-06T02:26:48.100Z"
-        }
-      },
-      {
         "id": "401937101",
         "kickoff": "2026-12-07T00:00Z",
         "network": "KSBI",
@@ -448,7 +374,20 @@
         "reasons": [
           "Rockets have won 5 straight",
           "Booker vs Sengun"
-        ]
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nba-phx-hou-2026-12-06",
+          "slug": "nba-phx-hou-2026-12-06",
+          "marketSlug": "nba-phx-hou-2026-12-06",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.205,
+          "home": 0.795,
+          "volume": 49865,
+          "at": "2026-12-06T13:24:59.797Z"
+        }
       },
       {
         "id": "401937103",
@@ -471,7 +410,20 @@
         "reasons": [
           "Projected coin flip",
           "Antetokounmpo vs Siakam"
-        ]
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nba-mia-ind-2026-12-07",
+          "slug": "nba-mia-ind-2026-12-07",
+          "marketSlug": "nba-mia-ind-2026-12-07",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.535,
+          "home": 0.465,
+          "volume": 4844,
+          "at": "2026-12-06T13:24:59.797Z"
+        }
       },
       {
         "id": "401937098",
@@ -578,6 +530,50 @@
           "rec": "8-13"
         },
         "score": 28,
+        "tier": "other",
+        "reasons": [
+          "Should be close"
+        ]
+      },
+      {
+        "id": "401937102",
+        "kickoff": "2026-12-07T02:00Z",
+        "network": "",
+        "away": {
+          "abbr": "SAC",
+          "name": "Kings",
+          "color": "#5A2D81",
+          "rec": "2-19"
+        },
+        "home": {
+          "abbr": "DEN",
+          "name": "Nuggets",
+          "color": "#0E2240",
+          "rec": "11-9"
+        },
+        "score": 27,
+        "tier": "other",
+        "reasons": [
+          "Nikola Jokic"
+        ]
+      },
+      {
+        "id": "401937097",
+        "kickoff": "2026-12-06T22:00Z",
+        "network": "KJZZ-TV",
+        "away": {
+          "abbr": "MIL",
+          "name": "Bucks",
+          "color": "#00471B",
+          "rec": "5-18"
+        },
+        "home": {
+          "abbr": "UTAH",
+          "name": "Jazz",
+          "color": "#3E2680",
+          "rec": "5-18"
+        },
+        "score": 25,
         "tier": "other",
         "reasons": [
           "Should be close"
@@ -718,6 +714,19 @@
     },
     {
       "rank": 11,
+      "name": "Jayson Tatum",
+      "pos": "F",
+      "team": "BOS",
+      "gp": 21,
+      "ppg": 26,
+      "rpg": 7.1,
+      "apg": 6.9,
+      "ts": 55.6,
+      "gs": 19.6,
+      "trend": "flat"
+    },
+    {
+      "rank": 12,
       "name": "Cade Cunningham",
       "pos": "G",
       "team": "DET",
@@ -728,19 +737,6 @@
       "ts": 57.6,
       "gs": 19.6,
       "trend": "up"
-    },
-    {
-      "rank": 12,
-      "name": "Jayson Tatum",
-      "pos": "F",
-      "team": "BOS",
-      "gp": 20,
-      "ppg": 26,
-      "rpg": 7.2,
-      "apg": 6.9,
-      "ts": 55.3,
-      "gs": 19.5,
-      "trend": "flat"
     },
     {
       "rank": 13,
@@ -830,16 +826,16 @@
                 13,
                 12
               ],
-              "story": "The 76ers are 18-6 and first in the East, but a +39 point differential suggests the record flatters them.",
+              "story": "The 76ers are 18-6, first in the East, with only a +39 point differential; they lost 107-98 at ATL.",
               "player": {
                 "name": "Tyrese Maxey",
                 "pos": "G",
-                "line": "24.7 ppg and 5.7 apg across 23 games"
+                "line": "24.7 pts and 5.7 ast per game over 23 games"
               },
               "next": {
-                "opp": "ORL",
+                "opp": "DET",
                 "home": true,
-                "kickoff": "2026-12-13T00:30Z",
+                "kickoff": "2026-12-11T00:00Z",
                 "network": ""
               }
             },
@@ -848,14 +844,14 @@
               "city": "Boston",
               "name": "Celtics",
               "color": "#007A33",
-              "w": 14,
+              "w": 15,
               "l": 8,
               "t": 0,
-              "pf": 2443,
-              "pa": 2265,
-              "rank": 7,
+              "pf": 2560,
+              "pa": 2368,
+              "rank": 5,
               "heat": "Steady",
-              "seed": 4,
+              "seed": 3,
               "form": "4-6",
               "trend": [
                 -1,
@@ -879,18 +875,19 @@
                 5,
                 4,
                 5,
-                6
+                6,
+                7
               ],
-              "story": "The Celtics are 14-8 with a +178 point differential, but they are 4-6 over their last 10 games.",
+              "story": "The Celtics have won 3 straight and sit 15-8, with a +192 point differential that outpaces the record.",
               "player": {
                 "name": "Jayson Tatum",
                 "pos": "F",
-                "line": "26 ppg; 17 pts, 11 reb, 7 ast vs CHA"
+                "line": "27 pts vs DET, still early in Achilles recovery"
               },
               "next": {
-                "opp": "DET",
+                "opp": "ATL",
                 "home": false,
-                "kickoff": "2026-12-06T00:30Z",
+                "kickoff": "2026-12-09T00:00Z",
                 "network": "Prime Video"
               }
             },
@@ -1056,13 +1053,13 @@
               "name": "Pistons",
               "color": "#C8102E",
               "w": 14,
-              "l": 7,
+              "l": 8,
               "t": 0,
-              "pf": 2341,
-              "pa": 2217,
-              "rank": 6,
+              "pf": 2444,
+              "pa": 2334,
+              "rank": 8,
               "heat": "Warm",
-              "seed": 2,
+              "seed": 4,
               "form": "6-4",
               "trend": [
                 1,
@@ -1085,19 +1082,20 @@
                 6,
                 5,
                 6,
-                7
+                7,
+                6
               ],
-              "story": "The Pistons are 14-7 and second in the East, though Jalen Duren is out at least another week.",
+              "story": "The Pistons are 14-8 and lead the East Central, but lost 117-103 to BOS in the NBA Cup quarterfinal.",
               "player": {
-                "name": "Cade Cunningham",
+                "name": "Ausar Thompson",
                 "pos": "G",
-                "line": "24.2 pts and 8.3 ast per game over 15 games"
+                "line": "18 pts, 13 reb and 10 ast vs BOS"
               },
               "next": {
-                "opp": "BOS",
-                "home": true,
-                "kickoff": "2026-12-06T00:30Z",
-                "network": "Prime Video"
+                "opp": "PHI",
+                "home": false,
+                "kickoff": "2026-12-11T00:00Z",
+                "network": ""
               }
             },
             {
@@ -1321,7 +1319,7 @@
               "pa": 2467,
               "rank": 9,
               "heat": "Hot",
-              "seed": 3,
+              "seed": 2,
               "form": "9-1",
               "trend": [
                 -1,
@@ -1397,17 +1395,17 @@
                 5,
                 6
               ],
-              "story": "The Hawks are 14-8 with a +74 point differential and beat PHI 107-98 on Dec 4 after consecutive losses.",
+              "story": "The Hawks are 14-8 and beat PHI 107-98 to reach the NBA Cup semifinals.",
               "player": {
                 "name": "Jalen Johnson",
                 "pos": "F",
                 "line": "23 pts, 9 reb and 6 ast vs PHI"
               },
               "next": {
-                "opp": "POR",
-                "home": false,
-                "kickoff": "2026-12-13T03:00Z",
-                "network": "KUNP 16"
+                "opp": "BOS",
+                "home": true,
+                "kickoff": "2026-12-09T00:00Z",
+                "network": "Prime Video"
               }
             },
             {
@@ -1628,13 +1626,13 @@
               "name": "Trail Blazers",
               "color": "#E03A3E",
               "w": 15,
-              "l": 7,
+              "l": 8,
               "t": 0,
-              "pf": 2552,
-              "pa": 2412,
-              "rank": 5,
+              "pf": 2640,
+              "pa": 2514,
+              "rank": 7,
               "heat": "Warm",
-              "seed": 5,
+              "seed": 6,
               "form": "6-4",
               "trend": [
                 1,
@@ -1658,19 +1656,20 @@
                 7,
                 8,
                 7,
-                8
+                8,
+                7
               ],
-              "story": "The Trail Blazers are 15-7 with a +140 point differential and beat UTAH 118-109 on Dec 3.",
+              "story": "The Trail Blazers are 15-8 but lost 102-88 to MEM in the NBA Cup quarterfinals.",
               "player": {
                 "name": "Deni Avdija",
                 "pos": "F",
-                "line": "27 pts, 8 reb and 10 ast vs UTAH"
+                "line": "23.9 ppg; 23 pts, 9 reb and 5 ast vs MEM"
               },
               "next": {
-                "opp": "MEM",
-                "home": true,
-                "kickoff": "2026-12-06T03:00Z",
-                "network": "Prime Video"
+                "opp": "DAL",
+                "home": false,
+                "kickoff": "2026-12-11T01:00Z",
+                "network": ""
               }
             },
             {
@@ -2133,9 +2132,9 @@
                 "line": "40 pts vs DAL; 31.4 pts per game this season"
               },
               "next": {
-                "opp": "TBD",
+                "opp": "MEM",
                 "home": false,
-                "kickoff": "2026-12-08T05:00Z",
+                "kickoff": "2026-12-09T02:30Z",
                 "network": "Prime Video"
               }
             },
@@ -2195,14 +2194,14 @@
               "city": "Memphis",
               "name": "Grizzlies",
               "color": "#5D76A9",
-              "w": 15,
+              "w": 16,
               "l": 8,
               "t": 0,
-              "pf": 2676,
-              "pa": 2515,
-              "rank": 8,
+              "pf": 2778,
+              "pa": 2603,
+              "rank": 6,
               "heat": "Steady",
-              "seed": 6,
+              "seed": 5,
               "form": "6-4",
               "trend": [
                 1,
@@ -2227,18 +2226,19 @@
                 10,
                 9,
                 8,
-                7
+                7,
+                8
               ],
-              "story": "The Grizzlies are 15-8 but have dropped 3 straight, the latest a 97-89 loss at DET.",
+              "story": "The Grizzlies are 16-8 and host SA in the NBA Cup semifinals after beating POR 102-88.",
               "player": {
-                "name": "Ty Jerome",
+                "name": "Cam Spencer",
                 "pos": "G",
-                "line": "22.3 pts and 4.9 ast per game over 18 games"
+                "line": "24 pts with five 3s vs POR; 5.7 ast per game"
               },
               "next": {
-                "opp": "POR",
-                "home": false,
-                "kickoff": "2026-12-06T03:00Z",
+                "opp": "SA",
+                "home": true,
+                "kickoff": "2026-12-09T02:30Z",
                 "network": "Prime Video"
               }
             },
@@ -2280,13 +2280,18 @@
                 3,
                 2
               ],
-              "story": "The Mavericks are 12-10 with a -17 point differential and have lost 3 straight, the last 129-122 to SA.",
+              "story": "The Mavericks are 12-10 despite a -0.8 per-game margin and have lost 3 straight, the last 129-122 to SA.",
               "player": {
                 "name": "Cooper Flagg",
                 "pos": "F",
                 "line": "38 pts, 7 reb, 8 ast vs SA; 25.2 pts per game"
               },
-              "next": null
+              "next": {
+                "opp": "POR",
+                "home": true,
+                "kickoff": "2026-12-11T01:00Z",
+                "network": ""
+              }
             },
             {
               "abbr": "NO",

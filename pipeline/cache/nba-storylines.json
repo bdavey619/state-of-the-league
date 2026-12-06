@@ -1,26 +1,26 @@
 {
   "PHI": {
-    "key": "401909450|401910092",
+    "key": "401909450|401938680",
     "result": {
       "abbr": "PHI",
-      "story": "The 76ers are 18-6 and first in the East, but a +39 point differential suggests the record flatters them.",
+      "story": "The 76ers are 18-6, first in the East, with only a +39 point differential; they lost 107-98 at ATL.",
       "player": {
         "name": "Tyrese Maxey",
         "pos": "G",
-        "line": "24.7 ppg and 5.7 apg across 23 games"
+        "line": "24.7 pts and 5.7 ast per game over 23 games"
       },
       "source": "claude"
     }
   },
   "BOS": {
-    "key": "401910078|401909452",
+    "key": "401909452|401937079",
     "result": {
       "abbr": "BOS",
-      "story": "The Celtics are 14-8 with a +178 point differential, but they are 4-6 over their last 10 games.",
+      "story": "The Celtics have won 3 straight and sit 15-8, with a +192 point differential that outpaces the record.",
       "player": {
         "name": "Jayson Tatum",
         "pos": "F",
-        "line": "26 ppg; 17 pts, 11 reb, 7 ast vs CHA"
+        "line": "27 pts vs DET, still early in Achilles recovery"
       },
       "source": "claude"
     }
@@ -65,14 +65,14 @@
     }
   },
   "DET": {
-    "key": "401910076|401909452",
+    "key": "401909452|401938680",
     "result": {
       "abbr": "DET",
-      "story": "The Pistons are 14-7 and second in the East, though Jalen Duren is out at least another week.",
+      "story": "The Pistons are 14-8 and lead the East Central, but lost 117-103 to BOS in the NBA Cup quarterfinal.",
       "player": {
-        "name": "Cade Cunningham",
+        "name": "Ausar Thompson",
         "pos": "G",
-        "line": "24.2 pts and 8.3 ast per game over 15 games"
+        "line": "18 pts, 13 reb and 10 ast vs BOS"
       },
       "source": "claude"
     }
@@ -130,10 +130,10 @@
     }
   },
   "ATL": {
-    "key": "401909450|401910097",
+    "key": "401909450|401937079",
     "result": {
       "abbr": "ATL",
-      "story": "The Hawks are 14-8 with a +74 point differential and beat PHI 107-98 on Dec 4 after consecutive losses.",
+      "story": "The Hawks are 14-8 and beat PHI 107-98 to reach the NBA Cup semifinals.",
       "player": {
         "name": "Jalen Johnson",
         "pos": "F",
@@ -208,14 +208,14 @@
     }
   },
   "POR": {
-    "key": "401910089|401909453",
+    "key": "401909453|401938765",
     "result": {
       "abbr": "POR",
-      "story": "The Trail Blazers are 15-7 with a +140 point differential and beat UTAH 118-109 on Dec 3.",
+      "story": "The Trail Blazers are 15-8 but lost 102-88 to MEM in the NBA Cup quarterfinals.",
       "player": {
         "name": "Deni Avdija",
         "pos": "F",
-        "line": "27 pts, 8 reb and 10 ast vs UTAH"
+        "line": "23.9 ppg; 23 pts, 9 reb and 5 ast vs MEM"
       },
       "source": "claude"
     }
@@ -351,23 +351,23 @@
     }
   },
   "MEM": {
-    "key": "401910076|401909453",
+    "key": "401909453|401937080",
     "result": {
       "abbr": "MEM",
-      "story": "The Grizzlies are 15-8 but have dropped 3 straight, the latest a 97-89 loss at DET.",
+      "story": "The Grizzlies are 16-8 and host SA in the NBA Cup semifinals after beating POR 102-88.",
       "player": {
-        "name": "Ty Jerome",
+        "name": "Cam Spencer",
         "pos": "G",
-        "line": "22.3 pts and 4.9 ast per game over 18 games"
+        "line": "24 pts with five 3s vs POR; 5.7 ast per game"
       },
       "source": "claude"
     }
   },
   "DAL": {
-    "key": "401909451|none",
+    "key": "401909451|401938765",
     "result": {
       "abbr": "DAL",
-      "story": "The Mavericks are 12-10 with a -17 point differential and have lost 3 straight, the last 129-122 to SA.",
+      "story": "The Mavericks are 12-10 despite a -0.8 per-game margin and have lost 3 straight, the last 129-122 to SA.",
       "player": {
         "name": "Cooper Flagg",
         "pos": "F",

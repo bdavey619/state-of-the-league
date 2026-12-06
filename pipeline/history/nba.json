@@ -13,16 +13,16 @@
       "seed": 1
     },
     "BOS": {
-      "w": 14,
+      "w": 15,
       "l": 8,
       "t": 0,
-      "rank": 7,
+      "rank": 5,
       "heat": "Steady",
       "place": 2,
       "division": "East Atlantic",
-      "streak": "W2",
-      "pct": 0.6363636363636364,
-      "seed": 4
+      "streak": "W3",
+      "pct": 0.6521739130434783,
+      "seed": 3
     },
     "NY": {
       "w": 12,
@@ -62,15 +62,15 @@
     },
     "DET": {
       "w": 14,
-      "l": 7,
+      "l": 8,
       "t": 0,
-      "rank": 6,
+      "rank": 8,
       "heat": "Warm",
       "place": 1,
       "division": "East Central",
-      "streak": "W2",
-      "pct": 0.6666666666666666,
-      "seed": 2
+      "streak": "L1",
+      "pct": 0.6363636363636364,
+      "seed": 4
     },
     "CLE": {
       "w": 10,
@@ -130,7 +130,7 @@
       "division": "East Southeast",
       "streak": "W4",
       "pct": 0.6666666666666666,
-      "seed": 3
+      "seed": 2
     },
     "ATL": {
       "w": 14,
@@ -194,15 +194,15 @@
     },
     "POR": {
       "w": 15,
-      "l": 7,
+      "l": 8,
       "t": 0,
-      "rank": 5,
+      "rank": 7,
       "heat": "Warm",
       "place": 2,
       "division": "West Northwest",
-      "streak": "W1",
-      "pct": 0.6818181818181818,
-      "seed": 5
+      "streak": "L1",
+      "pct": 0.6521739130434783,
+      "seed": 6
     },
     "DEN": {
       "w": 11,
@@ -325,16 +325,16 @@
       "seed": 2
     },
     "MEM": {
-      "w": 15,
+      "w": 16,
       "l": 8,
       "t": 0,
-      "rank": 8,
+      "rank": 6,
       "heat": "Steady",
       "place": 3,
       "division": "West Southwest",
-      "streak": "L3",
-      "pct": 0.6521739130434783,
-      "seed": 6
+      "streak": "W1",
+      "pct": 0.6666666666666666,
+      "seed": 5
     },
     "DAL": {
       "w": 12,
