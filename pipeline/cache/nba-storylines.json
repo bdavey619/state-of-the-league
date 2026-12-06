@@ -338,14 +338,14 @@
     }
   },
   "SA": {
-    "key": "401909451|401910102",
+    "key": "401909451|401937080",
     "result": {
       "abbr": "SA",
-      "story": "The Spurs are 19-5 with the NBA's best margin, +10.4 per game, and beat DAL 129-122 in the Cup quarters.",
+      "story": "The Spurs are 19-5 with the NBA's best margin, +10.4 per game, and beat DAL 129-122 in the Cup.",
       "player": {
         "name": "Victor Wembanyama",
         "pos": "F",
-        "line": "40 pts vs DAL; 31.4 pts and 12.2 reb per game this season"
+        "line": "40 pts vs DAL; 31.4 pts per game this season"
       },
       "source": "claude"
     }

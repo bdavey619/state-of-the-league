@@ -10,7 +10,7 @@
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-05T21:17:23.100Z",
+  "updatedAt": "2026-12-06T02:26:48.100Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -360,10 +360,10 @@
             "away",
             "home"
           ],
-          "away": 0.655,
-          "home": 0.345,
-          "volume": 377869,
-          "at": "2026-12-05T21:17:23.100Z"
+          "away": 0.785,
+          "home": 0.215,
+          "volume": 3068417,
+          "at": "2026-12-06T02:26:48.100Z"
         }
       },
       {
@@ -397,10 +397,10 @@
             "away",
             "home"
           ],
-          "away": 0.395,
-          "home": 0.605,
-          "volume": 248547,
-          "at": "2026-12-05T21:17:23.100Z"
+          "away": 0.405,
+          "home": 0.595,
+          "volume": 498850,
+          "at": "2026-12-06T02:26:48.100Z"
         }
       },
       {
@@ -451,6 +451,29 @@
         ]
       },
       {
+        "id": "401937103",
+        "kickoff": "2026-12-08T00:00Z",
+        "network": "NBCSN",
+        "away": {
+          "abbr": "MIA",
+          "name": "Heat",
+          "color": "#98002E",
+          "rec": "14-7"
+        },
+        "home": {
+          "abbr": "IND",
+          "name": "Pacers",
+          "color": "#FDBB30",
+          "rec": "8-14"
+        },
+        "score": 58,
+        "tier": "other",
+        "reasons": [
+          "Projected coin flip",
+          "Antetokounmpo vs Siakam"
+        ]
+      },
+      {
         "id": "401937098",
         "kickoff": "2026-12-06T23:00Z",
         "network": "DAZN CLE",
@@ -471,6 +494,29 @@
         "reasons": [
           "Should be close",
           "Wagner vs Mitchell"
+        ]
+      },
+      {
+        "id": "401937106",
+        "kickoff": "2026-12-08T01:00Z",
+        "network": "GCSEN",
+        "away": {
+          "abbr": "GS",
+          "name": "Warriors",
+          "color": "#1D428A",
+          "rec": "11-10"
+        },
+        "home": {
+          "abbr": "NO",
+          "name": "Pelicans",
+          "color": "#0C2340",
+          "rec": "7-16"
+        },
+        "score": 38,
+        "tier": "other",
+        "reasons": [
+          "Projected coin flip",
+          "Zion Williamson"
         ]
       },
       {
@@ -516,44 +562,22 @@
         "reasons": []
       },
       {
-        "id": "401937102",
-        "kickoff": "2026-12-07T02:00Z",
-        "network": "",
+        "id": "401937105",
+        "kickoff": "2026-12-08T01:00Z",
+        "network": "DAZN (YES)",
         "away": {
-          "abbr": "SAC",
-          "name": "Kings",
-          "color": "#5A2D81",
-          "rec": "2-19"
+          "abbr": "BKN",
+          "name": "Nets",
+          "color": "#000000",
+          "rec": "6-15"
         },
         "home": {
-          "abbr": "DEN",
-          "name": "Nuggets",
-          "color": "#0E2240",
-          "rec": "11-9"
+          "abbr": "CHI",
+          "name": "Bulls",
+          "color": "#CE1141",
+          "rec": "8-13"
         },
-        "score": 27,
-        "tier": "other",
-        "reasons": [
-          "Nikola Jokic"
-        ]
-      },
-      {
-        "id": "401937097",
-        "kickoff": "2026-12-06T22:00Z",
-        "network": "KJZZ-TV",
-        "away": {
-          "abbr": "MIL",
-          "name": "Bucks",
-          "color": "#00471B",
-          "rec": "5-18"
-        },
-        "home": {
-          "abbr": "UTAH",
-          "name": "Jazz",
-          "color": "#3E2680",
-          "rec": "5-18"
-        },
-        "score": 25,
+        "score": 28,
         "tier": "other",
         "reasons": [
           "Should be close"
@@ -2102,17 +2126,17 @@
                 13,
                 14
               ],
-              "story": "The Spurs are 19-5 with the NBA's best margin, +10.4 per game, and beat DAL 129-122 in the Cup quarters.",
+              "story": "The Spurs are 19-5 with the NBA's best margin, +10.4 per game, and beat DAL 129-122 in the Cup.",
               "player": {
                 "name": "Victor Wembanyama",
                 "pos": "F",
-                "line": "40 pts vs DAL; 31.4 pts and 12.2 reb per game this season"
+                "line": "40 pts vs DAL; 31.4 pts per game this season"
               },
               "next": {
-                "opp": "LAC",
-                "home": true,
-                "kickoff": "2026-12-14T00:00Z",
-                "network": "DAZN SAS"
+                "opp": "TBD",
+                "home": false,
+                "kickoff": "2026-12-08T05:00Z",
+                "network": "Prime Video"
               }
             },
             {
