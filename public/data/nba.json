@@ -10,7 +10,7 @@
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-06T13:24:59.797Z",
+  "updatedAt": "2026-12-06T21:18:18.718Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -286,13 +286,6 @@
       "kind": "heat",
       "weight": 3,
       "text": "The Hornets have gone cold."
-    },
-    {
-      "at": "2026-11-15T13:25:38.302Z",
-      "abbr": "POR",
-      "kind": "lead",
-      "weight": 5,
-      "text": "The Trail Blazers took over first place in the West Northwest."
     }
   ],
   "recap": {
@@ -383,10 +376,10 @@
             "away",
             "home"
           ],
-          "away": 0.205,
-          "home": 0.795,
-          "volume": 49865,
-          "at": "2026-12-06T13:24:59.797Z"
+          "away": 0.115,
+          "home": 0.885,
+          "volume": 630191,
+          "at": "2026-12-06T21:18:18.718Z"
         }
       },
       {
@@ -419,10 +412,10 @@
             "away",
             "home"
           ],
-          "away": 0.535,
-          "home": 0.465,
-          "volume": 4844,
-          "at": "2026-12-06T13:24:59.797Z"
+          "away": 0.49,
+          "home": 0.51,
+          "volume": 16759,
+          "at": "2026-12-06T21:18:18.718Z"
         }
       },
       {

@@ -46,7 +46,7 @@
       "division": "AFC East",
       "streak": "L5",
       "pct": 0.09090909090909091,
-      "seed": 14
+      "seed": 15
     },
     "CIN": {
       "w": 8,
@@ -58,7 +58,7 @@
       "division": "AFC North",
       "streak": "W1",
       "pct": 0.7272727272727273,
-      "seed": 4
+      "seed": 3
     },
     "PIT": {
       "w": 7,
@@ -98,15 +98,15 @@
     },
     "JAX": {
       "w": 8,
-      "l": 3,
+      "l": 4,
       "t": 0,
       "rank": 6,
-      "heat": "Warm",
+      "heat": "Cool",
       "place": 1,
       "division": "AFC South",
-      "streak": "W1",
-      "pct": 0.7272727272727273,
-      "seed": 3
+      "streak": "L1",
+      "pct": 0.6666666666666666,
+      "seed": 5
     },
     "HOU": {
       "w": 5,
@@ -133,16 +133,16 @@
       "seed": 13
     },
     "TEN": {
-      "w": 1,
+      "w": 2,
       "l": 10,
       "t": 0,
       "rank": 32,
-      "heat": "Cold",
+      "heat": "Cool",
       "place": 4,
       "division": "AFC South",
-      "streak": "L5",
-      "pct": 0.09090909090909091,
-      "seed": 15
+      "streak": "W1",
+      "pct": 0.16666666666666666,
+      "seed": 14
     },
     "KC": {
       "w": 9,
@@ -166,7 +166,7 @@
       "division": "AFC West",
       "streak": "L1",
       "pct": 0.7272727272727273,
-      "seed": 5
+      "seed": 4
     },
     "LV": {
       "w": 5,
@@ -182,38 +182,38 @@
     },
     "LAC": {
       "w": 1,
-      "l": 10,
+      "l": 11,
       "t": 0,
       "rank": 31,
-      "heat": "Cool",
+      "heat": "Cold",
       "place": 4,
       "division": "AFC West",
-      "streak": "L2",
-      "pct": 0.09090909090909091,
+      "streak": "L3",
+      "pct": 0.08333333333333333,
       "seed": 16
     },
     "NYG": {
       "w": 7,
-      "l": 3,
+      "l": 4,
       "t": 1,
       "rank": 13,
-      "heat": "Warm",
+      "heat": "Steady",
       "place": 1,
       "division": "NFC East",
-      "streak": "W2",
-      "pct": 0.6818181818181818,
+      "streak": "L1",
+      "pct": 0.625,
       "seed": 5
     },
     "WSH": {
       "w": 5,
-      "l": 5,
+      "l": 6,
       "t": 1,
       "rank": 18,
-      "heat": "Hot",
+      "heat": "Steady",
       "place": 2,
       "division": "NFC East",
-      "streak": "W3",
-      "pct": 0.5,
+      "streak": "L1",
+      "pct": 0.4583333333333333,
       "seed": 10
     },
     "DAL": {
@@ -241,27 +241,27 @@
       "seed": 12
     },
     "CHI": {
-      "w": 9,
+      "w": 10,
       "l": 2,
       "t": 0,
       "rank": 3,
-      "heat": "Warm",
+      "heat": "Hot",
       "place": 1,
       "division": "NFC North",
-      "streak": "W6",
-      "pct": 0.8181818181818182,
+      "streak": "W7",
+      "pct": 0.8333333333333334,
       "seed": 2
     },
     "DET": {
-      "w": 8,
+      "w": 9,
       "l": 3,
       "t": 0,
       "rank": 5,
       "heat": "Warm",
       "place": 2,
       "division": "NFC North",
-      "streak": "L1",
-      "pct": 0.7272727272727273,
+      "streak": "W1",
+      "pct": 0.75,
       "seed": 3
     },
     "MIN": {
@@ -277,16 +277,16 @@
       "seed": 4
     },
     "GB": {
-      "w": 6,
+      "w": 7,
       "l": 5,
       "t": 0,
       "rank": 12,
-      "heat": "Cold",
+      "heat": "Steady",
       "place": 4,
       "division": "NFC North",
-      "streak": "L2",
-      "pct": 0.5454545454545454,
-      "seed": 9
+      "streak": "W1",
+      "pct": 0.5833333333333334,
+      "seed": 7
     },
     "CAR": {
       "w": 6,
@@ -298,54 +298,54 @@
       "division": "NFC South",
       "streak": "W3",
       "pct": 0.5454545454545454,
-      "seed": 8
+      "seed": 9
     },
     "TB": {
-      "w": 3,
+      "w": 4,
       "l": 8,
       "t": 0,
       "rank": 22,
-      "heat": "Cold",
+      "heat": "Cool",
       "place": 2,
       "division": "NFC South",
-      "streak": "L3",
-      "pct": 0.2727272727272727,
+      "streak": "W1",
+      "pct": 0.3333333333333333,
       "seed": 13
     },
     "NO": {
       "w": 3,
-      "l": 8,
+      "l": 9,
       "t": 0,
       "rank": 27,
       "heat": "Cold",
       "place": 3,
       "division": "NFC South",
-      "streak": "L3",
-      "pct": 0.2727272727272727,
+      "streak": "L4",
+      "pct": 0.25,
       "seed": 14
     },
     "ATL": {
       "w": 3,
-      "l": 8,
+      "l": 9,
       "t": 0,
       "rank": 24,
       "heat": "Cold",
       "place": 4,
       "division": "NFC South",
-      "streak": "L4",
-      "pct": 0.2727272727272727,
+      "streak": "L5",
+      "pct": 0.25,
       "seed": 15
     },
     "SF": {
-      "w": 10,
+      "w": 11,
       "l": 1,
       "t": 0,
       "rank": 1,
       "heat": "Hot",
       "place": 1,
       "division": "NFC West",
-      "streak": "W4",
-      "pct": 0.9090909090909091,
+      "streak": "W5",
+      "pct": 0.9166666666666666,
       "seed": 1
     },
     "LAR": {
@@ -370,7 +370,7 @@
       "division": "NFC West",
       "streak": "L1",
       "pct": 0.5454545454545454,
-      "seed": 7
+      "seed": 8
     },
     "ARI": {
       "w": 3,
@@ -387,20 +387,6 @@
   },
   "powerSource": "ESPN NFL Nation (Week 13, Dec 1)",
   "events": [
-    {
-      "at": "2026-11-15T19:22:40.904Z",
-      "abbr": "NE",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Patriots have gone cold."
-    },
-    {
-      "at": "2026-11-15T19:22:40.904Z",
-      "abbr": "DET",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The Lions have won 5 straight."
-    },
     {
       "at": "2026-11-16T01:07:27.441Z",
       "abbr": "BUF",
@@ -771,6 +757,69 @@
       "kind": "heat",
       "weight": 3,
       "text": "The Rams have cooled off."
+    },
+    {
+      "at": "2026-12-06T21:17:17.083Z",
+      "abbr": "JAX",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Jaguars have cooled off."
+    },
+    {
+      "at": "2026-12-06T21:17:17.083Z",
+      "abbr": "LAC",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Chargers have gone cold."
+    },
+    {
+      "at": "2026-12-06T21:17:17.083Z",
+      "abbr": "LAC",
+      "kind": "streak",
+      "weight": 3,
+      "text": "The Chargers have lost 3 straight."
+    },
+    {
+      "at": "2026-12-06T21:17:17.083Z",
+      "abbr": "WSH",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Commanders have cooled off."
+    },
+    {
+      "at": "2026-12-06T21:17:17.083Z",
+      "abbr": "CHI",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Bears are now running hot."
+    },
+    {
+      "at": "2026-12-06T21:17:17.083Z",
+      "abbr": "CHI",
+      "kind": "streak",
+      "weight": 2,
+      "text": "The Bears have won 7 straight."
+    },
+    {
+      "at": "2026-12-06T21:17:17.083Z",
+      "abbr": "GB",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Packers have warmed up after a rough stretch."
+    },
+    {
+      "at": "2026-12-06T21:17:17.083Z",
+      "abbr": "ATL",
+      "kind": "streak",
+      "weight": 3,
+      "text": "The Falcons have lost 5 straight."
+    },
+    {
+      "at": "2026-12-06T21:17:17.083Z",
+      "abbr": "SF",
+      "kind": "streak",
+      "weight": 2,
+      "text": "The 49ers have won 5 straight."
     }
   ],
   "recap": {

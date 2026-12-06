@@ -364,13 +364,6 @@
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "events": [
     {
-      "at": "2026-11-15T13:25:38.302Z",
-      "abbr": "POR",
-      "kind": "lead",
-      "weight": 5,
-      "text": "The Trail Blazers took over first place in the West Northwest."
-    },
-    {
       "at": "2026-11-16T01:08:54.282Z",
       "abbr": "CHA",
       "kind": "heat",
