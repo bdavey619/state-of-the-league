@@ -10,7 +10,7 @@
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-07T02:41:18.659Z",
+  "updatedAt": "2026-12-07T13:25:31.491Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -286,21 +286,14 @@
       "kind": "streak",
       "weight": 3,
       "text": "The Bucks have lost 10 straight."
-    },
-    {
-      "at": "2026-11-16T02:58:37.782Z",
-      "abbr": "WSH",
-      "kind": "streak",
-      "weight": 3,
-      "text": "The Wizards have lost 7 straight."
     }
   ],
   "recap": {
-    "label": "Week of Nov 30",
-    "at": "2026-12-03T13:25:03.242Z",
+    "label": "Week of Dec 7",
+    "at": "2026-12-07T13:25:31.491Z",
     "bullets": [
       {
-        "text": "The West is tight at the top, with the Spurs at 18-5, the Rockets and Lakers at 17-5, and the Timberwolves at 17-6.",
+        "text": "Four Western teams sit within a game of each other: Spurs 19-5, Rockets 18-5, Lakers 18-5 and Timberwolves 18-6.",
         "teams": [
           "SA",
           "HOU",
@@ -309,19 +302,17 @@
         ]
       },
       {
-        "text": "The 76ers (18-5), Lakers (17-5) and Heat (13-7) lead their divisions, but their point differentials trail what the records suggest.",
+        "text": "The Clippers have lost 7 straight to fall to 5-17, while the Kings are 2-20 and now have an interim coach in Woodson.",
         "teams": [
-          "PHI",
-          "LAL",
-          "MIA"
+          "LAC",
+          "SAC"
         ]
       },
       {
-        "text": "The Kings are 2-19, the league's worst record, while the Hornets and Clippers have each lost 7 straight.",
+        "text": "The 76ers are first in the East at 18-6 with only a +39 point differential, while the Celtics are 15-8 with a +192 differential.",
         "teams": [
-          "SAC",
-          "CHA",
-          "LAC"
+          "PHI",
+          "BOS"
         ]
       }
     ]
@@ -360,10 +351,10 @@
             "away",
             "home"
           ],
-          "away": 0.605,
-          "home": 0.395,
-          "volume": 2357,
-          "at": "2026-12-07T02:41:18.659Z"
+          "away": 0.61,
+          "home": 0.39,
+          "volume": 6722,
+          "at": "2026-12-07T13:25:31.491Z"
         }
       },
       {
@@ -397,10 +388,10 @@
             "away",
             "home"
           ],
-          "away": 0.74,
-          "home": 0.26,
-          "volume": 1898,
-          "at": "2026-12-07T02:41:18.659Z"
+          "away": 0.735,
+          "home": 0.265,
+          "volume": 3216,
+          "at": "2026-12-07T13:25:31.491Z"
         }
       },
       {
@@ -435,8 +426,8 @@
           ],
           "away": 0.475,
           "home": 0.525,
-          "volume": 32198,
-          "at": "2026-12-07T02:41:18.659Z"
+          "volume": 86557,
+          "at": "2026-12-07T13:25:31.491Z"
         }
       },
       {
@@ -485,31 +476,9 @@
         ]
       },
       {
-        "id": "401937102",
-        "kickoff": "2026-12-07T02:00Z",
-        "network": "",
-        "away": {
-          "abbr": "SAC",
-          "name": "Kings",
-          "color": "#5A2D81",
-          "rec": "2-19"
-        },
-        "home": {
-          "abbr": "DEN",
-          "name": "Nuggets",
-          "color": "#0E2240",
-          "rec": "11-9"
-        },
-        "score": 27,
-        "tier": "other",
-        "reasons": [
-          "Nikola Jokic"
-        ]
-      },
-      {
         "id": "401937104",
         "kickoff": "2026-12-08T00:30Z",
-        "network": "",
+        "network": "NBA League Pass",
         "away": {
           "abbr": "CHA",
           "name": "Hornets",
@@ -575,12 +544,12 @@
       "name": "Nikola Jokic",
       "pos": "C",
       "team": "DEN",
-      "gp": 20,
-      "ppg": 24.1,
+      "gp": 21,
+      "ppg": 24.3,
       "rpg": 11.2,
-      "apg": 8.9,
-      "ts": 61.5,
-      "gs": 23.3,
+      "apg": 9,
+      "ts": 61.4,
+      "gs": 23.6,
       "trend": "flat"
     },
     {
@@ -598,19 +567,6 @@
     },
     {
       "rank": 6,
-      "name": "Jamal Murray",
-      "pos": "G",
-      "team": "DEN",
-      "gp": 19,
-      "ppg": 26.6,
-      "rpg": 4.6,
-      "apg": 5.2,
-      "ts": 65.7,
-      "gs": 21.6,
-      "trend": "flat"
-    },
-    {
-      "rank": 7,
       "name": "Cooper Flagg",
       "pos": "F",
       "team": "DAL",
@@ -623,7 +579,7 @@
       "trend": "up"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "name": "Anthony Davis",
       "pos": "F",
       "team": "WSH",
@@ -636,7 +592,7 @@
       "trend": "flat"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "name": "Alperen Sengun",
       "pos": "C",
       "team": "HOU",
@@ -646,6 +602,19 @@
       "apg": 7.2,
       "ts": 62.7,
       "gs": 21.4,
+      "trend": "flat"
+    },
+    {
+      "rank": 9,
+      "name": "Jamal Murray",
+      "pos": "G",
+      "team": "DEN",
+      "gp": 20,
+      "ppg": 26.1,
+      "rpg": 4.6,
+      "apg": 5.3,
+      "ts": 65.2,
+      "gs": 21.1,
       "trend": "flat"
     },
     {
@@ -939,7 +908,7 @@
                 "opp": "CHA",
                 "home": true,
                 "kickoff": "2026-12-08T00:30Z",
-                "network": ""
+                "network": "NBA League Pass"
               }
             },
             {
@@ -1508,7 +1477,7 @@
                 "opp": "TOR",
                 "home": false,
                 "kickoff": "2026-12-08T00:30Z",
-                "network": ""
+                "network": "NBA League Pass"
               }
             }
           ]
@@ -1624,7 +1593,7 @@
                 "opp": "DAL",
                 "home": false,
                 "kickoff": "2026-12-11T01:00Z",
-                "network": ""
+                "network": "KFAA-TV"
               }
             },
             {
@@ -1632,13 +1601,13 @@
               "city": "Denver",
               "name": "Nuggets",
               "color": "#0E2240",
-              "w": 11,
+              "w": 12,
               "l": 9,
               "t": 0,
-              "pf": 2283,
-              "pa": 2304,
-              "rank": 16,
-              "heat": "Cool",
+              "pf": 2398,
+              "pa": 2406,
+              "rank": 14,
+              "heat": "Steady",
               "seed": 7,
               "form": "5-5",
               "trend": [
@@ -1661,18 +1630,19 @@
                 5,
                 4,
                 3,
-                2
+                2,
+                3
               ],
-              "story": "The Nuggets are 11-9 despite a -21 point differential, and they have lost three straight.",
+              "story": "The Nuggets are 12-9 despite a -8 point differential, and they beat SAC 115-102 in their last game.",
               "player": {
                 "name": "Nikola Jokic",
                 "pos": "C",
-                "line": "18 pts, 13 reb and 11 ast vs PHI"
+                "line": "30 pts, 13 reb and 10 ast vs SAC"
               },
               "next": {
-                "opp": "SAC",
-                "home": true,
-                "kickoff": "2026-12-07T02:00Z",
+                "opp": "GS",
+                "home": false,
+                "kickoff": "2026-12-11T03:00Z",
                 "network": ""
               }
             },
@@ -1686,7 +1656,7 @@
               "t": 0,
               "pf": 2591,
               "pa": 2553,
-              "rank": 15,
+              "rank": 16,
               "heat": "Cool",
               "seed": 10,
               "form": "3-7",
@@ -1996,10 +1966,10 @@
               "name": "Kings",
               "color": "#5A2D81",
               "w": 2,
-              "l": 19,
+              "l": 20,
               "t": 0,
-              "pf": 2230,
-              "pa": 2503,
+              "pf": 2332,
+              "pa": 2618,
               "rank": 30,
               "heat": "Cold",
               "seed": 15,
@@ -2025,19 +1995,20 @@
                 -14,
                 -15,
                 -16,
-                -17
+                -17,
+                -18
               ],
-              "story": "The Kings are 2-19 with a -13 per-game margin, the NBA's worst, and have lost five straight.",
+              "story": "The Kings are 2-20 on a 6-game skid, and Woodson's interim debut ended in a 115-102 loss at DEN.",
               "player": {
                 "name": "Darius Acuff Jr.",
                 "pos": "G",
-                "line": "25 ppg and 7 ast; 23 pts vs PHX"
+                "line": "24.9 ppg and 6.9 ast; 22 pts vs DEN"
               },
               "next": {
-                "opp": "DEN",
-                "home": false,
-                "kickoff": "2026-12-07T02:00Z",
-                "network": ""
+                "opp": "MIN",
+                "home": true,
+                "kickoff": "2026-12-11T03:00Z",
+                "network": "DAZN MIN"
               }
             }
           ]
@@ -2213,7 +2184,7 @@
               "t": 0,
               "pf": 2463,
               "pa": 2480,
-              "rank": 14,
+              "rank": 15,
               "heat": "Steady",
               "seed": 8,
               "form": "5-5",
@@ -2251,7 +2222,7 @@
                 "opp": "POR",
                 "home": true,
                 "kickoff": "2026-12-11T01:00Z",
-                "network": ""
+                "network": "KFAA-TV"
               }
             },
             {

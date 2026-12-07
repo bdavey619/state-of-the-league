@@ -10,7 +10,7 @@
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-12-07T02:40:07.858Z",
+  "updatedAt": "2026-12-07T13:25:05.727Z",
   "powerSource": "ESPN NFL Nation (Week 13, Dec 1)",
   "aiStorylines": true,
   "changes": [
@@ -413,10 +413,10 @@
             "away",
             "home"
           ],
-          "away": 0.33,
-          "home": 0.67,
-          "volume": 32516,
-          "at": "2026-12-07T02:40:07.858Z"
+          "away": 0.325,
+          "home": 0.675,
+          "volume": 46350,
+          "at": "2026-12-07T13:25:05.727Z"
         }
       },
       {
@@ -449,10 +449,10 @@
             "away",
             "home"
           ],
-          "away": 0.53,
-          "home": 0.47,
-          "volume": 40753,
-          "at": "2026-12-07T02:40:07.858Z"
+          "away": 0.54,
+          "home": 0.46,
+          "volume": 51845,
+          "at": "2026-12-07T13:25:05.727Z"
         }
       },
       {
@@ -487,8 +487,8 @@
           ],
           "away": 0.58,
           "home": 0.42,
-          "volume": 35466,
-          "at": "2026-12-07T02:40:07.858Z"
+          "volume": 35945,
+          "at": "2026-12-07T13:25:05.727Z"
         }
       },
       {
@@ -512,28 +512,6 @@
         "reasons": [
           "Projected coin flip",
           "Both teams hot"
-        ]
-      },
-      {
-        "id": "401873107",
-        "kickoff": "2026-12-07T01:20Z",
-        "network": "NBC",
-        "away": {
-          "abbr": "HOU",
-          "name": "Texans",
-          "color": "#03202F",
-          "rec": "5-6"
-        },
-        "home": {
-          "abbr": "PIT",
-          "name": "Steelers",
-          "color": "#FFB612",
-          "rec": "7-4"
-        },
-        "score": 53,
-        "tier": "other",
-        "reasons": [
-          "Projected coin flip"
         ]
       },
       {
@@ -566,7 +544,7 @@
           "abbr": "HOU",
           "name": "Texans",
           "color": "#03202F",
-          "rec": "5-6"
+          "rec": "5-7"
         },
         "home": {
           "abbr": "WSH",
@@ -574,7 +552,7 @@
           "color": "#5A1414",
           "rec": "5-6-1"
         },
-        "score": 50,
+        "score": 51,
         "tier": "other",
         "reasons": [
           "Projected coin flip"
@@ -644,6 +622,28 @@
         "tier": "other",
         "reasons": [
           "Bears have won 7 straight"
+        ]
+      },
+      {
+        "id": "401873115",
+        "kickoff": "2026-12-13T18:00Z",
+        "network": "CBS",
+        "away": {
+          "abbr": "NO",
+          "name": "Saints",
+          "color": "#D3BC8D",
+          "rec": "3-9"
+        },
+        "home": {
+          "abbr": "CAR",
+          "name": "Panthers",
+          "color": "#0085CA",
+          "rec": "6-6"
+        },
+        "score": 41,
+        "tier": "other",
+        "reasons": [
+          "Should be close"
         ]
       }
     ]
@@ -917,22 +917,14 @@
               "city": "Pittsburgh",
               "name": "Steelers",
               "color": "#FFB612",
-              "w": 7,
+              "w": 8,
               "l": 4,
               "t": 0,
-              "pf": 241,
-              "pa": 206,
+              "pf": 254,
+              "pa": 216,
               "rank": 14,
-              "heat": "Steady",
+              "heat": "Warm",
               "last3": [
-                {
-                  "week": 10,
-                  "result": "L",
-                  "for": 18,
-                  "against": 38,
-                  "opp": "CIN",
-                  "home": false
-                },
                 {
                   "week": 11,
                   "result": "L",
@@ -948,19 +940,27 @@
                   "against": 5,
                   "opp": "DEN",
                   "home": true
+                },
+                {
+                  "week": 13,
+                  "result": "W",
+                  "for": 13,
+                  "against": 10,
+                  "opp": "HOU",
+                  "home": true
                 }
               ],
-              "story": "The Steelers beat DEN 27-5 with two defensive TDs and are 7-4, second in the AFC North.",
+              "story": "The Steelers beat HOU 13-10 for a second straight win and are 8-4, second in the AFC North.",
               "player": {
-                "name": "Rico Dowdle",
-                "pos": "RB",
-                "line": "11 carries, 71 yds in the 27-5 win over DEN"
+                "name": "Mason Rudolph",
+                "pos": "QB",
+                "line": "286 YDS, 1 TD, 1 INT in the win over HOU"
               },
               "next": {
-                "opp": "HOU",
-                "home": true,
-                "kickoff": "2026-12-07T01:20Z",
-                "network": "NBC"
+                "opp": "JAX",
+                "home": false,
+                "kickoff": "2026-12-15T01:15Z",
+                "network": "ESPN"
               }
             },
             {
@@ -1123,21 +1123,13 @@
               "name": "Texans",
               "color": "#03202F",
               "w": 5,
-              "l": 6,
+              "l": 7,
               "t": 0,
-              "pf": 285,
-              "pa": 245,
+              "pf": 295,
+              "pa": 258,
               "rank": 15,
               "heat": "Warm",
               "last3": [
-                {
-                  "week": 10,
-                  "result": "L",
-                  "for": 24,
-                  "against": 27,
-                  "opp": "CLE",
-                  "home": false
-                },
                 {
                   "week": 11,
                   "result": "W",
@@ -1153,19 +1145,27 @@
                   "against": 23,
                   "opp": "BAL",
                   "home": true
+                },
+                {
+                  "week": 13,
+                  "result": "L",
+                  "for": 10,
+                  "against": 13,
+                  "opp": "PIT",
+                  "home": false
                 }
               ],
-              "story": "The Texans are 5-6 but have won two straight, beating BAL 26-23, and sit at +40 in point differential.",
+              "story": "The Texans are 5-7 despite a +37 differential, and lost 13-10 at PIT to all but end playoff hopes.",
               "player": {
                 "name": "C.J. Stroud",
                 "pos": "QB",
-                "line": "346 yds and 2 TD vs BAL"
+                "line": "346 yds and 2 TD vs BAL in Wk 12"
               },
               "next": {
-                "opp": "PIT",
+                "opp": "WSH",
                 "home": false,
-                "kickoff": "2026-12-07T01:20Z",
-                "network": "NBC"
+                "kickoff": "2026-12-13T18:00Z",
+                "network": "CBS"
               }
             },
             {

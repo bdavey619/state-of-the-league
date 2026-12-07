@@ -205,22 +205,22 @@
       "seed": 6
     },
     "DEN": {
-      "w": 11,
+      "w": 12,
       "l": 9,
       "t": 0,
-      "rank": 16,
-      "heat": "Cool",
+      "rank": 14,
+      "heat": "Steady",
       "place": 3,
       "division": "West Northwest",
-      "streak": "L3",
-      "pct": 0.55,
+      "streak": "W1",
+      "pct": 0.5714285714285714,
       "seed": 7
     },
     "OKC": {
       "w": 11,
       "l": 12,
       "t": 0,
-      "rank": 15,
+      "rank": 16,
       "heat": "Cool",
       "place": 4,
       "division": "West Northwest",
@@ -290,14 +290,14 @@
     },
     "SAC": {
       "w": 2,
-      "l": 19,
+      "l": 20,
       "t": 0,
       "rank": 30,
       "heat": "Cold",
       "place": 5,
       "division": "West Pacific",
-      "streak": "L5",
-      "pct": 0.09523809523809523,
+      "streak": "L6",
+      "pct": 0.09090909090909091,
       "seed": 15
     },
     "SA": {
@@ -340,7 +340,7 @@
       "w": 12,
       "l": 10,
       "t": 0,
-      "rank": 14,
+      "rank": 15,
       "heat": "Steady",
       "place": 4,
       "division": "West Southwest",
@@ -363,13 +363,6 @@
   },
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "events": [
-    {
-      "at": "2026-11-16T02:58:37.782Z",
-      "abbr": "WSH",
-      "kind": "streak",
-      "weight": 3,
-      "text": "The Wizards have lost 7 straight."
-    },
     {
       "at": "2026-11-16T13:29:38.796Z",
       "abbr": "MIL",
@@ -645,12 +638,12 @@
     }
   ],
   "recap": {
-    "key": "wk-2026-11-30",
-    "label": "Week of Nov 30",
-    "at": "2026-12-03T13:25:03.242Z",
+    "key": "wk-2026-12-07",
+    "label": "Week of Dec 7",
+    "at": "2026-12-07T13:25:31.491Z",
     "bullets": [
       {
-        "text": "The West is tight at the top, with the Spurs at 18-5, the Rockets and Lakers at 17-5, and the Timberwolves at 17-6.",
+        "text": "Four Western teams sit within a game of each other: Spurs 19-5, Rockets 18-5, Lakers 18-5 and Timberwolves 18-6.",
         "teams": [
           "SA",
           "HOU",
@@ -659,19 +652,17 @@
         ]
       },
       {
-        "text": "The 76ers (18-5), Lakers (17-5) and Heat (13-7) lead their divisions, but their point differentials trail what the records suggest.",
+        "text": "The Clippers have lost 7 straight to fall to 5-17, while the Kings are 2-20 and now have an interim coach in Woodson.",
         "teams": [
-          "PHI",
-          "LAL",
-          "MIA"
+          "LAC",
+          "SAC"
         ]
       },
       {
-        "text": "The Kings are 2-19, the league's worst record, while the Hornets and Clippers have each lost 7 straight.",
+        "text": "The 76ers are first in the East at 18-6 with only a +39 point differential, while the Celtics are 15-8 with a +192 differential.",
         "teams": [
-          "SAC",
-          "CHA",
-          "LAC"
+          "PHI",
+          "BOS"
         ]
       }
     ],

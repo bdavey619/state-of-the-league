@@ -52,14 +52,14 @@
     }
   },
   "PIT": {
-    "key": "401873083|401873107",
+    "key": "401873107|401873123",
     "result": {
       "abbr": "PIT",
-      "story": "The Steelers beat DEN 27-5 with two defensive TDs and are 7-4, second in the AFC North.",
+      "story": "The Steelers beat HOU 13-10 for a second straight win and are 8-4, second in the AFC North.",
       "player": {
-        "name": "Rico Dowdle",
-        "pos": "RB",
-        "line": "11 carries, 71 yds in the 27-5 win over DEN"
+        "name": "Mason Rudolph",
+        "pos": "QB",
+        "line": "286 YDS, 1 TD, 1 INT in the win over HOU"
       },
       "source": "claude"
     }
@@ -117,14 +117,14 @@
     }
   },
   "HOU": {
-    "key": "401873085|401873107",
+    "key": "401873107|401873113",
     "result": {
       "abbr": "HOU",
-      "story": "The Texans are 5-6 but have won two straight, beating BAL 26-23, and sit at +40 in point differential.",
+      "story": "The Texans are 5-7 despite a +37 differential, and lost 13-10 at PIT to all but end playoff hopes.",
       "player": {
         "name": "C.J. Stroud",
         "pos": "QB",
-        "line": "346 yds and 2 TD vs BAL"
+        "line": "346 yds and 2 TD vs BAL in Wk 12"
       },
       "source": "claude"
     }

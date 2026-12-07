@@ -61,15 +61,15 @@
       "seed": 5
     },
     "PIT": {
-      "w": 7,
+      "w": 8,
       "l": 4,
       "t": 0,
       "rank": 14,
-      "heat": "Steady",
+      "heat": "Warm",
       "place": 2,
       "division": "AFC North",
-      "streak": "W1",
-      "pct": 0.6363636363636364,
+      "streak": "W2",
+      "pct": 0.6666666666666666,
       "seed": 6
     },
     "CLE": {
@@ -110,14 +110,14 @@
     },
     "HOU": {
       "w": 5,
-      "l": 6,
+      "l": 7,
       "t": 0,
       "rank": 15,
       "heat": "Warm",
       "place": 2,
       "division": "AFC South",
-      "streak": "W2",
-      "pct": 0.45454545454545453,
+      "streak": "L1",
+      "pct": 0.4166666666666667,
       "seed": 9
     },
     "IND": {

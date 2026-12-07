@@ -234,14 +234,14 @@
     }
   },
   "DEN": {
-    "key": "401910077|401937102",
+    "key": "401937102|401937114",
     "result": {
       "abbr": "DEN",
-      "story": "The Nuggets are 11-9 despite a -21 point differential, and they have lost three straight.",
+      "story": "The Nuggets are 12-9 despite a -8 point differential, and they beat SAC 115-102 in their last game.",
       "player": {
         "name": "Nikola Jokic",
         "pos": "C",
-        "line": "18 pts, 13 reb and 11 ast vs PHI"
+        "line": "30 pts, 13 reb and 10 ast vs SAC"
       },
       "source": "claude"
     }
@@ -312,14 +312,14 @@
     }
   },
   "SAC": {
-    "key": "401910083|401937102",
+    "key": "401937102|401937116",
     "result": {
       "abbr": "SAC",
-      "story": "The Kings are 2-19 with a -13 per-game margin, the NBA's worst, and have lost five straight.",
+      "story": "The Kings are 2-20 on a 6-game skid, and Woodson's interim debut ended in a 115-102 loss at DEN.",
       "player": {
         "name": "Darius Acuff Jr.",
         "pos": "G",
-        "line": "25 ppg and 7 ast; 23 pts vs PHX"
+        "line": "24.9 ppg and 6.9 ast; 22 pts vs DEN"
       },
       "source": "claude"
     }
