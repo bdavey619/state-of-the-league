@@ -26,21 +26,21 @@
     },
     "NY": {
       "w": 12,
-      "l": 10,
+      "l": 11,
       "t": 0,
       "rank": 12,
       "heat": "Steady",
       "place": 3,
       "division": "East Atlantic",
-      "streak": "L4",
-      "pct": 0.5454545454545454,
-      "seed": 6
+      "streak": "L5",
+      "pct": 0.5217391304347826,
+      "seed": 7
     },
     "TOR": {
       "w": 8,
       "l": 13,
       "t": 0,
-      "rank": 19,
+      "rank": 17,
       "heat": "Cool",
       "place": 4,
       "division": "East Atlantic",
@@ -74,14 +74,14 @@
     },
     "CLE": {
       "w": 10,
-      "l": 12,
+      "l": 13,
       "t": 0,
-      "rank": 18,
+      "rank": 20,
       "heat": "Cool",
       "place": 2,
       "division": "East Central",
-      "streak": "W1",
-      "pct": 0.45454545454545453,
+      "streak": "L1",
+      "pct": 0.43478260869565216,
       "seed": 8
     },
     "CHI": {
@@ -110,14 +110,14 @@
     },
     "MIL": {
       "w": 5,
-      "l": 18,
+      "l": 19,
       "t": 0,
-      "rank": 28,
+      "rank": 29,
       "heat": "Steady",
       "place": 5,
       "division": "East Central",
-      "streak": "W3",
-      "pct": 0.21739130434782608,
+      "streak": "L1",
+      "pct": 0.20833333333333334,
       "seed": 15
     },
     "MIA": {
@@ -145,34 +145,34 @@
       "seed": 5
     },
     "ORL": {
-      "w": 10,
+      "w": 11,
       "l": 10,
       "t": 0,
       "rank": 13,
       "heat": "Warm",
       "place": 3,
       "division": "East Southeast",
-      "streak": "W3",
-      "pct": 0.5,
-      "seed": 7
+      "streak": "W4",
+      "pct": 0.5238095238095238,
+      "seed": 6
     },
     "WSH": {
-      "w": 7,
+      "w": 8,
       "l": 15,
       "t": 0,
       "rank": 24,
       "heat": "Cool",
       "place": 4,
       "division": "East Southeast",
-      "streak": "L4",
-      "pct": 0.3181818181818182,
+      "streak": "W1",
+      "pct": 0.34782608695652173,
       "seed": 12
     },
     "CHA": {
       "w": 5,
       "l": 15,
       "t": 0,
-      "rank": 29,
+      "rank": 28,
       "heat": "Cool",
       "place": 5,
       "division": "East Southeast",
@@ -181,15 +181,15 @@
       "seed": 14
     },
     "MIN": {
-      "w": 17,
+      "w": 18,
       "l": 6,
       "t": 0,
       "rank": 3,
-      "heat": "Hot",
+      "heat": "Warm",
       "place": 1,
       "division": "West Northwest",
-      "streak": "W3",
-      "pct": 0.7391304347826086,
+      "streak": "W4",
+      "pct": 0.75,
       "seed": 4
     },
     "POR": {
@@ -218,45 +218,45 @@
     },
     "OKC": {
       "w": 11,
-      "l": 11,
+      "l": 12,
       "t": 0,
-      "rank": 14,
+      "rank": 15,
       "heat": "Cool",
       "place": 4,
       "division": "West Northwest",
-      "streak": "L1",
-      "pct": 0.5,
+      "streak": "L2",
+      "pct": 0.4782608695652174,
       "seed": 10
     },
     "UTAH": {
-      "w": 5,
+      "w": 6,
       "l": 18,
       "t": 0,
-      "rank": 25,
-      "heat": "Cool",
+      "rank": 23,
+      "heat": "Steady",
       "place": 5,
       "division": "West Northwest",
-      "streak": "L1",
-      "pct": 0.21739130434782608,
-      "seed": 14
+      "streak": "W1",
+      "pct": 0.25,
+      "seed": 13
     },
     "LAL": {
-      "w": 17,
+      "w": 18,
       "l": 5,
       "t": 0,
       "rank": 4,
       "heat": "Warm",
       "place": 1,
       "division": "West Pacific",
-      "streak": "W1",
-      "pct": 0.7727272727272727,
+      "streak": "W2",
+      "pct": 0.782608695652174,
       "seed": 3
     },
     "GS": {
       "w": 11,
       "l": 10,
       "t": 0,
-      "rank": 20,
+      "rank": 18,
       "heat": "Cool",
       "place": 2,
       "division": "West Pacific",
@@ -266,27 +266,27 @@
     },
     "PHX": {
       "w": 10,
-      "l": 11,
+      "l": 12,
       "t": 0,
-      "rank": 17,
+      "rank": 19,
       "heat": "Steady",
       "place": 3,
       "division": "West Pacific",
-      "streak": "W1",
-      "pct": 0.47619047619047616,
+      "streak": "L1",
+      "pct": 0.45454545454545453,
       "seed": 11
     },
     "LAC": {
       "w": 5,
-      "l": 16,
+      "l": 17,
       "t": 0,
       "rank": 27,
-      "heat": "Cool",
+      "heat": "Cold",
       "place": 4,
       "division": "West Pacific",
-      "streak": "L1",
-      "pct": 0.23809523809523808,
-      "seed": 13
+      "streak": "L2",
+      "pct": 0.22727272727272727,
+      "seed": 14
     },
     "SAC": {
       "w": 2,
@@ -313,15 +313,15 @@
       "seed": 1
     },
     "HOU": {
-      "w": 17,
+      "w": 18,
       "l": 5,
       "t": 0,
       "rank": 2,
       "heat": "Hot",
       "place": 2,
       "division": "West Southwest",
-      "streak": "W5",
-      "pct": 0.7727272727272727,
+      "streak": "W6",
+      "pct": 0.782608695652174,
       "seed": 2
     },
     "MEM": {
@@ -340,7 +340,7 @@
       "w": 12,
       "l": 10,
       "t": 0,
-      "rank": 15,
+      "rank": 14,
       "heat": "Steady",
       "place": 4,
       "division": "West Southwest",
@@ -352,7 +352,7 @@
       "w": 7,
       "l": 16,
       "t": 0,
-      "rank": 23,
+      "rank": 25,
       "heat": "Cool",
       "place": 5,
       "division": "West Southwest",
@@ -363,13 +363,6 @@
   },
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "events": [
-    {
-      "at": "2026-11-16T01:08:54.282Z",
-      "abbr": "CHA",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Hornets have gone cold."
-    },
     {
       "at": "2026-11-16T02:58:37.782Z",
       "abbr": "WSH",
@@ -635,6 +628,20 @@
       "kind": "streak",
       "weight": 3,
       "text": "The Kings have lost 5 straight."
+    },
+    {
+      "at": "2026-12-07T02:41:18.659Z",
+      "abbr": "NY",
+      "kind": "streak",
+      "weight": 3,
+      "text": "The Knicks have lost 5 straight."
+    },
+    {
+      "at": "2026-12-07T02:41:18.659Z",
+      "abbr": "LAC",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Clippers have gone cold."
     }
   ],
   "recap": {

@@ -1,26 +1,26 @@
 {
   "BUF": {
-    "key": "401873082|401873105",
+    "key": "401873105|401873122",
     "result": {
       "abbr": "BUF",
-      "story": "The Bills have won seven straight, beating KC 13-10 while Josh Allen threw for only 81 yards.",
+      "story": "The Bills are 10-2 but lost 26-24 at NE in Week 13 after Allen was stopped at the goal line.",
       "player": {
-        "name": "James Cook III",
-        "pos": "RB",
-        "line": "117 yds and a TD on 32 carries vs KC"
+        "name": "Khalil Shakir",
+        "pos": "WR",
+        "line": "5 catches, 90 yds and a TD at NE"
       },
       "source": "claude"
     }
   },
   "NE": {
-    "key": "401873093|401873105",
+    "key": "401873105|401873109",
     "result": {
       "abbr": "NE",
-      "story": "The Patriots are 6-5 after a 35-10 win at LAC, with Tommy DeVito now at QB.",
+      "story": "The Patriots are 7-5 and have won 2 straight, including a 26-24 win over BUF last week.",
       "player": {
-        "name": "Rhamondre Stevenson",
-        "pos": "RB",
-        "line": "109 yds and 3 TDs on 18 carries vs LAC"
+        "name": "Tommy DeVito",
+        "pos": "QB",
+        "line": "19/25, 265 yds and 2 TD vs BUF"
       },
       "source": "claude"
     }
@@ -39,14 +39,14 @@
     }
   },
   "MIA": {
-    "key": "401873089|401873103",
+    "key": "401873103|401873111",
     "result": {
       "abbr": "MIA",
-      "story": "The Dolphins are 1-10 on a 5-game losing streak and have scored the fewest points in the NFL, 169.",
+      "story": "The Dolphins are 1-11 and have lost 6 straight, the latest 41-10 at DEN.",
       "player": {
         "name": "Ollie Gordon II",
         "pos": "RB",
-        "line": "65 yds on 16 carries vs NYJ"
+        "line": "16 carries for 65 yds vs NYJ"
       },
       "source": "claude"
     }
@@ -65,27 +65,27 @@
     }
   },
   "CIN": {
-    "key": "401873087|401873097",
+    "key": "401873097|401873119",
     "result": {
       "abbr": "CIN",
-      "story": "The Bengals are 8-3 and beat NO 19-9, though Tee Higgins was inactive with a hamstring injury.",
+      "story": "The Bengals lead the AFC North at 8-4 but lost 27-10 at CLE, their second loss in three games.",
       "player": {
         "name": "Ja'Marr Chase",
         "pos": "WR",
-        "line": "11 catches for 231 yds vs PIT in Wk 10"
+        "line": "12 catches for 172 yds vs CLE"
       },
       "source": "claude"
     }
   },
   "CLE": {
-    "key": "401873086|401873097",
+    "key": "401873097|401873110",
     "result": {
       "abbr": "CLE",
-      "story": "The Browns lost 16-13 to LV, and QB Deshaun Watson suffered a knee injury the team calls significant.",
+      "story": "The Browns are 7-5 despite a -18 point differential, and beat CIN 27-10 in Week 13.",
       "player": {
-        "name": "Deshaun Watson",
+        "name": "Shedeur Sanders",
         "pos": "QB",
-        "line": "270 yds and a TD vs LV before a knee injury"
+        "line": "75 rushing yds on 11 carries vs CIN"
       },
       "source": "claude"
     }
@@ -156,14 +156,14 @@
     }
   },
   "DEN": {
-    "key": "401873083|401873103",
+    "key": "401873103|401873112",
     "result": {
       "abbr": "DEN",
-      "story": "The Broncos are 8-3 with a +4 point differential after a 27-5 loss at PIT.",
+      "story": "The Broncos are 9-3 on a +35 point differential and beat MIA 41-10 after paying tribute to Jamar Cain.",
       "player": {
         "name": "Bo Nix",
         "pos": "QB",
-        "line": "169 yds and 2 INT in the 27-5 loss at PIT"
+        "line": "23/27, 258 yds and 3 TD vs MIA"
       },
       "source": "claude"
     }
@@ -247,27 +247,27 @@
     }
   },
   "PHI": {
-    "key": "401873080|401873104",
+    "key": "401873104|401873114",
     "result": {
       "abbr": "PHI",
-      "story": "The Eagles are 4-7 but have won two straight, beating DAL 39-38 on a 59-yard field goal.",
+      "story": "The Eagles are 4-8 and last in the NFC East with a -70 point differential, after a 39-38 loss at ARI.",
       "player": {
         "name": "DeVonta Smith",
         "pos": "WR",
-        "line": "11 catches, 200 yds and 2 TD vs DAL in Wk 12"
+        "line": "11 catches, 200 yds and 2 TD vs DAL"
       },
       "source": "claude"
     }
   },
   "MIN": {
-    "key": "401873084|401873106",
+    "key": "401873106|401873109",
     "result": {
       "abbr": "MIN",
-      "story": "The Vikings are 8-3 and have allowed the NFL's fewest points (175), most recently beating ATL 28-14.",
+      "story": "The Vikings beat CAR 30-17 behind Justin Jefferson's 219 yards, their second straight win at 9-3.",
       "player": {
         "name": "Justin Jefferson",
         "pos": "WR",
-        "line": "9 catches for 74 yds vs GB in Wk 10"
+        "line": "13 catches, 219 yds and a TD vs CAR"
       },
       "source": "claude"
     }
@@ -312,14 +312,14 @@
     }
   },
   "CAR": {
-    "key": "401873094|401873106",
+    "key": "401873106|401873115",
     "result": {
       "abbr": "CAR",
-      "story": "The Panthers have won three straight, the latest 38-20 at TB, and lead the NFC South at 6-5.",
+      "story": "The Panthers are 6-6 and top the NFC South despite a -10 point differential, after losing 30-17 at MIN.",
       "player": {
         "name": "Chuba Hubbard",
         "pos": "RB",
-        "line": "198 yds and 3 TD at TB"
+        "line": "198 rushing yds and 3 TD vs TB in Wk 12"
       },
       "source": "claude"
     }
@@ -403,14 +403,14 @@
     }
   },
   "ARI": {
-    "key": "401873092|401873104",
+    "key": "401873104|401873135",
     "result": {
       "abbr": "ARI",
-      "story": "The Cardinals are 3-9 on a 4-game skid, and their QB situation is week-to-week after Johnson's benching.",
+      "story": "The Cardinals are 4-9 but beat PHI 39-38 to snap a four-game losing streak.",
       "player": {
-        "name": "Trey McBride",
-        "pos": "TE",
-        "line": "6 rec, 67 yds and a TD vs WSH in Wk 12"
+        "name": "Tyler Allgeier",
+        "pos": "RB",
+        "line": "141 yds and a TD on 29 carries vs PHI"
       },
       "source": "claude"
     }
