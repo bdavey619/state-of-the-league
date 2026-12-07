@@ -388,27 +388,6 @@
   "powerSource": "ESPN NFL Nation (Week 13, Dec 1)",
   "events": [
     {
-      "at": "2026-11-16T13:29:25.647Z",
-      "abbr": "CIN",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The Bengals have won 5 straight."
-    },
-    {
-      "at": "2026-11-16T13:29:25.647Z",
-      "abbr": "PIT",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Steelers have cooled off."
-    },
-    {
-      "at": "2026-11-16T13:29:25.647Z",
-      "abbr": "PIT",
-      "kind": "rank",
-      "weight": 3,
-      "text": "The Steelers slid to No. 12 in the power rankings."
-    },
-    {
       "at": "2026-11-17T13:27:39.287Z",
       "abbr": "BAL",
       "kind": "streak",

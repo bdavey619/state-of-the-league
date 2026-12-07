@@ -364,13 +364,6 @@
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "events": [
     {
-      "at": "2026-11-16T13:29:38.796Z",
-      "abbr": "MIL",
-      "kind": "streak",
-      "weight": 3,
-      "text": "The Bucks have lost 10 straight."
-    },
-    {
       "at": "2026-11-17T03:58:55.923Z",
       "abbr": "PHI",
       "kind": "lead",

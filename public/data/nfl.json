@@ -10,7 +10,7 @@
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-12-07T13:25:05.727Z",
+  "updatedAt": "2026-12-07T20:13:19.075Z",
   "powerSource": "ESPN NFL Nation (Week 13, Dec 1)",
   "aiStorylines": true,
   "changes": [
@@ -328,27 +328,6 @@
       "kind": "streak",
       "weight": 3,
       "text": "The Ravens have lost 5 straight."
-    },
-    {
-      "at": "2026-11-16T13:29:25.647Z",
-      "abbr": "PIT",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Steelers have cooled off."
-    },
-    {
-      "at": "2026-11-16T13:29:25.647Z",
-      "abbr": "PIT",
-      "kind": "rank",
-      "weight": 3,
-      "text": "The Steelers slid to No. 12 in the power rankings."
-    },
-    {
-      "at": "2026-11-16T13:29:25.647Z",
-      "abbr": "CIN",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The Bengals have won 5 straight."
     }
   ],
   "recap": {
@@ -413,10 +392,10 @@
             "away",
             "home"
           ],
-          "away": 0.325,
-          "home": 0.675,
-          "volume": 46350,
-          "at": "2026-12-07T13:25:05.727Z"
+          "away": 0.295,
+          "home": 0.705,
+          "volume": 49094,
+          "at": "2026-12-07T20:13:19.075Z"
         }
       },
       {
@@ -449,10 +428,10 @@
             "away",
             "home"
           ],
-          "away": 0.54,
-          "home": 0.46,
-          "volume": 51845,
-          "at": "2026-12-07T13:25:05.727Z"
+          "away": 0.575,
+          "home": 0.425,
+          "volume": 55499,
+          "at": "2026-12-07T20:13:19.075Z"
         }
       },
       {
@@ -485,10 +464,10 @@
             "away",
             "home"
           ],
-          "away": 0.58,
-          "home": 0.42,
-          "volume": 35945,
-          "at": "2026-12-07T13:25:05.727Z"
+          "away": 0.575,
+          "home": 0.425,
+          "volume": 38079,
+          "at": "2026-12-07T20:13:19.075Z"
         }
       },
       {
