@@ -388,20 +388,6 @@
   "powerSource": "CBS Sports, Pete Prisco (Week 14, Dec 8)",
   "events": [
     {
-      "at": "2026-11-17T13:27:39.287Z",
-      "abbr": "BAL",
-      "kind": "streak",
-      "weight": 3,
-      "text": "The Ravens have lost 5 straight."
-    },
-    {
-      "at": "2026-11-17T13:27:39.287Z",
-      "abbr": "LAC",
-      "kind": "first-win",
-      "weight": 5,
-      "text": "The Chargers finally got their first win."
-    },
-    {
       "at": "2026-11-23T01:48:42.101Z",
       "abbr": "PIT",
       "kind": "heat",

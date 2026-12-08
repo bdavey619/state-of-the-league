@@ -10,7 +10,7 @@
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-12-08T13:26:11.531Z",
+  "updatedAt": "2026-12-08T19:04:58.158Z",
   "powerSource": "CBS Sports, Pete Prisco (Week 14, Dec 8)",
   "aiStorylines": true,
   "changes": [
@@ -314,20 +314,6 @@
       "kind": "streak",
       "weight": 2,
       "text": "The Bears have won 5 straight."
-    },
-    {
-      "at": "2026-11-17T13:27:39.287Z",
-      "abbr": "LAC",
-      "kind": "first-win",
-      "weight": 5,
-      "text": "The Chargers finally got their first win."
-    },
-    {
-      "at": "2026-11-17T13:27:39.287Z",
-      "abbr": "BAL",
-      "kind": "streak",
-      "weight": 3,
-      "text": "The Ravens have lost 5 straight."
     }
   ],
   "recap": {
@@ -394,8 +380,8 @@
           ],
           "away": 0.295,
           "home": 0.705,
-          "volume": 57195,
-          "at": "2026-12-08T13:26:11.531Z"
+          "volume": 59871,
+          "at": "2026-12-08T19:04:58.158Z"
         }
       },
       {
@@ -428,10 +414,10 @@
             "away",
             "home"
           ],
-          "away": 0.585,
-          "home": 0.415,
-          "volume": 78179,
-          "at": "2026-12-08T13:26:11.531Z"
+          "away": 0.58,
+          "home": 0.42,
+          "volume": 80683,
+          "at": "2026-12-08T19:04:58.158Z"
         }
       },
       {
@@ -466,8 +452,8 @@
           ],
           "away": 0.695,
           "home": 0.305,
-          "volume": 70706,
-          "at": "2026-12-08T13:26:11.531Z"
+          "volume": 73821,
+          "at": "2026-12-08T19:04:58.158Z"
         }
       },
       {
