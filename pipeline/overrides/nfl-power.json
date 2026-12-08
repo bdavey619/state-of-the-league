@@ -1,10 +1,10 @@
 {
-  "week": 13,
-  "source": "ESPN NFL Nation (Week 13, Dec 1)",
+  "week": 14,
+  "source": "CBS Sports, Pete Prisco (Week 14, Dec 8)",
   "ranks": {
-    "SF": 1, "BUF": 2, "CHI": 3, "KC": 4, "DET": 5, "JAX": 6, "MIN": 7, "CIN": 8,
-    "DEN": 9, "LAR": 10, "SEA": 11, "GB": 12, "NYG": 13, "PIT": 14, "HOU": 15, "CAR": 16,
-    "CLE": 17, "WSH": 18, "NE": 19, "DAL": 20, "LV": 21, "TB": 22, "PHI": 23, "ATL": 24,
-    "NYJ": 25, "BAL": 26, "NO": 27, "ARI": 28, "IND": 29, "MIA": 30, "LAC": 31, "TEN": 32
+    "SF": 1, "CHI": 2, "BUF": 3, "DEN": 4, "KC": 5, "DET": 6, "MIN": 7, "CIN": 8,
+    "JAX": 9, "SEA": 10, "PIT": 11, "CLE": 12, "LAR": 13, "GB": 14, "NYG": 15, "NE": 16,
+    "CAR": 17, "HOU": 18, "WSH": 19, "DAL": 20, "TB": 21, "LV": 22, "NYJ": 23, "PHI": 24,
+    "ATL": 25, "BAL": 26, "NO": 27, "ARI": 28, "TEN": 29, "IND": 30, "MIA": 31, "LAC": 32
   }
 }
