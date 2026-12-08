@@ -91,14 +91,14 @@
     }
   },
   "IND": {
-    "key": "401910085|401937103",
+    "key": "401937103|401937109",
     "result": {
       "abbr": "IND",
-      "story": "The Pacers are 8-14 but have won two straight, with Tyrese Haliburton back in the lineup.",
+      "story": "The Pacers have won three straight, including 138-110 over MIA, but are still 9-14.",
       "player": {
         "name": "Tyrese Haliburton",
         "pos": "G",
-        "line": "19.8 pts and 8.8 ast per game in 5 games"
+        "line": "33 pts vs MIA; 22 pts per game in only 6 games"
       },
       "source": "claude"
     }
@@ -156,14 +156,14 @@
     }
   },
   "MIA": {
-    "key": "401910086|401937103",
+    "key": "401937103|401937111",
     "result": {
       "abbr": "MIA",
-      "story": "The Heat have won 4 straight and are 14-7, but their +30 point differential is modest for that record.",
+      "story": "The Heat are 14-8 but have outscored opponents by only 2 points, and lost 138-110 at IND without Giannis.",
       "player": {
-        "name": "Giannis Antetokounmpo",
-        "pos": "F",
-        "line": "29 pts and 13 reb vs WSH"
+        "name": "Bam Adebayo",
+        "pos": "C",
+        "line": "19 pts per game; 20 pts vs IND"
       },
       "source": "claude"
     }

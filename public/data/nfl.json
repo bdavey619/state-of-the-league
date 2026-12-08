@@ -10,7 +10,7 @@
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-12-07T20:13:19.075Z",
+  "updatedAt": "2026-12-08T02:59:03.600Z",
   "powerSource": "ESPN NFL Nation (Week 13, Dec 1)",
   "aiStorylines": true,
   "changes": [
@@ -394,8 +394,8 @@
           ],
           "away": 0.295,
           "home": 0.705,
-          "volume": 49094,
-          "at": "2026-12-07T20:13:19.075Z"
+          "volume": 50238,
+          "at": "2026-12-08T02:59:03.600Z"
         }
       },
       {
@@ -430,8 +430,8 @@
           ],
           "away": 0.575,
           "home": 0.425,
-          "volume": 55499,
-          "at": "2026-12-07T20:13:19.075Z"
+          "volume": 73090,
+          "at": "2026-12-08T02:59:03.600Z"
         }
       },
       {
@@ -466,8 +466,8 @@
           ],
           "away": 0.575,
           "home": 0.425,
-          "volume": 38079,
-          "at": "2026-12-07T20:13:19.075Z"
+          "volume": 42579,
+          "at": "2026-12-08T02:59:03.600Z"
         }
       },
       {
@@ -538,6 +538,28 @@
         ]
       },
       {
+        "id": "401873123",
+        "kickoff": "2026-12-15T01:15Z",
+        "network": "ESPN",
+        "away": {
+          "abbr": "PIT",
+          "name": "Steelers",
+          "color": "#FFB612",
+          "rec": "8-4"
+        },
+        "home": {
+          "abbr": "JAX",
+          "name": "Jaguars",
+          "color": "#006778",
+          "rec": "8-4"
+        },
+        "score": 51,
+        "tier": "other",
+        "reasons": [
+          "Two winning teams"
+        ]
+      },
+      {
         "id": "401873112",
         "kickoff": "2026-12-13T18:00Z",
         "network": "CBS",
@@ -601,28 +623,6 @@
         "tier": "other",
         "reasons": [
           "Bears have won 7 straight"
-        ]
-      },
-      {
-        "id": "401873115",
-        "kickoff": "2026-12-13T18:00Z",
-        "network": "CBS",
-        "away": {
-          "abbr": "NO",
-          "name": "Saints",
-          "color": "#D3BC8D",
-          "rec": "3-9"
-        },
-        "home": {
-          "abbr": "CAR",
-          "name": "Panthers",
-          "color": "#0085CA",
-          "rec": "6-6"
-        },
-        "score": 41,
-        "tier": "other",
-        "reasons": [
-          "Should be close"
         ]
       }
     ]

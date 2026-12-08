@@ -4,7 +4,7 @@
       "w": 18,
       "l": 6,
       "t": 0,
-      "rank": 11,
+      "rank": 10,
       "heat": "Warm",
       "place": 1,
       "division": "East Atlantic",
@@ -22,7 +22,7 @@
       "division": "East Atlantic",
       "streak": "W3",
       "pct": 0.6521739130434783,
-      "seed": 3
+      "seed": 2
     },
     "NY": {
       "w": 12,
@@ -46,7 +46,7 @@
       "division": "East Atlantic",
       "streak": "L2",
       "pct": 0.38095238095238093,
-      "seed": 9
+      "seed": 10
     },
     "BKN": {
       "w": 6,
@@ -70,13 +70,13 @@
       "division": "East Central",
       "streak": "L1",
       "pct": 0.6363636363636364,
-      "seed": 4
+      "seed": 3
     },
     "CLE": {
       "w": 10,
       "l": 13,
       "t": 0,
-      "rank": 20,
+      "rank": 21,
       "heat": "Cool",
       "place": 2,
       "division": "East Central",
@@ -84,28 +84,28 @@
       "pct": 0.43478260869565216,
       "seed": 8
     },
+    "IND": {
+      "w": 9,
+      "l": 14,
+      "t": 0,
+      "rank": 20,
+      "heat": "Steady",
+      "place": 3,
+      "division": "East Central",
+      "streak": "W3",
+      "pct": 0.391304347826087,
+      "seed": 9
+    },
     "CHI": {
       "w": 8,
       "l": 13,
       "t": 0,
       "rank": 22,
       "heat": "Steady",
-      "place": 3,
+      "place": 4,
       "division": "East Central",
       "streak": "L1",
       "pct": 0.38095238095238093,
-      "seed": 10
-    },
-    "IND": {
-      "w": 8,
-      "l": 14,
-      "t": 0,
-      "rank": 21,
-      "heat": "Steady",
-      "place": 4,
-      "division": "East Central",
-      "streak": "W2",
-      "pct": 0.36363636363636365,
       "seed": 11
     },
     "MIL": {
@@ -120,27 +120,27 @@
       "pct": 0.20833333333333334,
       "seed": 15
     },
-    "MIA": {
-      "w": 14,
-      "l": 7,
-      "t": 0,
-      "rank": 9,
-      "heat": "Hot",
-      "place": 1,
-      "division": "East Southeast",
-      "streak": "W4",
-      "pct": 0.6666666666666666,
-      "seed": 2
-    },
     "ATL": {
       "w": 14,
       "l": 8,
       "t": 0,
-      "rank": 10,
+      "rank": 9,
+      "heat": "Warm",
+      "place": 1,
+      "division": "East Southeast",
+      "streak": "W1",
+      "pct": 0.6363636363636364,
+      "seed": 4
+    },
+    "MIA": {
+      "w": 14,
+      "l": 8,
+      "t": 0,
+      "rank": 11,
       "heat": "Warm",
       "place": 2,
       "division": "East Southeast",
-      "streak": "W1",
+      "streak": "L1",
       "pct": 0.6363636363636364,
       "seed": 5
     },
@@ -256,7 +256,7 @@
       "w": 11,
       "l": 10,
       "t": 0,
-      "rank": 18,
+      "rank": 19,
       "heat": "Cool",
       "place": 2,
       "division": "West Pacific",
@@ -268,7 +268,7 @@
       "w": 10,
       "l": 12,
       "t": 0,
-      "rank": 19,
+      "rank": 18,
       "heat": "Steady",
       "place": 3,
       "division": "West Pacific",

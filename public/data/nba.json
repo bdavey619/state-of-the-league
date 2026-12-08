@@ -4,13 +4,13 @@
   "seasonLabel": "2026-27",
   "week": null,
   "badge": "2026-27",
-  "kicker": "2026-27 · through Sun, Dec 6",
-  "throughLabel": "through Sun, Dec 6",
+  "kicker": "2026-27 · through Mon, Dec 7",
+  "throughLabel": "through Mon, Dec 7",
   "formNote": "Hot/cold reads each team's last 10 games, weighting recent games more and factoring in margin.",
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-07T20:13:21.994Z",
+  "updatedAt": "2026-12-08T02:59:08.435Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -344,10 +344,10 @@
             "away",
             "home"
           ],
-          "away": 0.615,
-          "home": 0.385,
-          "volume": 8584,
-          "at": "2026-12-07T20:13:21.994Z"
+          "away": 0.655,
+          "home": 0.345,
+          "volume": 36655,
+          "at": "2026-12-08T02:59:08.435Z"
         }
       },
       {
@@ -381,46 +381,10 @@
             "away",
             "home"
           ],
-          "away": 0.735,
-          "home": 0.265,
-          "volume": 3727,
-          "at": "2026-12-07T20:13:21.994Z"
-        }
-      },
-      {
-        "id": "401937103",
-        "kickoff": "2026-12-08T00:00Z",
-        "network": "NBCSN",
-        "away": {
-          "abbr": "MIA",
-          "name": "Heat",
-          "color": "#98002E",
-          "rec": "14-7"
-        },
-        "home": {
-          "abbr": "IND",
-          "name": "Pacers",
-          "color": "#FDBB30",
-          "rec": "8-14"
-        },
-        "score": 58,
-        "tier": "other",
-        "reasons": [
-          "Projected coin flip",
-          "Antetokounmpo vs Siakam"
-        ],
-        "polymarket": {
-          "url": "https://polymarket.com/event/nba-mia-ind-2026-12-07",
-          "slug": "nba-mia-ind-2026-12-07",
-          "marketSlug": "nba-mia-ind-2026-12-07",
-          "sides": [
-            "away",
-            "home"
-          ],
-          "away": 0.465,
-          "home": 0.535,
-          "volume": 346240,
-          "at": "2026-12-07T20:13:21.994Z"
+          "away": 0.755,
+          "home": 0.245,
+          "volume": 13768,
+          "at": "2026-12-08T02:59:08.435Z"
         }
       },
       {
@@ -439,12 +403,25 @@
           "color": "#0C2340",
           "rec": "7-16"
         },
-        "score": 38,
+        "score": 37,
         "tier": "other",
         "reasons": [
           "Projected coin flip",
           "Zion Williamson"
-        ]
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nba-gsw-nop-2026-12-07",
+          "slug": "nba-gsw-nop-2026-12-07",
+          "marketSlug": "nba-gsw-nop-2026-12-07",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.735,
+          "home": 0.265,
+          "volume": 2835904,
+          "at": "2026-12-08T02:59:08.435Z"
+        }
       },
       {
         "id": "401937105",
@@ -707,7 +684,7 @@
               "t": 0,
               "pf": 2710,
               "pa": 2671,
-              "rank": 11,
+              "rank": 10,
               "heat": "Warm",
               "seed": 1,
               "form": "7-3",
@@ -762,7 +739,7 @@
               "pa": 2368,
               "rank": 5,
               "heat": "Steady",
-              "seed": 3,
+              "seed": 2,
               "form": "4-6",
               "trend": [
                 -1,
@@ -866,7 +843,7 @@
               "pa": 2342,
               "rank": 17,
               "heat": "Cool",
-              "seed": 9,
+              "seed": 10,
               "form": "3-7",
               "trend": [
                 1,
@@ -971,7 +948,7 @@
               "pa": 2334,
               "rank": 8,
               "heat": "Warm",
-              "seed": 4,
+              "seed": 3,
               "form": "6-4",
               "trend": [
                 1,
@@ -1020,7 +997,7 @@
               "t": 0,
               "pf": 2677,
               "pa": 2693,
-              "rank": 20,
+              "rank": 21,
               "heat": "Cool",
               "seed": 8,
               "form": "4-6",
@@ -1063,6 +1040,58 @@
               }
             },
             {
+              "abbr": "IND",
+              "city": "Indiana",
+              "name": "Pacers",
+              "color": "#FDBB30",
+              "w": 9,
+              "l": 14,
+              "t": 0,
+              "pf": 2606,
+              "pa": 2638,
+              "rank": 20,
+              "heat": "Steady",
+              "seed": 9,
+              "form": "4-6",
+              "trend": [
+                1,
+                0,
+                1,
+                0,
+                -1,
+                -2,
+                -3,
+                -4,
+                -3,
+                -4,
+                -5,
+                -4,
+                -3,
+                -4,
+                -5,
+                -6,
+                -7,
+                -6,
+                -7,
+                -8,
+                -7,
+                -6,
+                -5
+              ],
+              "story": "The Pacers have won three straight, including 138-110 over MIA, but are still 9-14.",
+              "player": {
+                "name": "Tyrese Haliburton",
+                "pos": "G",
+                "line": "33 pts vs MIA; 22 pts per game in only 6 games"
+              },
+              "next": {
+                "opp": "WSH",
+                "home": false,
+                "kickoff": "2026-12-11T00:00Z",
+                "network": "MNMT"
+              }
+            },
+            {
               "abbr": "CHI",
               "city": "Chicago",
               "name": "Bulls",
@@ -1074,7 +1103,7 @@
               "pa": 2546,
               "rank": 22,
               "heat": "Steady",
-              "seed": 10,
+              "seed": 11,
               "form": "6-4",
               "trend": [
                 -1,
@@ -1110,57 +1139,6 @@
                 "home": true,
                 "kickoff": "2026-12-08T01:00Z",
                 "network": "DAZN (YES)"
-              }
-            },
-            {
-              "abbr": "IND",
-              "city": "Indiana",
-              "name": "Pacers",
-              "color": "#FDBB30",
-              "w": 8,
-              "l": 14,
-              "t": 0,
-              "pf": 2468,
-              "pa": 2528,
-              "rank": 21,
-              "heat": "Steady",
-              "seed": 11,
-              "form": "4-6",
-              "trend": [
-                1,
-                0,
-                1,
-                0,
-                -1,
-                -2,
-                -3,
-                -4,
-                -3,
-                -4,
-                -5,
-                -4,
-                -3,
-                -4,
-                -5,
-                -6,
-                -7,
-                -6,
-                -7,
-                -8,
-                -7,
-                -6
-              ],
-              "story": "The Pacers are 8-14 but have won two straight, with Tyrese Haliburton back in the lineup.",
-              "player": {
-                "name": "Tyrese Haliburton",
-                "pos": "G",
-                "line": "19.8 pts and 8.8 ast per game in 5 games"
-              },
-              "next": {
-                "opp": "MIA",
-                "home": true,
-                "kickoff": "2026-12-08T00:00Z",
-                "network": "NBCSN"
               }
             },
             {
@@ -1222,56 +1200,6 @@
           "name": "East Southeast",
           "teams": [
             {
-              "abbr": "MIA",
-              "city": "Miami",
-              "name": "Heat",
-              "color": "#98002E",
-              "w": 14,
-              "l": 7,
-              "t": 0,
-              "pf": 2497,
-              "pa": 2467,
-              "rank": 9,
-              "heat": "Hot",
-              "seed": 2,
-              "form": "9-1",
-              "trend": [
-                -1,
-                -2,
-                -3,
-                -4,
-                -3,
-                -2,
-                -3,
-                -2,
-                -3,
-                -2,
-                -1,
-                0,
-                1,
-                2,
-                3,
-                4,
-                3,
-                4,
-                5,
-                6,
-                7
-              ],
-              "story": "The Heat have won 4 straight and are 14-7, but their +30 point differential is modest for that record.",
-              "player": {
-                "name": "Giannis Antetokounmpo",
-                "pos": "F",
-                "line": "29 pts and 13 reb vs WSH"
-              },
-              "next": {
-                "opp": "IND",
-                "home": false,
-                "kickoff": "2026-12-08T00:00Z",
-                "network": "NBCSN"
-              }
-            },
-            {
               "abbr": "ATL",
               "city": "Atlanta",
               "name": "Hawks",
@@ -1281,9 +1209,9 @@
               "t": 0,
               "pf": 2529,
               "pa": 2455,
-              "rank": 10,
+              "rank": 9,
               "heat": "Warm",
-              "seed": 5,
+              "seed": 4,
               "form": "7-3",
               "trend": [
                 1,
@@ -1320,6 +1248,57 @@
                 "home": true,
                 "kickoff": "2026-12-09T00:00Z",
                 "network": "Prime Video"
+              }
+            },
+            {
+              "abbr": "MIA",
+              "city": "Miami",
+              "name": "Heat",
+              "color": "#98002E",
+              "w": 14,
+              "l": 8,
+              "t": 0,
+              "pf": 2607,
+              "pa": 2605,
+              "rank": 11,
+              "heat": "Warm",
+              "seed": 5,
+              "form": "8-2",
+              "trend": [
+                -1,
+                -2,
+                -3,
+                -4,
+                -3,
+                -2,
+                -3,
+                -2,
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3,
+                4,
+                3,
+                4,
+                5,
+                6,
+                7,
+                6
+              ],
+              "story": "The Heat are 14-8 but have outscored opponents by only 2 points, and lost 138-110 at IND without Giannis.",
+              "player": {
+                "name": "Bam Adebayo",
+                "pos": "C",
+                "line": "19 pts per game; 20 pts vs IND"
+              },
+              "next": {
+                "opp": "CLE",
+                "home": true,
+                "kickoff": "2026-12-11T00:30Z",
+                "network": "DAZN CLE"
               }
             },
             {
@@ -1811,7 +1790,7 @@
               "t": 0,
               "pf": 2329,
               "pa": 2348,
-              "rank": 18,
+              "rank": 19,
               "heat": "Cool",
               "seed": 9,
               "form": "3-7",
@@ -1861,7 +1840,7 @@
               "t": 0,
               "pf": 2469,
               "pa": 2507,
-              "rank": 19,
+              "rank": 18,
               "heat": "Steady",
               "seed": 11,
               "form": "5-5",
