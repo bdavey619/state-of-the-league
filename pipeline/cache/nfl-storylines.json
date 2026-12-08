@@ -221,14 +221,14 @@
     }
   },
   "DAL": {
-    "key": "401873080|401873108",
+    "key": "401873108|401873136",
     "result": {
       "abbr": "DAL",
-      "story": "The Cowboys are 5-7 despite a +24 point differential and just lost 39-38 to PHI after leading by 21.",
+      "story": "The Cowboys are 5-8 with the NFL's most points (385) but a -2 differential, after losing 36-10 at SEA.",
       "player": {
-        "name": "Javonte Williams",
-        "pos": "RB",
-        "line": "101 rushing yds and 2 TD vs PHI in Wk 12"
+        "name": "CeeDee Lamb",
+        "pos": "WR",
+        "line": "99 yds and a TD in the loss at SEA"
       },
       "source": "claude"
     }
@@ -390,14 +390,14 @@
     }
   },
   "SEA": {
-    "key": "401873091|401873108",
+    "key": "401873108|401873121",
     "result": {
       "abbr": "SEA",
-      "story": "The Seahawks are 6-5 after losing 20-17 at SF, having led by 14 at halftime.",
+      "story": "The Seahawks are 7-5 with a +71 point differential and beat DAL 36-10 last week.",
       "player": {
         "name": "Jaxon Smith-Njigba",
         "pos": "WR",
-        "line": "7 rec, 138 yds and a TD vs SF"
+        "line": "1,377 receiving yards through 12 games"
       },
       "source": "claude"
     }

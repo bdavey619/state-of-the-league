@@ -26,14 +26,14 @@
     }
   },
   "TOR": {
-    "key": "401910088|401937104",
+    "key": "401937104|401937112",
     "result": {
       "abbr": "TOR",
-      "story": "The Raptors are 8-13 and 3-7 over their last 10, though their point differential is a slightly positive +19.",
+      "story": "The Raptors are 9-13 despite a +25 point differential, and just beat CHA 117-111 behind Barnes' 54.",
       "player": {
         "name": "Scottie Barnes",
         "pos": "F",
-        "line": "27.5 ppg; 39 pts, 4 reb, 9 ast vs HOU"
+        "line": "54 pts vs CHA, tying the Raptors' franchise record"
       },
       "source": "claude"
     }
@@ -52,14 +52,14 @@
     }
   },
   "BKN": {
-    "key": "401910082|401937105",
+    "key": "401937105|401937110",
     "result": {
       "abbr": "BKN",
-      "story": "The Nets are 6-15 with a -160 point differential, but they beat OKC 119-111 on Dec 2.",
+      "story": "The Nets are 7-15 with a -133 point differential, but have won 2 straight, beating CHI 118-91.",
       "player": {
-        "name": "Michael Porter Jr.",
+        "name": "Julius Randle",
         "pos": "F",
-        "line": "35 pts and 7 reb vs OKC; 20.3 ppg this season"
+        "line": "24 pts and 8 reb vs CHI; 22 pts per game on the year"
       },
       "source": "claude"
     }
@@ -104,14 +104,14 @@
     }
   },
   "CHI": {
-    "key": "401910087|401937105",
+    "key": "401937105|401937108",
     "result": {
       "abbr": "CHI",
-      "story": "The Bulls are 8-13 with a -5.5 point differential per game despite going 6-4 over their last 10.",
+      "story": "The Bulls are 8-14, down two straight after a 118-91 loss to BKN, with a -143 point differential.",
       "player": {
-        "name": "Jalen Smith",
-        "pos": "F",
-        "line": "14.4 pts and 7.6 reb per game; 13 pts, 10 reb vs CLE"
+        "name": "Norman Powell",
+        "pos": "G",
+        "line": "20.8 pts a game in 13 games; 16 pts vs WSH"
       },
       "source": "claude"
     }
@@ -169,14 +169,14 @@
     }
   },
   "CHA": {
-    "key": "401910078|401937104",
+    "key": "401937104|401937107",
     "result": {
       "abbr": "CHA",
-      "story": "The Hornets are 5-15 and 2-8 in their last 10, with a -162 point differential.",
+      "story": "The Hornets are 5-16 and 1-9 in their last 10 after they lost 117-111 at TOR.",
       "player": {
-        "name": "Coby White",
-        "pos": "G",
-        "line": "25 pts vs BOS; 17.4 ppg in just 13 games"
+        "name": "Naz Reid",
+        "pos": "C",
+        "line": "24 pts and 14 reb vs TOR"
       },
       "source": "claude"
     }
@@ -273,14 +273,14 @@
     }
   },
   "GS": {
-    "key": "401910075|401937106",
+    "key": "401937106|401937114",
     "result": {
       "abbr": "GS",
-      "story": "The Warriors are 11-10 but 3-7 in their last 10 after a 114-110 loss to UTAH.",
+      "story": "The Warriors are 12-10 after Curry scored 47 in his return from a nine-game absence, beating NO 120-119.",
       "player": {
-        "name": "Yaxel Lendeborg",
-        "pos": "F",
-        "line": "22 pts and 8 reb vs UTAH; 19.4 pts per game"
+        "name": "Stephen Curry",
+        "pos": "G",
+        "line": "47 pts vs NO in return; 29.5 pts in 11 games"
       },
       "source": "claude"
     }
@@ -377,14 +377,14 @@
     }
   },
   "NO": {
-    "key": "401910081|401937106",
+    "key": "401937106|401937110",
     "result": {
       "abbr": "NO",
-      "story": "The Pelicans are 7-16, 12th in the West, and sent Dejounte Murray to PHX for Jalen Green.",
+      "story": "The Pelicans are 7-17 and have lost 2 straight, the latest 120-119 to GS.",
       "player": {
         "name": "Zion Williamson",
         "pos": "F",
-        "line": "22.5 pts per game across 20 games"
+        "line": "29 pts, 9 reb vs GS; 22.8 pts per game"
       },
       "source": "claude"
     }

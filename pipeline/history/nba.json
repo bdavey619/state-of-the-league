@@ -37,27 +37,27 @@
       "seed": 7
     },
     "TOR": {
-      "w": 8,
+      "w": 9,
       "l": 13,
       "t": 0,
-      "rank": 17,
-      "heat": "Cool",
+      "rank": 16,
+      "heat": "Steady",
       "place": 4,
       "division": "East Atlantic",
-      "streak": "L2",
-      "pct": 0.38095238095238093,
-      "seed": 10
+      "streak": "W1",
+      "pct": 0.4090909090909091,
+      "seed": 9
     },
     "BKN": {
-      "w": 6,
+      "w": 7,
       "l": 15,
       "t": 0,
-      "rank": 26,
-      "heat": "Cool",
+      "rank": 24,
+      "heat": "Steady",
       "place": 5,
       "division": "East Atlantic",
-      "streak": "W1",
-      "pct": 0.2857142857142857,
+      "streak": "W2",
+      "pct": 0.3181818181818182,
       "seed": 13
     },
     "DET": {
@@ -94,25 +94,25 @@
       "division": "East Central",
       "streak": "W3",
       "pct": 0.391304347826087,
-      "seed": 9
+      "seed": 10
     },
     "CHI": {
       "w": 8,
-      "l": 13,
+      "l": 14,
       "t": 0,
       "rank": 22,
       "heat": "Steady",
       "place": 4,
       "division": "East Central",
-      "streak": "L1",
-      "pct": 0.38095238095238093,
+      "streak": "L2",
+      "pct": 0.36363636363636365,
       "seed": 11
     },
     "MIL": {
       "w": 5,
       "l": 19,
       "t": 0,
-      "rank": 29,
+      "rank": 28,
       "heat": "Steady",
       "place": 5,
       "division": "East Central",
@@ -160,7 +160,7 @@
       "w": 8,
       "l": 15,
       "t": 0,
-      "rank": 24,
+      "rank": 25,
       "heat": "Cool",
       "place": 4,
       "division": "East Southeast",
@@ -170,14 +170,14 @@
     },
     "CHA": {
       "w": 5,
-      "l": 15,
+      "l": 16,
       "t": 0,
-      "rank": 28,
-      "heat": "Cool",
+      "rank": 29,
+      "heat": "Cold",
       "place": 5,
       "division": "East Southeast",
-      "streak": "L1",
-      "pct": 0.25,
+      "streak": "L2",
+      "pct": 0.23809523809523808,
       "seed": 14
     },
     "MIN": {
@@ -220,7 +220,7 @@
       "w": 11,
       "l": 12,
       "t": 0,
-      "rank": 16,
+      "rank": 17,
       "heat": "Cool",
       "place": 4,
       "division": "West Northwest",
@@ -253,22 +253,22 @@
       "seed": 3
     },
     "GS": {
-      "w": 11,
+      "w": 12,
       "l": 10,
       "t": 0,
-      "rank": 19,
+      "rank": 18,
       "heat": "Cool",
       "place": 2,
       "division": "West Pacific",
-      "streak": "L1",
-      "pct": 0.5238095238095238,
+      "streak": "W1",
+      "pct": 0.5454545454545454,
       "seed": 9
     },
     "PHX": {
       "w": 10,
       "l": 12,
       "t": 0,
-      "rank": 18,
+      "rank": 19,
       "heat": "Steady",
       "place": 3,
       "division": "West Pacific",
@@ -304,7 +304,7 @@
       "w": 19,
       "l": 5,
       "t": 0,
-      "rank": 1,
+      "rank": 2,
       "heat": "Warm",
       "place": 1,
       "division": "West Southwest",
@@ -316,7 +316,7 @@
       "w": 18,
       "l": 5,
       "t": 0,
-      "rank": 2,
+      "rank": 1,
       "heat": "Hot",
       "place": 2,
       "division": "West Southwest",
@@ -350,47 +350,19 @@
     },
     "NO": {
       "w": 7,
-      "l": 16,
+      "l": 17,
       "t": 0,
-      "rank": 25,
+      "rank": 26,
       "heat": "Cool",
       "place": 5,
       "division": "West Southwest",
-      "streak": "L1",
-      "pct": 0.30434782608695654,
+      "streak": "L2",
+      "pct": 0.2916666666666667,
       "seed": 12
     }
   },
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "events": [
-    {
-      "at": "2026-11-17T03:58:55.923Z",
-      "abbr": "PHI",
-      "kind": "lead",
-      "weight": 5,
-      "text": "The 76ers took over first place in the East Atlantic."
-    },
-    {
-      "at": "2026-11-17T03:58:55.923Z",
-      "abbr": "MIN",
-      "kind": "lead",
-      "weight": 5,
-      "text": "The Timberwolves took over first place in the West Northwest."
-    },
-    {
-      "at": "2026-11-17T03:58:55.923Z",
-      "abbr": "MIA",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Heat are now running hot."
-    },
-    {
-      "at": "2026-11-17T03:58:55.923Z",
-      "abbr": "MIA",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The Heat have won 5 straight."
-    },
     {
       "at": "2026-11-18T13:26:30.546Z",
       "abbr": "TOR",
@@ -628,6 +600,13 @@
       "kind": "heat",
       "weight": 3,
       "text": "The Clippers have gone cold."
+    },
+    {
+      "at": "2026-12-08T07:09:55.948Z",
+      "abbr": "CHA",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Hornets have gone cold."
     }
   ],
   "recap": {
