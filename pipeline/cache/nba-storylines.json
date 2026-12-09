@@ -13,14 +13,14 @@
     }
   },
   "BOS": {
-    "key": "401909452|401937079",
+    "key": "401937079|401909456",
     "result": {
       "abbr": "BOS",
-      "story": "The Celtics have won 3 straight and sit 15-8, with a +192 point differential that outpaces the record.",
+      "story": "The Celtics have won four straight and beat ATL 111-97 to reach the NBA Cup final.",
       "player": {
         "name": "Jayson Tatum",
         "pos": "F",
-        "line": "27 pts vs DET, still early in Achilles recovery"
+        "line": "33 pts and seven 3-pointers vs ATL in the Cup semi"
       },
       "source": "claude"
     }
@@ -130,14 +130,14 @@
     }
   },
   "ATL": {
-    "key": "401909450|401937079",
+    "key": "401937079|401910097",
     "result": {
       "abbr": "ATL",
-      "story": "The Hawks are 14-8 and beat PHI 107-98 to reach the NBA Cup semifinals.",
+      "story": "The Hawks are 14-9 with a +60 point differential but lost the NBA Cup semifinal 111-97 to BOS.",
       "player": {
-        "name": "Jalen Johnson",
+        "name": "Onyeka Okongwu",
         "pos": "F",
-        "line": "23 pts, 9 reb and 6 ast vs PHI"
+        "line": "19 pts, 14 reb and 8 ast vs BOS"
       },
       "source": "claude"
     }
@@ -338,27 +338,27 @@
     }
   },
   "SA": {
-    "key": "401909451|401937080",
+    "key": "401937080|401909456",
     "result": {
       "abbr": "SA",
-      "story": "The Spurs are 19-5 with the NBA's best margin, +10.4 per game, and beat DAL 129-122 in the Cup.",
+      "story": "The Spurs are 20-5 and +10.7 per game, but Harper hurt his ankle in the Cup semifinal win over MEM.",
       "player": {
         "name": "Victor Wembanyama",
         "pos": "F",
-        "line": "40 pts vs DAL; 31.4 pts per game this season"
+        "line": "35 pts and 14 reb vs MEM"
       },
       "source": "claude"
     }
   },
   "MEM": {
-    "key": "401909453|401937080",
+    "key": "401937080|401910090",
     "result": {
       "abbr": "MEM",
-      "story": "The Grizzlies are 16-8 and host SA in the NBA Cup semifinals after beating POR 102-88.",
+      "story": "The Grizzlies are 16-9 but 5-5 in the last 10, and lost 109-91 to SA without Jerome and Grant.",
       "player": {
         "name": "Cam Spencer",
         "pos": "G",
-        "line": "24 pts with five 3s vs POR; 5.7 ast per game"
+        "line": "15 pts, 6 reb and 6 ast vs SA"
       },
       "source": "claude"
     }

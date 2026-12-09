@@ -4,7 +4,7 @@
       "w": 18,
       "l": 6,
       "t": 0,
-      "rank": 10,
+      "rank": 9,
       "heat": "Warm",
       "place": 1,
       "division": "East Atlantic",
@@ -13,15 +13,15 @@
       "seed": 1
     },
     "BOS": {
-      "w": 15,
+      "w": 16,
       "l": 8,
       "t": 0,
-      "rank": 5,
-      "heat": "Steady",
+      "rank": 4,
+      "heat": "Warm",
       "place": 2,
       "division": "East Atlantic",
-      "streak": "W3",
-      "pct": 0.6521739130434783,
+      "streak": "W4",
+      "pct": 0.6666666666666666,
       "seed": 2
     },
     "NY": {
@@ -64,7 +64,7 @@
       "w": 14,
       "l": 8,
       "t": 0,
-      "rank": 8,
+      "rank": 7,
       "heat": "Warm",
       "place": 1,
       "division": "East Central",
@@ -120,28 +120,28 @@
       "pct": 0.20833333333333334,
       "seed": 15
     },
-    "ATL": {
-      "w": 14,
-      "l": 8,
-      "t": 0,
-      "rank": 9,
-      "heat": "Warm",
-      "place": 1,
-      "division": "East Southeast",
-      "streak": "W1",
-      "pct": 0.6363636363636364,
-      "seed": 4
-    },
     "MIA": {
       "w": 14,
       "l": 8,
       "t": 0,
       "rank": 11,
       "heat": "Warm",
-      "place": 2,
+      "place": 1,
       "division": "East Southeast",
       "streak": "L1",
       "pct": 0.6363636363636364,
+      "seed": 4
+    },
+    "ATL": {
+      "w": 14,
+      "l": 9,
+      "t": 0,
+      "rank": 10,
+      "heat": "Warm",
+      "place": 2,
+      "division": "East Southeast",
+      "streak": "L1",
+      "pct": 0.6086956521739131,
       "seed": 5
     },
     "ORL": {
@@ -196,13 +196,13 @@
       "w": 15,
       "l": 8,
       "t": 0,
-      "rank": 7,
+      "rank": 6,
       "heat": "Warm",
       "place": 2,
       "division": "West Northwest",
       "streak": "L1",
       "pct": 0.6521739130434783,
-      "seed": 6
+      "seed": 5
     },
     "DEN": {
       "w": 12,
@@ -244,7 +244,7 @@
       "w": 18,
       "l": 5,
       "t": 0,
-      "rank": 4,
+      "rank": 5,
       "heat": "Warm",
       "place": 1,
       "division": "West Pacific",
@@ -301,22 +301,22 @@
       "seed": 15
     },
     "SA": {
-      "w": 19,
+      "w": 20,
       "l": 5,
       "t": 0,
-      "rank": 2,
-      "heat": "Warm",
+      "rank": 1,
+      "heat": "Hot",
       "place": 1,
       "division": "West Southwest",
-      "streak": "W2",
-      "pct": 0.7916666666666666,
+      "streak": "W3",
+      "pct": 0.8,
       "seed": 1
     },
     "HOU": {
       "w": 18,
       "l": 5,
       "t": 0,
-      "rank": 1,
+      "rank": 2,
       "heat": "Hot",
       "place": 2,
       "division": "West Southwest",
@@ -326,15 +326,15 @@
     },
     "MEM": {
       "w": 16,
-      "l": 8,
+      "l": 9,
       "t": 0,
-      "rank": 6,
+      "rank": 8,
       "heat": "Steady",
       "place": 3,
       "division": "West Southwest",
-      "streak": "W1",
-      "pct": 0.6666666666666666,
-      "seed": 5
+      "streak": "L1",
+      "pct": 0.64,
+      "seed": 6
     },
     "DAL": {
       "w": 12,
@@ -607,15 +607,29 @@
       "kind": "heat",
       "weight": 3,
       "text": "The Hornets have gone cold."
+    },
+    {
+      "at": "2026-12-09T05:55:35.364Z",
+      "abbr": "MIA",
+      "kind": "lead",
+      "weight": 5,
+      "text": "The Heat took over first place in the East Southeast."
+    },
+    {
+      "at": "2026-12-09T05:55:35.364Z",
+      "abbr": "SA",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Spurs are now running hot."
     }
   ],
   "recap": {
     "key": "wk-2026-12-07",
     "label": "Week of Dec 7",
-    "at": "2026-12-07T13:25:31.491Z",
+    "at": "2026-12-09T05:55:35.364Z",
     "bullets": [
       {
-        "text": "Four Western teams sit within a game of each other: Spurs 19-5, Rockets 18-5, Lakers 18-5 and Timberwolves 18-6.",
+        "text": "The West is tight at the top, with the Spurs 20-5, Rockets and Lakers 18-5 and Timberwolves 18-6, though the Spurs' Harper hurt his ankle.",
         "teams": [
           "SA",
           "HOU",
@@ -624,17 +638,19 @@
         ]
       },
       {
-        "text": "The Clippers have lost 7 straight to fall to 5-17, while the Kings are 2-20 and now have an interim coach in Woodson.",
+        "text": "Records lag play for the Raptors (9-13, +25 differential) and Knicks (12-11, +69), while the Heat are 14-8 after outscoring opponents by only 2 points.",
         "teams": [
-          "LAC",
-          "SAC"
+          "TOR",
+          "NY",
+          "MIA"
         ]
       },
       {
-        "text": "The 76ers are first in the East at 18-6 with only a +39 point differential, while the Celtics are 15-8 with a +192 differential.",
+        "text": "The Kings (2-20), Clippers (5-17) and Hornets (5-16) have all gone cold and are sinking toward the bottom of the league.",
         "teams": [
-          "PHI",
-          "BOS"
+          "SAC",
+          "LAC",
+          "CHA"
         ]
       }
     ],
