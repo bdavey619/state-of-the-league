@@ -10,7 +10,7 @@
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-08T19:05:00.423Z",
+  "updatedAt": "2026-12-09T00:06:16.433Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -293,6 +293,43 @@
     "window": "next 48 hours",
     "games": [
       {
+        "id": "401938680",
+        "kickoff": "2026-12-11T00:00Z",
+        "network": "",
+        "away": {
+          "abbr": "DET",
+          "name": "Pistons",
+          "color": "#C8102E",
+          "rec": "14-8"
+        },
+        "home": {
+          "abbr": "PHI",
+          "name": "76ers",
+          "color": "#006BB6",
+          "rec": "18-6"
+        },
+        "score": 77,
+        "tier": "worth",
+        "reasons": [
+          "Two winning teams",
+          "Projected coin flip",
+          "East seeding battle"
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nba-det-phi-2026-12-10",
+          "slug": "nba-det-phi-2026-12-10",
+          "marketSlug": "nba-det-phi-2026-12-10",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.395,
+          "home": 0.605,
+          "volume": 12979,
+          "at": "2026-12-09T00:06:16.433Z"
+        }
+      },
+      {
         "id": "401937079",
         "kickoff": "2026-12-09T00:00Z",
         "network": "Prime Video",
@@ -323,10 +360,10 @@
             "away",
             "home"
           ],
-          "away": 0.635,
-          "home": 0.365,
-          "volume": 456560,
-          "at": "2026-12-08T19:05:00.423Z"
+          "away": 0.645,
+          "home": 0.355,
+          "volume": 1140271,
+          "at": "2026-12-09T00:06:16.433Z"
         }
       },
       {
@@ -362,9 +399,77 @@
           ],
           "away": 0.785,
           "home": 0.215,
-          "volume": 355166,
-          "at": "2026-12-08T19:05:00.423Z"
+          "volume": 782007,
+          "at": "2026-12-09T00:06:16.433Z"
         }
+      },
+      {
+        "id": "401937109",
+        "kickoff": "2026-12-11T00:00Z",
+        "network": "MNMT",
+        "away": {
+          "abbr": "IND",
+          "name": "Pacers",
+          "color": "#FDBB30",
+          "rec": "9-14"
+        },
+        "home": {
+          "abbr": "WSH",
+          "name": "Wizards",
+          "color": "#002B5C",
+          "rec": "8-15"
+        },
+        "score": 44,
+        "tier": "other",
+        "reasons": [
+          "Projected coin flip",
+          "Siakam vs Davis"
+        ]
+      },
+      {
+        "id": "401937108",
+        "kickoff": "2026-12-11T00:00Z",
+        "network": "",
+        "away": {
+          "abbr": "CHI",
+          "name": "Bulls",
+          "color": "#CE1141",
+          "rec": "8-14"
+        },
+        "home": {
+          "abbr": "ORL",
+          "name": "Magic",
+          "color": "#0077C0",
+          "rec": "11-10"
+        },
+        "score": 38,
+        "tier": "other",
+        "reasons": [
+          "Franz Wagner"
+        ]
+      },
+      {
+        "id": "401937107",
+        "kickoff": "2026-12-11T00:00Z",
+        "network": "",
+        "away": {
+          "abbr": "NY",
+          "name": "Knicks",
+          "color": "#F58426",
+          "rec": "12-11"
+        },
+        "home": {
+          "abbr": "CHA",
+          "name": "Hornets",
+          "color": "#00788C",
+          "rec": "5-16"
+        },
+        "score": 36,
+        "tier": "other",
+        "reasons": [
+          "Should be close",
+          "Karl-Anthony Towns"
+        ]
       }
     ]
   },
