@@ -10,7 +10,7 @@
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-09T13:25:15.733Z",
+  "updatedAt": "2026-12-10T04:09:31.828Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -251,27 +251,6 @@
       "kind": "streak",
       "weight": 3,
       "text": "The Kings have lost 7 straight."
-    },
-    {
-      "at": "2026-11-18T13:26:30.546Z",
-      "abbr": "TOR",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Raptors have gone cold."
-    },
-    {
-      "at": "2026-11-18T13:26:30.546Z",
-      "abbr": "TOR",
-      "kind": "streak",
-      "weight": 3,
-      "text": "The Raptors have lost 5 straight."
-    },
-    {
-      "at": "2026-11-18T13:26:30.546Z",
-      "abbr": "MIN",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Timberwolves are now running hot."
     }
   ],
   "recap": {
@@ -339,10 +318,47 @@
             "away",
             "home"
           ],
-          "away": 0.385,
-          "home": 0.615,
-          "volume": 17314,
-          "at": "2026-12-09T13:25:15.733Z"
+          "away": 0.345,
+          "home": 0.655,
+          "volume": 98450,
+          "at": "2026-12-10T04:09:31.828Z"
+        }
+      },
+      {
+        "id": "401909456",
+        "kickoff": "2026-12-12T01:00Z",
+        "network": "Prime Video",
+        "away": {
+          "abbr": "SA",
+          "name": "Spurs",
+          "color": "#8A8D8F",
+          "rec": "20-5"
+        },
+        "home": {
+          "abbr": "BOS",
+          "name": "Celtics",
+          "color": "#007A33",
+          "rec": "16-8"
+        },
+        "score": 71,
+        "tier": "worth",
+        "reasons": [
+          "Top-8 vs top-8",
+          "Projected coin flip",
+          "Both teams hot"
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nba-sas-bos-2026-12-11",
+          "slug": "nba-sas-bos-2026-12-11",
+          "marketSlug": "nba-sas-bos-2026-12-11",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.585,
+          "home": 0.415,
+          "volume": 5299,
+          "at": "2026-12-10T04:09:31.828Z"
         }
       },
       {
@@ -375,10 +391,10 @@
             "away",
             "home"
           ],
-          "away": 0.545,
-          "home": 0.455,
-          "volume": 1559,
-          "at": "2026-12-09T13:25:15.733Z"
+          "away": 0.485,
+          "home": 0.515,
+          "volume": 26835,
+          "at": "2026-12-10T04:09:31.828Z"
         }
       },
       {
@@ -402,20 +418,7 @@
         "reasons": [
           "Rockets have won 6 straight",
           "Alperen Sengun"
-        ],
-        "polymarket": {
-          "url": "https://polymarket.com/event/nba-hou-lac-2026-12-10",
-          "slug": "nba-hou-lac-2026-12-10",
-          "marketSlug": "nba-hou-lac-2026-12-10",
-          "sides": [
-            "away",
-            "home"
-          ],
-          "away": 0.79,
-          "home": 0.21,
-          "volume": 8912,
-          "at": "2026-12-09T13:25:15.733Z"
-        }
+        ]
       },
       {
         "id": "401937111",
@@ -551,29 +554,6 @@
         "tier": "other",
         "reasons": [
           "Franz Wagner"
-        ]
-      },
-      {
-        "id": "401937112",
-        "kickoff": "2026-12-11T01:00Z",
-        "network": "MyMi",
-        "away": {
-          "abbr": "TOR",
-          "name": "Raptors",
-          "color": "#CE1141",
-          "rec": "9-13"
-        },
-        "home": {
-          "abbr": "MIL",
-          "name": "Bucks",
-          "color": "#00471B",
-          "rec": "5-19"
-        },
-        "score": 37,
-        "tier": "other",
-        "reasons": [
-          "Should be close",
-          "Scottie Barnes"
         ]
       }
     ]

@@ -364,27 +364,6 @@
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "events": [
     {
-      "at": "2026-11-18T13:26:30.546Z",
-      "abbr": "TOR",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Raptors have gone cold."
-    },
-    {
-      "at": "2026-11-18T13:26:30.546Z",
-      "abbr": "TOR",
-      "kind": "streak",
-      "weight": 3,
-      "text": "The Raptors have lost 5 straight."
-    },
-    {
-      "at": "2026-11-18T13:26:30.546Z",
-      "abbr": "MIN",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Timberwolves are now running hot."
-    },
-    {
       "at": "2026-11-19T13:26:41.423Z",
       "abbr": "SAC",
       "kind": "streak",
