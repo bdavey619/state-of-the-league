@@ -10,7 +10,7 @@
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-11T10:56:40.495Z",
+  "updatedAt": "2026-12-11T13:25:00.878Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -320,8 +320,8 @@
           ],
           "away": 0.445,
           "home": 0.555,
-          "volume": 1140,
-          "at": "2026-12-11T10:56:40.495Z"
+          "volume": 1172,
+          "at": "2026-12-11T13:25:00.878Z"
         }
       },
       {
@@ -355,10 +355,10 @@
             "away",
             "home"
           ],
-          "away": 0.535,
-          "home": 0.465,
-          "volume": 177195,
-          "at": "2026-12-11T10:56:40.495Z"
+          "away": 0.525,
+          "home": 0.475,
+          "volume": 231739,
+          "at": "2026-12-11T13:25:00.878Z"
         }
       },
       {
@@ -393,8 +393,8 @@
           ],
           "away": 0.665,
           "home": 0.335,
-          "volume": 901,
-          "at": "2026-12-11T10:56:40.495Z"
+          "volume": 2413,
+          "at": "2026-12-11T13:25:00.878Z"
         }
       },
       {
