@@ -1,13 +1,13 @@
 {
   "PHI": {
-    "key": "401909450|401938680",
+    "key": "401938680|401910092",
     "result": {
       "abbr": "PHI",
-      "story": "The 76ers are 18-6, first in the East, with only a +39 point differential; they lost 107-98 at ATL.",
+      "story": "The 76ers are 18-7 and lead the East, but a +22 point differential and a 110-93 loss to DET temper that.",
       "player": {
         "name": "Tyrese Maxey",
         "pos": "G",
-        "line": "24.7 pts and 5.7 ast per game over 23 games"
+        "line": "24.5 ppg; 19 pts, 4 reb, 4 ast vs DET"
       },
       "source": "claude"
     }
@@ -26,105 +26,105 @@
     }
   },
   "TOR": {
-    "key": "401937104|401937112",
+    "key": "401937112|401910099",
     "result": {
       "abbr": "TOR",
-      "story": "The Raptors are 9-13 despite a +25 point differential, and just beat CHA 117-111 behind Barnes' 54.",
+      "story": "The Raptors are 10-13 despite a +36 point differential, and have won two straight, including 130-119 at MIL.",
       "player": {
         "name": "Scottie Barnes",
         "pos": "F",
-        "line": "54 pts vs CHA, tying the Raptors' franchise record"
+        "line": "29 ppg; 27 pts and a season-high 11 ast vs MIL"
       },
       "source": "claude"
     }
   },
   "NY": {
-    "key": "401937099|401937107",
+    "key": "401937107|401910094",
     "result": {
       "abbr": "NY",
-      "story": "The Knicks have lost five straight, falling 115-112 to WSH, though their point differential is +69.",
+      "story": "The Knicks are 13-11 with a +80 differential and beat CHA 114-103 to end a five-game losing streak.",
       "player": {
-        "name": "Jalen Brunson",
-        "pos": "G",
-        "line": "37 pts and 7 ast vs WSH"
+        "name": "Karl-Anthony Towns",
+        "pos": "C",
+        "line": "33 pts and 10 reb vs CHA; 13.1 reb per game"
       },
       "source": "claude"
     }
   },
   "BKN": {
-    "key": "401937105|401937110",
+    "key": "401937110|401910098",
     "result": {
       "abbr": "BKN",
-      "story": "The Nets are 7-15 with a -133 point differential, but have won 2 straight, beating CHI 118-91.",
+      "story": "The Nets are 8-15 with a -128 differential but have won three straight, the latest 121-116 over NO in OT.",
       "player": {
         "name": "Julius Randle",
         "pos": "F",
-        "line": "24 pts and 8 reb vs CHI; 22 pts per game on the year"
+        "line": "32 pts vs NO in the OT win; 22.4 ppg on the season"
       },
       "source": "claude"
     }
   },
   "DET": {
-    "key": "401909452|401938680",
+    "key": "401938680|401910100",
     "result": {
       "abbr": "DET",
-      "story": "The Pistons are 14-8 and lead the East Central, but lost 117-103 to BOS in the NBA Cup quarterfinal.",
+      "story": "The Pistons are 15-8 and beat PHI 110-93, but Cade Cunningham is expected to miss two more weeks with a knee injury.",
       "player": {
         "name": "Ausar Thompson",
         "pos": "G",
-        "line": "18 pts, 13 reb and 10 ast vs BOS"
+        "line": "12 pts, 11 reb and 7 ast vs PHI"
       },
       "source": "claude"
     }
   },
   "CLE": {
-    "key": "401937098|401937111",
+    "key": "401937111|401910093",
     "result": {
       "abbr": "CLE",
-      "story": "The Cavaliers are 10-13 after losing 118-105 to ORL, with a -16 point differential.",
+      "story": "The Cavaliers are 10-14 and have lost 2 straight, the latest 139-89 at MIA, which led to a team meeting.",
       "player": {
-        "name": "Donovan Mitchell",
+        "name": "James Harden",
         "pos": "G",
-        "line": "25.3 ppg; 31 pts and 8 ast vs ORL"
+        "line": "Called for less talk, more action; 20 pts vs MIA"
       },
       "source": "claude"
     }
   },
   "IND": {
-    "key": "401937103|401937109",
+    "key": "401937109|401910100",
     "result": {
       "abbr": "IND",
-      "story": "The Pacers have won three straight, including 138-110 over MIA, but are still 9-14.",
+      "story": "The Pacers are 9-15 but only -33 in point differential, and lost 106-105 at WSH on a late Trae Young floater.",
       "player": {
         "name": "Tyrese Haliburton",
         "pos": "G",
-        "line": "33 pts vs MIA; 22 pts per game in only 6 games"
+        "line": "20.9 pts and 8 ast per game in only 7 games"
       },
       "source": "claude"
     }
   },
   "CHI": {
-    "key": "401937105|401937108",
+    "key": "401937108|401910101",
     "result": {
       "abbr": "CHI",
-      "story": "The Bulls are 8-14, down two straight after a 118-91 loss to BKN, with a -143 point differential.",
+      "story": "The Bulls are 9-14 with a -138 point differential, but beat ORL 106-101 to end its 4-game win streak.",
       "player": {
         "name": "Norman Powell",
         "pos": "G",
-        "line": "20.8 pts a game in 13 games; 16 pts vs WSH"
+        "line": "20.4 pts per game over 14 games"
       },
       "source": "claude"
     }
   },
   "MIL": {
-    "key": "401937097|401937112",
+    "key": "401937112|401910090",
     "result": {
       "abbr": "MIL",
-      "story": "The Bucks are 5-19 with a -228 differential, and lost 136-109 at UTAH after three straight wins.",
+      "story": "The Bucks are 5-20 with a -239 point differential and have lost 2 straight, the latest 130-119 to TOR.",
       "player": {
         "name": "Tyler Herro",
         "pos": "G",
-        "line": "21.8 pts a game; 20 pts vs UTAH"
+        "line": "25 pts, 5 reb and 7 ast vs TOR"
       },
       "source": "claude"
     }
@@ -143,196 +143,196 @@
     }
   },
   "WSH": {
-    "key": "401937099|401937109",
+    "key": "401937109|401910091",
     "result": {
       "abbr": "WSH",
-      "story": "The Wizards are 8-15 but beat NY 115-112 for their first win under interim coach Adam Caporn.",
+      "story": "The Wizards are 9-15 with a -143 point differential but have won two straight, beating IND 106-105.",
       "player": {
-        "name": "Anthony Davis",
-        "pos": "F",
-        "line": "37 pts and 16 reb at NY"
+        "name": "Trae Young",
+        "pos": "G",
+        "line": "26 pts, 12 ast and the winning floater vs IND"
       },
       "source": "claude"
     }
   },
   "MIA": {
-    "key": "401937103|401937111",
+    "key": "401937111|401910094",
     "result": {
       "abbr": "MIA",
-      "story": "The Heat are 14-8 but have outscored opponents by only 2 points, and lost 138-110 at IND without Giannis.",
+      "story": "The Heat are 15-8 and beat CLE 139-89 on Dec 10, but their +52 point differential is modest for the record.",
       "player": {
-        "name": "Bam Adebayo",
-        "pos": "C",
-        "line": "19 pts per game; 20 pts vs IND"
+        "name": "Giannis Antetokounmpo",
+        "pos": "F",
+        "line": "28.1 pts and 12.4 reb per game; 21 pts vs CLE"
       },
       "source": "claude"
     }
   },
   "CHA": {
-    "key": "401937104|401937107",
+    "key": "401937107|401910091",
     "result": {
       "abbr": "CHA",
-      "story": "The Hornets are 5-16 and 1-9 in their last 10 after they lost 117-111 at TOR.",
+      "story": "The Hornets are 5-17, 1-9 in their last 10, and lost 114-103 to NY for their third straight loss.",
       "player": {
         "name": "Naz Reid",
         "pos": "C",
-        "line": "24 pts and 14 reb vs TOR"
+        "line": "18.1 pts and 8.2 reb per game; 22 pts vs NY"
       },
       "source": "claude"
     }
   },
   "ORL": {
-    "key": "401937098|401937108",
+    "key": "401937108|401910092",
     "result": {
       "abbr": "ORL",
-      "story": "The Magic have won 4 straight to reach 11-10 despite being outscored by 31 points overall.",
+      "story": "The Magic are 11-11 with a -36 differential, and lost 106-101 to CHI to end a 4-game win streak.",
       "player": {
         "name": "Franz Wagner",
         "pos": "F",
-        "line": "37 pts at CLE, 21 of them in the 4th quarter"
+        "line": "25 pts and 7.8 ast per game; 21 pts vs CHI"
       },
       "source": "claude"
     }
   },
   "OKC": {
-    "key": "401937101|401937113",
+    "key": "401937113|401910099",
     "result": {
       "abbr": "OKC",
-      "story": "The Thunder are 11-12 and 3-7 in their last 10, though their +38 point differential suggests better.",
+      "story": "The Thunder are 12-12 with a +57 point differential and beat PHX 123-104 on Dec 10.",
       "player": {
         "name": "Shai Gilgeous-Alexander",
         "pos": "G",
-        "line": "31.6 pts per game; 23 pts and 13 ast vs LAL"
+        "line": "31.3 ppg; 25 pts and 9 reb vs PHX"
       },
       "source": "claude"
     }
   },
   "POR": {
-    "key": "401909453|401938765",
+    "key": "401938765|401910097",
     "result": {
       "abbr": "POR",
-      "story": "The Trail Blazers are 15-8 but lost 102-88 to MEM in the NBA Cup quarterfinals.",
+      "story": "The Trail Blazers are 15-9 but have lost two straight, most recently 129-95 at DAL.",
       "player": {
         "name": "Deni Avdija",
         "pos": "F",
-        "line": "23.9 ppg; 23 pts, 9 reb and 5 ast vs MEM"
+        "line": "27 pts, 9 reb vs DAL; 24 ppg on the season"
       },
       "source": "claude"
     }
   },
   "MIN": {
-    "key": "401937100|401937116",
+    "key": "401937116|401910095",
     "result": {
       "abbr": "MIN",
-      "story": "The Timberwolves have won 4 straight to reach 18-6, including a 124-122 comeback at LAC from 23 down at half.",
+      "story": "The Timberwolves are 18-7 but lost 109-106 at SAC, the Kings' third win of the season.",
       "player": {
         "name": "Anthony Edwards",
         "pos": "G",
-        "line": "47 pts vs CLE; 33.3 ppg over only 4 games"
+        "line": "47 pts vs CLE; 33.3 ppg across only 4 games"
       },
       "source": "claude"
     }
   },
   "DEN": {
-    "key": "401937102|401937114",
+    "key": "401937114|401910096",
     "result": {
       "abbr": "DEN",
-      "story": "The Nuggets are 12-9 despite a -8 point differential, and they beat SAC 115-102 in their last game.",
+      "story": "The Nuggets are 12-10 despite a -33 point differential, and lost 142-117 at GS on Dec 10.",
       "player": {
         "name": "Nikola Jokic",
         "pos": "C",
-        "line": "30 pts, 13 reb and 10 ast vs SAC"
+        "line": "10.9 reb, 8.9 ast per game; Game Score 23.1"
       },
       "source": "claude"
     }
   },
   "UTAH": {
-    "key": "401937097|401937115",
+    "key": "401937115|401910096",
     "result": {
       "abbr": "UTAH",
-      "story": "The Jazz are 6-18 with a -127 point differential, but beat MIL 136-109 in their latest game.",
+      "story": "The Jazz are 7-18 but have won two straight, the latest 120-119 at LAL.",
       "player": {
         "name": "Keyonte George",
         "pos": "G",
-        "line": "21 pts, 6.3 ast per game; 22 pts and 7 ast vs MIL"
+        "line": "26 pts, 13 ast vs LAL; 21.2 ppg this season"
       },
       "source": "claude"
     }
   },
   "LAL": {
-    "key": "401937101|401937115",
+    "key": "401937115|401910114",
     "result": {
       "abbr": "LAL",
-      "story": "The Lakers are 18-5 after beating OKC 117-113 on the road for their second straight win.",
+      "story": "The Lakers are 18-6 but lost 120-119 to UTAH with Luka Doncic out with a calf contusion.",
       "player": {
-        "name": "Luka Doncic",
+        "name": "Austin Reaves",
         "pos": "G",
-        "line": "35.9 pts a game; 27 pts, 10 reb, 8 ast vs OKC"
+        "line": "34 pts, 3 reb and 7 ast vs UTAH"
       },
       "source": "claude"
     }
   },
   "GS": {
-    "key": "401937106|401937114",
+    "key": "401937114|401910093",
     "result": {
       "abbr": "GS",
-      "story": "The Warriors are 12-10 after Curry scored 47 in his return from a nine-game absence, beating NO 120-119.",
+      "story": "The Warriors are 13-10 with two straight wins, the latest 142-117 over DEN, but a point margin of just +7.",
       "player": {
-        "name": "Stephen Curry",
-        "pos": "G",
-        "line": "47 pts vs NO in return; 29.5 pts in 11 games"
+        "name": "Yaxel Lendeborg",
+        "pos": "F",
+        "line": "25 pts, 9 reb and 8 ast vs DEN"
       },
       "source": "claude"
     }
   },
   "PHX": {
-    "key": "401937096|401937113",
+    "key": "401937113|401910095",
     "result": {
       "abbr": "PHX",
-      "story": "The Suns are 10-12 after losing 121-110 at HOU, and they are 5-5 over their last 10 games.",
+      "story": "The Suns are 10-13 and have lost two straight, the latest 123-104 to OKC, with a -57 point differential.",
       "player": {
-        "name": "Devin Booker",
-        "pos": "G",
-        "line": "31 pts vs HOU; 24.8 pts per game this season"
+        "name": "Dillon Brooks",
+        "pos": "F",
+        "line": "33 pts vs OKC, his latest game"
       },
       "source": "claude"
     }
   },
   "LAC": {
-    "key": "401937100|401937117",
+    "key": "401937117|401910102",
     "result": {
       "abbr": "LAC",
-      "story": "The Clippers are 5-17 and have lost 124-122 and 105-104 to MIN in their last two games.",
+      "story": "The Clippers are 5-18 and 1-9 in their last 10, with the latest loss 127-113 to HOU.",
       "player": {
-        "name": "Brandon Ingram",
-        "pos": "F",
-        "line": "35 pts vs MIN; 18.3 pts in 6 games this season"
+        "name": "Darius Garland",
+        "pos": "G",
+        "line": "22 pts and 7 ast vs HOU"
       },
       "source": "claude"
     }
   },
   "SAC": {
-    "key": "401937102|401937116",
+    "key": "401937116|401910103",
     "result": {
       "abbr": "SAC",
-      "story": "The Kings are 2-20 on a 6-game skid, and Woodson's interim debut ended in a 115-102 loss at DEN.",
+      "story": "The Kings are 3-20 with the NBA's worst margin, -12.3 per game, but beat MIN 109-106 in their last game.",
       "player": {
         "name": "Darius Acuff Jr.",
         "pos": "G",
-        "line": "24.9 ppg and 6.9 ast; 22 pts vs DEN"
+        "line": "29 pts, 8 reb and 7 ast vs MIN"
       },
       "source": "claude"
     }
   },
   "HOU": {
-    "key": "401937096|401937117",
+    "key": "401937117|401910101",
     "result": {
       "abbr": "HOU",
-      "story": "The Rockets have won 6 straight and are 13-1 at home, the NBA's best home record.",
+      "story": "The Rockets have won 7 straight and are 19-5, second in the West behind San Antonio.",
       "player": {
         "name": "Alperen Sengun",
         "pos": "C",
-        "line": "35 pts, 12 reb and 8 ast vs PHX"
+        "line": "21 pts, 10 reb and 11 ast vs LAC"
       },
       "source": "claude"
     }
@@ -364,27 +364,27 @@
     }
   },
   "DAL": {
-    "key": "401909451|401938765",
+    "key": "401938765|401910109",
     "result": {
       "abbr": "DAL",
-      "story": "The Mavericks are 12-10 despite a -0.8 per-game margin and have lost 3 straight, the last 129-122 to SA.",
+      "story": "The Mavericks are 13-10 with just a +0.7 point differential, fresh off beating POR 129-95.",
       "player": {
         "name": "Cooper Flagg",
         "pos": "F",
-        "line": "38 pts, 7 reb, 8 ast vs SA; 25.2 pts per game"
+        "line": "25 pts, 8 reb and 10 ast vs POR"
       },
       "source": "claude"
     }
   },
   "NO": {
-    "key": "401937106|401937110",
+    "key": "401937110|401910103",
     "result": {
       "abbr": "NO",
-      "story": "The Pelicans are 7-17 and have lost 2 straight, the latest 120-119 to GS.",
+      "story": "The Pelicans are 7-18 and 2-8 in their last 10, most recently losing 121-116 at BKN.",
       "player": {
         "name": "Zion Williamson",
         "pos": "F",
-        "line": "29 pts, 9 reb vs GS; 22.8 pts per game"
+        "line": "31 pts, 5 reb and 6 ast vs BKN"
       },
       "source": "claude"
     }

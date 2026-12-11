@@ -13,14 +13,14 @@
     }
   },
   "NE": {
-    "key": "401873105|401873109",
+    "key": "401873109|401873139",
     "result": {
       "abbr": "NE",
-      "story": "The Patriots are 7-5 and have won 2 straight, including a 26-24 win over BUF last week.",
+      "story": "The Patriots are 7-6 after losing 10-9 to MIN, a week after beating BUF 26-24.",
       "player": {
         "name": "Tommy DeVito",
         "pos": "QB",
-        "line": "19/25, 265 yds and 2 TD vs BUF"
+        "line": "265 yds and 2 TD vs BUF in Wk 13"
       },
       "source": "claude"
     }
@@ -260,14 +260,14 @@
     }
   },
   "MIN": {
-    "key": "401873106|401873109",
+    "key": "401873109|401873138",
     "result": {
       "abbr": "MIN",
-      "story": "The Vikings beat CAR 30-17 behind Justin Jefferson's 219 yards, their second straight win at 9-3.",
+      "story": "The Vikings are 10-3 and have won 3 straight, most recently beating NE 10-9 on Thursday.",
       "player": {
         "name": "Justin Jefferson",
         "pos": "WR",
-        "line": "13 catches, 219 yds and a TD vs CAR"
+        "line": "7 catches, 83 yds vs NE"
       },
       "source": "claude"
     }

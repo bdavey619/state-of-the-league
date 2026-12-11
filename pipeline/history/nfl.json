@@ -14,15 +14,15 @@
     },
     "NE": {
       "w": 7,
-      "l": 5,
+      "l": 6,
       "t": 0,
       "rank": 16,
-      "heat": "Hot",
+      "heat": "Warm",
       "place": 2,
       "division": "AFC East",
-      "streak": "W2",
-      "pct": 0.5833333333333334,
-      "seed": 7
+      "streak": "L1",
+      "pct": 0.5384615384615384,
+      "seed": 8
     },
     "NYJ": {
       "w": 4,
@@ -82,7 +82,7 @@
       "division": "AFC North",
       "streak": "W1",
       "pct": 0.5833333333333334,
-      "seed": 8
+      "seed": 7
     },
     "BAL": {
       "w": 4,
@@ -252,27 +252,27 @@
       "pct": 0.8333333333333334,
       "seed": 2
     },
+    "MIN": {
+      "w": 10,
+      "l": 3,
+      "t": 0,
+      "rank": 7,
+      "heat": "Hot",
+      "place": 2,
+      "division": "NFC North",
+      "streak": "W3",
+      "pct": 0.7692307692307693,
+      "seed": 3
+    },
     "DET": {
       "w": 9,
       "l": 3,
       "t": 0,
       "rank": 6,
       "heat": "Warm",
-      "place": 2,
-      "division": "NFC North",
-      "streak": "W1",
-      "pct": 0.75,
-      "seed": 3
-    },
-    "MIN": {
-      "w": 9,
-      "l": 3,
-      "t": 0,
-      "rank": 7,
-      "heat": "Warm",
       "place": 3,
       "division": "NFC North",
-      "streak": "W2",
+      "streak": "W1",
       "pct": 0.75,
       "seed": 4
     },
@@ -687,6 +687,20 @@
       "kind": "heat",
       "weight": 3,
       "text": "The Panthers have cooled off."
+    },
+    {
+      "at": "2026-12-11T06:36:23.839Z",
+      "abbr": "MIN",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Vikings are now running hot."
+    },
+    {
+      "at": "2026-12-11T06:36:23.839Z",
+      "abbr": "MIN",
+      "kind": "streak",
+      "weight": 2,
+      "text": "The Vikings have won 3 straight."
     }
   ],
   "recap": {

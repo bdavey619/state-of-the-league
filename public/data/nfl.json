@@ -4,16 +4,30 @@
   "seasonLabel": "2026",
   "week": 14,
   "badge": "WK 14",
-  "kicker": "Week 14 · through Mon, Dec 7",
-  "throughLabel": "through Mon, Dec 7",
+  "kicker": "Week 14 · through Thu, Dec 10",
+  "throughLabel": "through Thu, Dec 10",
   "formNote": "Hot/cold reads each team's last three weeks, weighting the latest game most and factoring in margin.",
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-12-10T13:24:48.675Z",
+  "updatedAt": "2026-12-11T06:36:23.839Z",
   "powerSource": "CBS Sports, Pete Prisco (Week 14, Dec 8)",
   "aiStorylines": true,
   "changes": [
+    {
+      "at": "2026-12-11T06:36:23.839Z",
+      "abbr": "MIN",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Vikings are now running hot."
+    },
+    {
+      "at": "2026-12-11T06:36:23.839Z",
+      "abbr": "MIN",
+      "kind": "streak",
+      "weight": 2,
+      "text": "The Vikings have won 3 straight."
+    },
     {
       "at": "2026-12-07T02:40:07.858Z",
       "abbr": "NE",
@@ -380,8 +394,8 @@
           ],
           "away": 0.295,
           "home": 0.705,
-          "volume": 81516,
-          "at": "2026-12-10T13:24:48.675Z"
+          "volume": 102946,
+          "at": "2026-12-11T06:36:23.839Z"
         }
       },
       {
@@ -414,46 +428,10 @@
             "away",
             "home"
           ],
-          "away": 0.585,
-          "home": 0.415,
-          "volume": 83932,
-          "at": "2026-12-10T13:24:48.675Z"
-        }
-      },
-      {
-        "id": "401873109",
-        "kickoff": "2026-12-11T01:15Z",
-        "network": "Prime Video",
-        "away": {
-          "abbr": "MIN",
-          "name": "Vikings",
-          "color": "#4F2683",
-          "rec": "9-3"
-        },
-        "home": {
-          "abbr": "NE",
-          "name": "Patriots",
-          "color": "#002244",
-          "rec": "7-5"
-        },
-        "score": 61,
-        "tier": "other",
-        "reasons": [
-          "Projected coin flip",
-          "Both teams hot"
-        ],
-        "polymarket": {
-          "url": "https://polymarket.com/event/nfl-min-ne-2026-12-11",
-          "slug": "nfl-min-ne-2026-12-11",
-          "marketSlug": "nfl-min-ne-2026-12-11",
-          "sides": [
-            "away",
-            "home"
-          ],
-          "away": 0.685,
-          "home": 0.315,
-          "volume": 164698,
-          "at": "2026-12-10T13:24:48.675Z"
+          "away": 0.575,
+          "home": 0.425,
+          "volume": 91660,
+          "at": "2026-12-11T06:36:23.839Z"
         }
       },
       {
@@ -477,7 +455,20 @@
         "reasons": [
           "Two winning teams",
           "Should be close"
-        ]
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nfl-buf-gb-2026-12-14",
+          "slug": "nfl-buf-gb-2026-12-14",
+          "marketSlug": "nfl-buf-gb-2026-12-14",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.575,
+          "home": 0.425,
+          "volume": 91192,
+          "at": "2026-12-11T06:36:23.839Z"
+        }
       },
       {
         "id": "401873112",
@@ -590,6 +581,28 @@
         ]
       },
       {
+        "id": "401873124",
+        "kickoff": "2026-12-18T01:15Z",
+        "network": "Prime Video",
+        "away": {
+          "abbr": "SF",
+          "name": "49ers",
+          "color": "#AA0000",
+          "rec": "11-1"
+        },
+        "home": {
+          "abbr": "LAC",
+          "name": "Chargers",
+          "color": "#0080C6",
+          "rec": "1-11"
+        },
+        "score": 43,
+        "tier": "other",
+        "reasons": [
+          "49ers have won 5 straight"
+        ]
+      },
+      {
         "id": "401873115",
         "kickoff": "2026-12-13T18:00Z",
         "network": "CBS",
@@ -678,17 +691,13 @@
               "name": "Patriots",
               "color": "#002244",
               "w": 7,
-              "l": 5,
+              "l": 6,
               "t": 0,
-              "pf": 282,
-              "pa": 276,
+              "pf": 291,
+              "pa": 286,
               "rank": 16,
-              "heat": "Hot",
+              "heat": "Warm",
               "last3": [
-                {
-                  "week": 11,
-                  "result": "BYE"
-                },
                 {
                   "week": 12,
                   "result": "W",
@@ -704,19 +713,27 @@
                   "against": 24,
                   "opp": "BUF",
                   "home": true
+                },
+                {
+                  "week": 14,
+                  "result": "L",
+                  "for": 9,
+                  "against": 10,
+                  "opp": "MIN",
+                  "home": true
                 }
               ],
-              "story": "The Patriots are 7-5 and have won 2 straight, including a 26-24 win over BUF last week.",
+              "story": "The Patriots are 7-6 after losing 10-9 to MIN, a week after beating BUF 26-24.",
               "player": {
                 "name": "Tommy DeVito",
                 "pos": "QB",
-                "line": "19/25, 265 yds and 2 TD vs BUF"
+                "line": "265 yds and 2 TD vs BUF in Wk 13"
               },
               "next": {
-                "opp": "MIN",
-                "home": true,
-                "kickoff": "2026-12-11T01:15Z",
-                "network": "Prime Video"
+                "opp": "KC",
+                "home": false,
+                "kickoff": "2026-12-22T01:15Z",
+                "network": "ESPN"
               }
             },
             {
@@ -1716,6 +1733,57 @@
               }
             },
             {
+              "abbr": "MIN",
+              "city": "Minnesota",
+              "name": "Vikings",
+              "color": "#4F2683",
+              "w": 10,
+              "l": 3,
+              "t": 0,
+              "pf": 254,
+              "pa": 201,
+              "rank": 7,
+              "heat": "Hot",
+              "last3": [
+                {
+                  "week": 12,
+                  "result": "W",
+                  "for": 28,
+                  "against": 14,
+                  "opp": "ATL",
+                  "home": true
+                },
+                {
+                  "week": 13,
+                  "result": "W",
+                  "for": 30,
+                  "against": 17,
+                  "opp": "CAR",
+                  "home": true
+                },
+                {
+                  "week": 14,
+                  "result": "W",
+                  "for": 10,
+                  "against": 9,
+                  "opp": "NE",
+                  "home": false
+                }
+              ],
+              "story": "The Vikings are 10-3 and have won 3 straight, most recently beating NE 10-9 on Thursday.",
+              "player": {
+                "name": "Justin Jefferson",
+                "pos": "WR",
+                "line": "7 catches, 83 yds vs NE"
+              },
+              "next": {
+                "opp": "DET",
+                "home": true,
+                "kickoff": "2026-12-21T01:20Z",
+                "network": "NBC"
+              }
+            },
+            {
               "abbr": "DET",
               "city": "Detroit",
               "name": "Lions",
@@ -1764,57 +1832,6 @@
                 "home": true,
                 "kickoff": "2026-12-13T18:00Z",
                 "network": "Fox"
-              }
-            },
-            {
-              "abbr": "MIN",
-              "city": "Minnesota",
-              "name": "Vikings",
-              "color": "#4F2683",
-              "w": 9,
-              "l": 3,
-              "t": 0,
-              "pf": 244,
-              "pa": 192,
-              "rank": 7,
-              "heat": "Warm",
-              "last3": [
-                {
-                  "week": 11,
-                  "result": "L",
-                  "for": 10,
-                  "against": 35,
-                  "opp": "SF",
-                  "home": false
-                },
-                {
-                  "week": 12,
-                  "result": "W",
-                  "for": 28,
-                  "against": 14,
-                  "opp": "ATL",
-                  "home": true
-                },
-                {
-                  "week": 13,
-                  "result": "W",
-                  "for": 30,
-                  "against": 17,
-                  "opp": "CAR",
-                  "home": true
-                }
-              ],
-              "story": "The Vikings beat CAR 30-17 behind Justin Jefferson's 219 yards, their second straight win at 9-3.",
-              "player": {
-                "name": "Justin Jefferson",
-                "pos": "WR",
-                "line": "13 catches, 219 yds and a TD vs CAR"
-              },
-              "next": {
-                "opp": "NE",
-                "home": false,
-                "kickoff": "2026-12-11T01:15Z",
-                "network": "Prime Video"
               }
             },
             {
