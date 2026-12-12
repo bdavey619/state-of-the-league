@@ -37,51 +37,65 @@ export default function Glance({ conferences, view, setView, selected, onPick, t
         </div>
       </div>
 
-      {view === 'trends' && trends ? (
-        <div className="mini-grid trend-grid">
-          {divisions.map((d, i) => (
-            <button
-              type="button"
-              style={{ '--i': i }}
-              className={`card mini trend-card${selected === d.name ? ' selected' : ''}`}
-              key={d.name}
-              aria-pressed={selected === d.name}
-              aria-label={`${d.name}: show teams`}
-              onClick={() => onPick(d.name)}
-            >
-              <span className="mono label">{d.name}</span>
-              <TrendChart teams={d.teams} range={range} />
-            </button>
+      {view === 'power' ? null : (
+        <div className="conf-blocks">
+          {conferences.map((c, ci) => (
+            <div className="conf-block" key={c.abbr} aria-label={c.name} role="group">
+              <div className="conf-label">
+                <span className="conf-abbr">{c.abbr}</span>
+                <span className="mono conf-full">{c.name}</span>
+              </div>
+              <div
+                className={`mini-grid conf-grid${view === 'trends' ? ' trend-grid' : ''}${c.divisions.length % 2 ? ' odd' : ''}`}
+                style={{ '--cols': c.divisions.length }}
+              >
+                {c.divisions.map((d, di) => {
+                  const i = conferences.slice(0, ci).reduce((n, x) => n + x.divisions.length, 0) + di;
+                  const short = shortName(d.name, c.abbr);
+                  return view === 'trends' && trends ? (
+                    <button
+                      type="button"
+                      style={{ '--i': i }}
+                      className={`card mini trend-card${selected === d.name ? ' selected' : ''}`}
+                      key={d.name}
+                      aria-pressed={selected === d.name}
+                      aria-label={`${d.name}: show teams`}
+                      onClick={() => onPick(d.name)}
+                    >
+                      <span className="mono label">{short}</span>
+                      <TrendChart teams={d.teams} range={range} />
+                    </button>
+                  ) : (
+                    <button
+                      type="button"
+                      style={{ '--i': i }}
+                      className={`card mini${selected === d.name ? ' selected' : ''}`}
+                      key={d.name}
+                      aria-pressed={selected === d.name}
+                      aria-label={`${d.name}: show teams`}
+                      onClick={() => onPick(d.name)}
+                    >
+                      <span className="mono label">{short}</span>
+                      {d.teams.map((t) => (
+                        <span className="mini-row" key={t.abbr}>
+                          <span className="team-cell">
+                            <span className="swatch" style={{ background: t.color }} aria-hidden="true" />
+                            <span className="abbr">{t.abbr}</span>
+                          </span>
+                          <span className="mono">{record(t)}</span>
+                          <span className="mono dim">#{t.rank}</span>
+                          <Heat label={t.heat} />
+                        </span>
+                      ))}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
           ))}
         </div>
-      ) : view === 'standings' ? (
-        <div className="mini-grid">
-          {divisions.map((d, i) => (
-            <button
-              type="button"
-              style={{ '--i': i }}
-              className={`card mini${selected === d.name ? ' selected' : ''}`}
-              key={d.name}
-              aria-pressed={selected === d.name}
-              aria-label={`${d.name}: show teams`}
-              onClick={() => onPick(d.name)}
-            >
-              <span className="mono label">{d.name}</span>
-              {d.teams.map((t) => (
-                <span className="mini-row" key={t.abbr}>
-                  <span className="team-cell">
-                    <span className="swatch" style={{ background: t.color }} aria-hidden="true" />
-                    <span className="abbr">{t.abbr}</span>
-                  </span>
-                  <span className="mono">{record(t)}</span>
-                  <span className="mono dim">#{t.rank}</span>
-                  <Heat label={t.heat} />
-                </span>
-              ))}
-            </button>
-          ))}
-        </div>
-      ) : (
+      )}
+      {view === 'power' && (
         <div className="power-grid">
           {power.map((col, i) => (
             <div className="card power" key={i} style={{ '--i': i }}>
@@ -113,4 +127,9 @@ export default function Glance({ conferences, view, setView, selected, onPick, t
       </div>
     </section>
   );
+}
+
+// "East Atlantic" -> "Atlantic", "AFC North" -> "North": the conference heading already says which.
+function shortName(name, conf) {
+  return name.startsWith(`${conf} `) ? name.slice(conf.length + 1) : name;
 }
