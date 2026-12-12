@@ -161,7 +161,8 @@ h2 { margin: 0; font-weight: 700; font-size: 22px; letter-spacing: -0.025em; }
 @media (min-width: 761px) { .conf-grid, .conf-grid.trend-grid { grid-template-columns: repeat(var(--cols, 3), minmax(0, 1fr)); } }
 @media (max-width: 760px) {
   .conf-blocks { gap: 18px; }
-  .conf-grid.odd > :last-child { grid-column: 1 / -1; }
+  /* Three divisions don't split evenly in two, so stack them: every card the same width and height. */
+  .mini-grid.conf-grid.odd { grid-template-columns: minmax(0, 1fr); }
 }
 
 .power-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 10px; }

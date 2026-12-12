@@ -19,7 +19,7 @@ export function TrendChart({ teams, range }) {
   }, []);
   // Height follows the screen, not the card, so a full-width card keeps the same vertical scale as its neighbors.
   const wide = typeof window !== 'undefined' && window.matchMedia?.('(min-width: 761px)').matches;
-  const height = wide ? 180 : 132;
+  const height = wide ? 180 : 150;
   return (
     <div ref={ref} className="trend-wrap">
       <TrendSvg teams={teams} width={width} height={height} range={range} />
