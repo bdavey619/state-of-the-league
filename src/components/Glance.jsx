@@ -7,6 +7,11 @@ import { TrendChart } from './TrendChart.jsx';
 // or a team in the power list, calls onPick(divisionName, teamAbbr?).
 export default function Glance({ conferences, view, setView, selected, onPick, trends = false }) {
   const divisions = useMemo(() => conferences.flatMap((c) => c.divisions), [conferences]);
+  // One scale for every division chart, so a strong division sits visibly higher than a weak one.
+  const range = useMemo(() => {
+    const all = divisions.flatMap((d) => d.teams.flatMap((t) => t.trend || [])).concat(0);
+    return { lo: Math.min(...all), hi: Math.max(...all) };
+  }, [divisions]);
   const power = useMemo(() => {
     const all = divisions.flatMap((d) => d.teams.map((t) => ({ ...t, division: d.name })));
     all.sort((a, b) => a.rank - b.rank);
@@ -45,7 +50,7 @@ export default function Glance({ conferences, view, setView, selected, onPick, t
               onClick={() => onPick(d.name)}
             >
               <span className="mono label">{d.name}</span>
-              <TrendChart teams={d.teams} />
+              <TrendChart teams={d.teams} range={range} />
             </button>
           ))}
         </div>
@@ -104,7 +109,7 @@ export default function Glance({ conferences, view, setView, selected, onPick, t
             <span className={`heat ${h.tone}`}>{h.glyph}</span> {label}
           </span>
         ))}
-        <span>{view === 'trends' ? 'Lines: games over .500 after each game' : '# = power rank'}</span>
+        <span>{view === 'trends' ? 'Lines: games over .500 after each game, same scale in every division' : '# = power rank'}</span>
       </div>
     </section>
   );

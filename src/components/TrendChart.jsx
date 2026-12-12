@@ -5,7 +5,8 @@ import { readable, useDark } from '../motion.js';
 const signed = (n) => (n > 0 ? `+${n}` : `${n}`);
 
 // Division chart: one line per team in its color, labeled at the end.
-export function TrendChart({ teams }) {
+// Pass `range` ({ lo, hi }) to draw every chart on the same scale, so they compare at a glance.
+export function TrendChart({ teams, range }) {
   // Draw at the card's real width so text stays the same size on phones and desktops.
   const ref = useRef(null);
   const [width, setWidth] = useState(160);
@@ -16,24 +17,24 @@ export function TrendChart({ teams }) {
     ro.observe(el);
     return () => ro.disconnect();
   }, []);
-  const height = width > 220 ? 120 : 92;
+  const height = width > 220 ? 180 : 132;
   return (
     <div ref={ref} className="trend-wrap">
-      <TrendSvg teams={teams} width={width} height={height} />
+      <TrendSvg teams={teams} width={width} height={height} range={range} />
     </div>
   );
 }
 
-function TrendSvg({ teams, width, height }) {
+function TrendSvg({ teams, width, height, range }) {
   // Every line starts at 0 before the first game.
   const dark = useDark();
   const series = teams.map((t) => ({ abbr: t.abbr, color: readable(t.color, dark), values: [0, ...(t.trend || [])] }));
   const n = Math.max(2, ...series.map((s) => s.values.length));
   const all = series.flatMap((s) => s.values).concat(0);
-  const lo = Math.min(...all);
-  const hi = Math.max(...all);
+  const lo = range ? Math.min(range.lo, ...all) : Math.min(...all);
+  const hi = range ? Math.max(range.hi, ...all) : Math.max(...all);
   const span = Math.max(4, hi - lo);
-  const pad = { l: 4, r: width > 220 ? 64 : 48, t: 8, b: 8 };
+  const pad = { l: 4, r: width > 220 ? 68 : 58, t: 8, b: 8 };
   const w = width - pad.l - pad.r;
   const h = height - pad.t - pad.b;
   const mid = (hi + lo) / 2;
