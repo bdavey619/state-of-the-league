@@ -4,16 +4,30 @@
   "seasonLabel": "2026-27",
   "week": null,
   "badge": "2026-27",
-  "kicker": "2026-27 · through Thu, Dec 10",
-  "throughLabel": "through Thu, Dec 10",
+  "kicker": "2026-27 · through Fri, Dec 11",
+  "throughLabel": "through Fri, Dec 11",
   "formNote": "Hot/cold reads each team's last 10 games, weighting recent games more and factoring in margin.",
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-11T13:25:00.878Z",
+  "updatedAt": "2026-12-12T06:33:30.629Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
+    {
+      "at": "2026-12-12T06:33:30.629Z",
+      "abbr": "HOU",
+      "kind": "lead",
+      "weight": 5,
+      "text": "The Rockets took over first place in the West Southwest."
+    },
+    {
+      "at": "2026-12-12T06:33:30.629Z",
+      "abbr": "BOS",
+      "kind": "streak",
+      "weight": 2,
+      "text": "The Celtics have won 5 straight."
+    },
     {
       "at": "2026-12-11T06:36:45.270Z",
       "abbr": "HOU",
@@ -237,49 +251,32 @@
       "kind": "heat",
       "weight": 3,
       "text": "The Pelicans have gone cold."
-    },
-    {
-      "at": "2026-11-20T13:26:25.311Z",
-      "abbr": "GS",
-      "kind": "streak",
-      "weight": 3,
-      "text": "The Warriors have lost 5 straight."
-    },
-    {
-      "at": "2026-11-20T13:26:25.311Z",
-      "abbr": "MEM",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The Grizzlies have won 5 straight."
     }
   ],
   "recap": {
     "label": "Week of Dec 7",
-    "at": "2026-12-09T05:55:35.364Z",
+    "at": "2026-12-12T06:33:30.629Z",
     "bullets": [
       {
-        "text": "The West is tight at the top, with the Spurs 20-5, Rockets and Lakers 18-5 and Timberwolves 18-6, though the Spurs' Harper hurt his ankle.",
+        "text": "The Rockets have won 7 straight and are 19-5, chasing the Spurs, who are 20-6 with the league's best margin.",
         "teams": [
-          "SA",
           "HOU",
-          "LAL",
-          "MIN"
+          "SA"
         ]
       },
       {
-        "text": "Records lag play for the Raptors (9-13, +25 differential) and Knicks (12-11, +69), while the Heat are 14-8 after outscoring opponents by only 2 points.",
+        "text": "The Hornets (5-17) and Clippers (5-18) are each 1-9 in their last 10, sinking toward the bottom alongside the Kings at 3-20.",
+        "teams": [
+          "CHA",
+          "LAC",
+          "SAC"
+        ]
+      },
+      {
+        "text": "The Raptors are 10-13 despite a +36 point differential, while the Nuggets are 12-10 despite a -33 differential.",
         "teams": [
           "TOR",
-          "NY",
-          "MIA"
-        ]
-      },
-      {
-        "text": "The Kings (2-20), Clippers (5-17) and Hornets (5-16) have all gone cold and are sinking toward the bottom of the league.",
-        "teams": [
-          "SAC",
-          "LAC",
-          "CHA"
+          "DEN"
         ]
       }
     ]
@@ -320,45 +317,80 @@
           ],
           "away": 0.445,
           "home": 0.555,
-          "volume": 1172,
-          "at": "2026-12-11T13:25:00.878Z"
+          "volume": 17559,
+          "at": "2026-12-12T06:33:30.629Z"
         }
       },
       {
-        "id": "401909456",
-        "kickoff": "2026-12-12T01:00Z",
-        "network": "Prime Video",
+        "id": "401910101",
+        "kickoff": "2026-12-13T23:00Z",
+        "network": "",
         "away": {
-          "abbr": "SA",
-          "name": "Spurs",
-          "color": "#8A8D8F",
-          "rec": "20-5"
+          "abbr": "HOU",
+          "name": "Rockets",
+          "color": "#CE1141",
+          "rec": "19-5"
         },
         "home": {
-          "abbr": "BOS",
-          "name": "Celtics",
-          "color": "#007A33",
-          "rec": "16-8"
+          "abbr": "CHI",
+          "name": "Bulls",
+          "color": "#CE1141",
+          "rec": "9-14"
         },
-        "score": 71,
-        "tier": "worth",
+        "score": 62,
+        "tier": "other",
         "reasons": [
-          "Top-8 vs top-8",
-          "Projected coin flip",
-          "Both teams hot"
+          "Rockets have won 7 straight",
+          "Alperen Sengun"
         ],
         "polymarket": {
-          "url": "https://polymarket.com/event/nba-sas-bos-2026-12-11",
-          "slug": "nba-sas-bos-2026-12-11",
-          "marketSlug": "nba-sas-bos-2026-12-11",
+          "url": "https://polymarket.com/event/nba-hou-chi-2026-12-13",
+          "slug": "nba-hou-chi-2026-12-13",
+          "marketSlug": "nba-hou-chi-2026-12-13",
           "sides": [
             "away",
             "home"
           ],
-          "away": 0.525,
-          "home": 0.475,
-          "volume": 231739,
-          "at": "2026-12-11T13:25:00.878Z"
+          "away": 0.765,
+          "home": 0.235,
+          "volume": 2283,
+          "at": "2026-12-12T06:33:30.629Z"
+        }
+      },
+      {
+        "id": "401910100",
+        "kickoff": "2026-12-13T22:00Z",
+        "network": "DAZN IND",
+        "away": {
+          "abbr": "DET",
+          "name": "Pistons",
+          "color": "#C8102E",
+          "rec": "15-8"
+        },
+        "home": {
+          "abbr": "IND",
+          "name": "Pacers",
+          "color": "#FDBB30",
+          "rec": "9-15"
+        },
+        "score": 60,
+        "tier": "other",
+        "reasons": [
+          "Projected coin flip",
+          "Cunningham vs Siakam"
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nba-det-ind-2026-12-13",
+          "slug": "nba-det-ind-2026-12-13",
+          "marketSlug": "nba-det-ind-2026-12-13",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.47,
+          "home": 0.53,
+          "volume": 4967,
+          "at": "2026-12-12T06:33:30.629Z"
         }
       },
       {
@@ -382,20 +414,7 @@
         "reasons": [
           "Projected coin flip",
           "Nikola Jokic"
-        ],
-        "polymarket": {
-          "url": "https://polymarket.com/event/nba-den-uta-2026-12-12",
-          "slug": "nba-den-uta-2026-12-12",
-          "marketSlug": "nba-den-uta-2026-12-12",
-          "sides": [
-            "away",
-            "home"
-          ],
-          "away": 0.665,
-          "home": 0.335,
-          "volume": 2413,
-          "at": "2026-12-11T13:25:00.878Z"
-        }
+        ]
       },
       {
         "id": "401910097",
@@ -419,6 +438,52 @@
           "Two winning teams",
           "Should be close",
           "Johnson vs Avdija"
+        ]
+      },
+      {
+        "id": "401910098",
+        "kickoff": "2026-12-13T20:00Z",
+        "network": "DAZN (YES)",
+        "away": {
+          "abbr": "BOS",
+          "name": "Celtics",
+          "color": "#007A33",
+          "rec": "17-8"
+        },
+        "home": {
+          "abbr": "BKN",
+          "name": "Nets",
+          "color": "#000000",
+          "rec": "8-15"
+        },
+        "score": 53,
+        "tier": "other",
+        "reasons": [
+          "Celtics have won 5 straight",
+          "Jayson Tatum"
+        ]
+      },
+      {
+        "id": "401910099",
+        "kickoff": "2026-12-13T20:30Z",
+        "network": "KSBI",
+        "away": {
+          "abbr": "TOR",
+          "name": "Raptors",
+          "color": "#CE1141",
+          "rec": "10-13"
+        },
+        "home": {
+          "abbr": "OKC",
+          "name": "Thunder",
+          "color": "#007AC1",
+          "rec": "12-12"
+        },
+        "score": 50,
+        "tier": "other",
+        "reasons": [
+          "Should be close",
+          "Barnes vs Gilgeous-Alexander"
         ]
       },
       {
@@ -489,49 +554,6 @@
           "Projected coin flip",
           "Donovan Mitchell"
         ]
-      },
-      {
-        "id": "401910091",
-        "kickoff": "2026-12-13T00:00Z",
-        "network": "MNMT",
-        "away": {
-          "abbr": "CHA",
-          "name": "Hornets",
-          "color": "#00788C",
-          "rec": "5-17"
-        },
-        "home": {
-          "abbr": "WSH",
-          "name": "Wizards",
-          "color": "#002B5C",
-          "rec": "9-15"
-        },
-        "score": 36,
-        "tier": "other",
-        "reasons": [
-          "Should be close",
-          "Anthony Davis"
-        ]
-      },
-      {
-        "id": "401910090",
-        "kickoff": "2026-12-12T22:00Z",
-        "network": "NBA TV",
-        "away": {
-          "abbr": "MIL",
-          "name": "Bucks",
-          "color": "#00471B",
-          "rec": "5-20"
-        },
-        "home": {
-          "abbr": "MEM",
-          "name": "Grizzlies",
-          "color": "#5D76A9",
-          "rec": "16-9"
-        },
-        "score": 22,
-        "tier": "other",
-        "reasons": []
       }
     ]
   },
@@ -541,12 +563,12 @@
       "name": "Victor Wembanyama",
       "pos": "F",
       "team": "SA",
-      "gp": 23,
-      "ppg": 31.6,
-      "rpg": 12.3,
+      "gp": 24,
+      "ppg": 31.5,
+      "rpg": 12.4,
       "apg": 3,
-      "ts": 63.1,
-      "gs": 28.2,
+      "ts": 63,
+      "gs": 28,
       "trend": "flat"
     },
     {
@@ -668,19 +690,6 @@
     },
     {
       "rank": 11,
-      "name": "Jayson Tatum",
-      "pos": "F",
-      "team": "BOS",
-      "gp": 22,
-      "ppg": 26.3,
-      "rpg": 7.2,
-      "apg": 6.7,
-      "ts": 56.6,
-      "gs": 20,
-      "trend": "flat"
-    },
-    {
-      "rank": 12,
       "name": "Karl-Anthony Towns",
       "pos": "C",
       "team": "NY",
@@ -690,6 +699,19 @@
       "apg": 4.3,
       "ts": 64.5,
       "gs": 19.8,
+      "trend": "flat"
+    },
+    {
+      "rank": 12,
+      "name": "Jayson Tatum",
+      "pos": "F",
+      "team": "BOS",
+      "gp": 23,
+      "ppg": 25.8,
+      "rpg": 7.7,
+      "apg": 6.7,
+      "ts": 55.5,
+      "gs": 19.6,
       "trend": "flat"
     },
     {
@@ -799,15 +821,15 @@
               "city": "Boston",
               "name": "Celtics",
               "color": "#007A33",
-              "w": 16,
+              "w": 17,
               "l": 8,
               "t": 0,
-              "pf": 2671,
-              "pa": 2465,
+              "pf": 2765,
+              "pa": 2549,
               "rank": 4,
               "heat": "Warm",
               "seed": 2,
-              "form": "5-5",
+              "form": "6-4",
               "trend": [
                 -1,
                 0,
@@ -832,19 +854,20 @@
                 5,
                 6,
                 7,
-                8
+                8,
+                9
               ],
-              "story": "The Celtics have won four straight and beat ATL 111-97 to reach the NBA Cup final.",
+              "story": "The Celtics have won five straight, the latest 94-84 over SA, and are 17-8 with a +216 differential.",
               "player": {
                 "name": "Jayson Tatum",
                 "pos": "F",
-                "line": "33 pts and seven 3-pointers vs ATL in the Cup semi"
+                "line": "14 pts, 18 reb and 7 ast vs SA"
               },
               "next": {
-                "opp": "SA",
-                "home": true,
-                "kickoff": "2026-12-12T01:00Z",
-                "network": "Prime Video"
+                "opp": "BKN",
+                "home": false,
+                "kickoff": "2026-12-13T20:00Z",
+                "network": "DAZN (YES)"
               }
             },
             {
@@ -2085,60 +2108,6 @@
           "name": "West Southwest",
           "teams": [
             {
-              "abbr": "SA",
-              "city": "San Antonio",
-              "name": "Spurs",
-              "color": "#8A8D8F",
-              "w": 20,
-              "l": 5,
-              "t": 0,
-              "pf": 2936,
-              "pa": 2669,
-              "rank": 1,
-              "heat": "Hot",
-              "seed": 1,
-              "form": "8-2",
-              "trend": [
-                -1,
-                -2,
-                -1,
-                0,
-                1,
-                2,
-                3,
-                4,
-                5,
-                6,
-                7,
-                8,
-                9,
-                10,
-                9,
-                10,
-                11,
-                12,
-                11,
-                12,
-                13,
-                12,
-                13,
-                14,
-                15
-              ],
-              "story": "The Spurs are 20-5 and +10.7 per game, but Harper hurt his ankle in the Cup semifinal win over MEM.",
-              "player": {
-                "name": "Victor Wembanyama",
-                "pos": "F",
-                "line": "35 pts and 14 reb vs MEM"
-              },
-              "next": {
-                "opp": "BOS",
-                "home": false,
-                "kickoff": "2026-12-12T01:00Z",
-                "network": "Prime Video"
-              }
-            },
-            {
               "abbr": "HOU",
               "city": "Houston",
               "name": "Rockets",
@@ -2148,9 +2117,9 @@
               "t": 0,
               "pf": 2850,
               "pa": 2623,
-              "rank": 2,
+              "rank": 1,
               "heat": "Hot",
-              "seed": 2,
+              "seed": 1,
               "form": "8-2",
               "trend": [
                 1,
@@ -2189,6 +2158,61 @@
                 "home": false,
                 "kickoff": "2026-12-13T23:00Z",
                 "network": ""
+              }
+            },
+            {
+              "abbr": "SA",
+              "city": "San Antonio",
+              "name": "Spurs",
+              "color": "#8A8D8F",
+              "w": 20,
+              "l": 6,
+              "t": 0,
+              "pf": 3020,
+              "pa": 2763,
+              "rank": 2,
+              "heat": "Warm",
+              "seed": 2,
+              "form": "7-3",
+              "trend": [
+                -1,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                9,
+                10,
+                11,
+                12,
+                11,
+                12,
+                13,
+                12,
+                13,
+                14,
+                15,
+                14
+              ],
+              "story": "The Spurs are 20-6 with the league's best margin (+9.9 per game) but lost the Cup final 94-84 to BOS.",
+              "player": {
+                "name": "Victor Wembanyama",
+                "pos": "F",
+                "line": "31.5 pts, 12.4 reb per game; 30 and 14 vs BOS"
+              },
+              "next": {
+                "opp": "LAC",
+                "home": true,
+                "kickoff": "2026-12-14T00:00Z",
+                "network": "DAZN SAS"
               }
             },
             {

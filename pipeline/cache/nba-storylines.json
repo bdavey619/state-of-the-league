@@ -13,14 +13,14 @@
     }
   },
   "BOS": {
-    "key": "401937079|401909456",
+    "key": "401909456|401910098",
     "result": {
       "abbr": "BOS",
-      "story": "The Celtics have won four straight and beat ATL 111-97 to reach the NBA Cup final.",
+      "story": "The Celtics have won five straight, the latest 94-84 over SA, and are 17-8 with a +216 differential.",
       "player": {
         "name": "Jayson Tatum",
         "pos": "F",
-        "line": "33 pts and seven 3-pointers vs ATL in the Cup semi"
+        "line": "14 pts, 18 reb and 7 ast vs SA"
       },
       "source": "claude"
     }
@@ -338,14 +338,14 @@
     }
   },
   "SA": {
-    "key": "401937080|401909456",
+    "key": "401909456|401910102",
     "result": {
       "abbr": "SA",
-      "story": "The Spurs are 20-5 and +10.7 per game, but Harper hurt his ankle in the Cup semifinal win over MEM.",
+      "story": "The Spurs are 20-6 with the league's best margin (+9.9 per game) but lost the Cup final 94-84 to BOS.",
       "player": {
         "name": "Victor Wembanyama",
         "pos": "F",
-        "line": "35 pts and 14 reb vs MEM"
+        "line": "31.5 pts, 12.4 reb per game; 30 and 14 vs BOS"
       },
       "source": "claude"
     }

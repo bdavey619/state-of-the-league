@@ -13,15 +13,15 @@
       "seed": 1
     },
     "BOS": {
-      "w": 16,
+      "w": 17,
       "l": 8,
       "t": 0,
       "rank": 4,
       "heat": "Warm",
       "place": 2,
       "division": "East Atlantic",
-      "streak": "W4",
-      "pct": 0.6666666666666666,
+      "streak": "W5",
+      "pct": 0.68,
       "seed": 2
     },
     "NY": {
@@ -300,28 +300,28 @@
       "pct": 0.13043478260869565,
       "seed": 15
     },
-    "SA": {
-      "w": 20,
+    "HOU": {
+      "w": 19,
       "l": 5,
       "t": 0,
       "rank": 1,
       "heat": "Hot",
       "place": 1,
       "division": "West Southwest",
-      "streak": "W3",
-      "pct": 0.8,
-      "seed": 1
-    },
-    "HOU": {
-      "w": 19,
-      "l": 5,
-      "t": 0,
-      "rank": 2,
-      "heat": "Hot",
-      "place": 2,
-      "division": "West Southwest",
       "streak": "W7",
       "pct": 0.7916666666666666,
+      "seed": 1
+    },
+    "SA": {
+      "w": 20,
+      "l": 6,
+      "t": 0,
+      "rank": 2,
+      "heat": "Warm",
+      "place": 2,
+      "division": "West Southwest",
+      "streak": "L1",
+      "pct": 0.7692307692307693,
       "seed": 2
     },
     "MEM": {
@@ -363,20 +363,6 @@
   },
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "events": [
-    {
-      "at": "2026-11-20T13:26:25.311Z",
-      "abbr": "GS",
-      "kind": "streak",
-      "weight": 3,
-      "text": "The Warriors have lost 5 straight."
-    },
-    {
-      "at": "2026-11-20T13:26:25.311Z",
-      "abbr": "MEM",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The Grizzlies have won 5 straight."
-    },
     {
       "at": "2026-11-21T13:25:23.267Z",
       "abbr": "NO",
@@ -600,36 +586,47 @@
       "kind": "streak",
       "weight": 2,
       "text": "The Rockets have won 7 straight."
+    },
+    {
+      "at": "2026-12-12T06:33:30.629Z",
+      "abbr": "HOU",
+      "kind": "lead",
+      "weight": 5,
+      "text": "The Rockets took over first place in the West Southwest."
+    },
+    {
+      "at": "2026-12-12T06:33:30.629Z",
+      "abbr": "BOS",
+      "kind": "streak",
+      "weight": 2,
+      "text": "The Celtics have won 5 straight."
     }
   ],
   "recap": {
     "key": "wk-2026-12-07",
     "label": "Week of Dec 7",
-    "at": "2026-12-09T05:55:35.364Z",
+    "at": "2026-12-12T06:33:30.629Z",
     "bullets": [
       {
-        "text": "The West is tight at the top, with the Spurs 20-5, Rockets and Lakers 18-5 and Timberwolves 18-6, though the Spurs' Harper hurt his ankle.",
+        "text": "The Rockets have won 7 straight and are 19-5, chasing the Spurs, who are 20-6 with the league's best margin.",
         "teams": [
-          "SA",
           "HOU",
-          "LAL",
-          "MIN"
+          "SA"
         ]
       },
       {
-        "text": "Records lag play for the Raptors (9-13, +25 differential) and Knicks (12-11, +69), while the Heat are 14-8 after outscoring opponents by only 2 points.",
+        "text": "The Hornets (5-17) and Clippers (5-18) are each 1-9 in their last 10, sinking toward the bottom alongside the Kings at 3-20.",
+        "teams": [
+          "CHA",
+          "LAC",
+          "SAC"
+        ]
+      },
+      {
+        "text": "The Raptors are 10-13 despite a +36 point differential, while the Nuggets are 12-10 despite a -33 differential.",
         "teams": [
           "TOR",
-          "NY",
-          "MIA"
-        ]
-      },
-      {
-        "text": "The Kings (2-20), Clippers (5-17) and Hornets (5-16) have all gone cold and are sinking toward the bottom of the league.",
-        "teams": [
-          "SAC",
-          "LAC",
-          "CHA"
+          "DEN"
         ]
       }
     ],
