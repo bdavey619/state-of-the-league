@@ -18,17 +18,17 @@ export default function Glance({ conferences, view, setView, selected, onPick, t
       <div className="glance-head">
         <h2 id="h-glance">At a glance</h2>
         <div className="segmented" role="group" aria-label="Sort teams">
+          {trends && (
+            <button type="button" aria-pressed={view === 'trends'} onClick={() => setView('trends')}>
+              Trends
+            </button>
+          )}
           <button type="button" aria-pressed={view === 'standings'} onClick={() => setView('standings')}>
             Standings
           </button>
           <button type="button" aria-pressed={view === 'power'} onClick={() => setView('power')}>
             {trends ? 'Power' : 'Power rankings'}
           </button>
-          {trends && (
-            <button type="button" aria-pressed={view === 'trends'} onClick={() => setView('trends')}>
-              Trends
-            </button>
-          )}
         </div>
       </div>
 

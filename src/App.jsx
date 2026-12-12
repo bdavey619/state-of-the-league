@@ -5,6 +5,7 @@ import DivisionDetail from './components/DivisionDetail.jsx';
 import Digest from './components/Digest.jsx';
 import MustWatch from './components/MustWatch.jsx';
 import Players from './components/Players.jsx';
+import Movers from './components/Movers.jsx';
 import Spotlight, { pickSpotlight } from './components/Spotlight.jsx';
 import { divisionId, updatedLabel } from './format.js';
 
@@ -40,7 +41,8 @@ export default function App() {
     setError(null);
     setOpenTeam(null);
     setDivision(store.get(`${league}:division`));
-    setView((v) => (v === 'trends' && league !== 'nba' ? 'standings' : v));
+    // Trend lines lead on the NBA page; the NFL has no Trends view.
+    setView((v) => (league === 'nba' ? (v === 'power' ? v : 'trends') : v === 'trends' ? 'standings' : v));
     let cancelled = false;
     fetch(`${import.meta.env.BASE_URL}data/${league}.json`, { cache: 'no-cache' })
       .then((r) => {
@@ -108,6 +110,8 @@ export default function App() {
             <Spotlight game={spotlight} window={data.mustWatch?.window} />
 
             <Digest league={league} data={data} />
+
+            {data.features?.trends && <Movers conferences={data.conferences} onPick={pick} />}
 
             <Glance
               conferences={data.conferences}
