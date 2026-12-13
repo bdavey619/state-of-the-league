@@ -133,15 +133,15 @@
       "seed": 3
     },
     "ATL": {
-      "w": 14,
+      "w": 15,
       "l": 9,
       "t": 0,
-      "rank": 10,
+      "rank": 9,
       "heat": "Warm",
       "place": 2,
       "division": "East Southeast",
-      "streak": "L1",
-      "pct": 0.6086956521739131,
+      "streak": "W1",
+      "pct": 0.625,
       "seed": 5
     },
     "ORL": {
@@ -194,14 +194,14 @@
     },
     "POR": {
       "w": 15,
-      "l": 9,
+      "l": 10,
       "t": 0,
-      "rank": 9,
+      "rank": 10,
       "heat": "Steady",
       "place": 2,
       "division": "West Northwest",
-      "streak": "L2",
-      "pct": 0.625,
+      "streak": "L3",
+      "pct": 0.6,
       "seed": 6
     },
     "DEN": {

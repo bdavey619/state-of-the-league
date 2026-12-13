@@ -130,14 +130,14 @@
     }
   },
   "ATL": {
-    "key": "401937079|401910097",
+    "key": "401910097|401910112",
     "result": {
       "abbr": "ATL",
-      "story": "The Hawks are 14-9 with a +60 point differential but lost the NBA Cup semifinal 111-97 to BOS.",
+      "story": "The Hawks are 15-9 after beating POR 121-114, but Jalen Johnson left that game with a left ankle injury.",
       "player": {
-        "name": "Onyeka Okongwu",
-        "pos": "F",
-        "line": "19 pts, 14 reb and 8 ast vs BOS"
+        "name": "Nickeil Alexander-Walker",
+        "pos": "G",
+        "line": "20.5 pts per game and 24 pts in the win at POR"
       },
       "source": "claude"
     }
@@ -208,14 +208,14 @@
     }
   },
   "POR": {
-    "key": "401938765|401910097",
+    "key": "401910097|401910116",
     "result": {
       "abbr": "POR",
-      "story": "The Trail Blazers are 15-9 but have lost two straight, most recently 129-95 at DAL.",
+      "story": "The Trail Blazers are 15-10 but have lost three straight, the latest 121-114 to ATL.",
       "player": {
         "name": "Deni Avdija",
         "pos": "F",
-        "line": "27 pts, 9 reb vs DAL; 24 ppg on the season"
+        "line": "25 pts, 8 reb and 11 ast vs ATL"
       },
       "source": "claude"
     }

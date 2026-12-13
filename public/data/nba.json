@@ -10,7 +10,7 @@
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-13T05:14:03.512Z",
+  "updatedAt": "2026-12-13T09:10:07.996Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -301,10 +301,10 @@
             "away",
             "home"
           ],
-          "away": 0.42,
-          "home": 0.58,
-          "volume": 87,
-          "at": "2026-12-13T05:14:03.512Z"
+          "away": 0.415,
+          "home": 0.585,
+          "volume": 112,
+          "at": "2026-12-13T09:10:07.996Z"
         }
       },
       {
@@ -339,8 +339,8 @@
           ],
           "away": 0.795,
           "home": 0.205,
-          "volume": 9433,
-          "at": "2026-12-13T05:14:03.512Z"
+          "volume": 23036,
+          "at": "2026-12-13T09:10:07.996Z"
         }
       },
       {
@@ -373,35 +373,11 @@
             "away",
             "home"
           ],
-          "away": 0.475,
-          "home": 0.525,
-          "volume": 36660,
-          "at": "2026-12-13T05:14:03.512Z"
+          "away": 0.485,
+          "home": 0.515,
+          "volume": 47784,
+          "at": "2026-12-13T09:10:07.996Z"
         }
-      },
-      {
-        "id": "401910097",
-        "kickoff": "2026-12-13T03:00Z",
-        "network": "KUNP 16",
-        "away": {
-          "abbr": "ATL",
-          "name": "Hawks",
-          "color": "#E03A3E",
-          "rec": "14-9"
-        },
-        "home": {
-          "abbr": "POR",
-          "name": "Trail Blazers",
-          "color": "#E03A3E",
-          "rec": "15-9"
-        },
-        "score": 54,
-        "tier": "other",
-        "reasons": [
-          "Two winning teams",
-          "Should be close",
-          "Johnson vs Avdija"
-        ]
       },
       {
         "id": "401910098",
@@ -419,11 +395,11 @@
           "color": "#000000",
           "rec": "8-15"
         },
-        "score": 54,
+        "score": 56,
         "tier": "other",
         "reasons": [
           "Celtics have won 5 straight",
-          "Jayson Tatum"
+          "Tatum vs Randle"
         ]
       },
       {
@@ -473,29 +449,6 @@
         ]
       },
       {
-        "id": "401910112",
-        "kickoff": "2026-12-15T02:00Z",
-        "network": "Suns Live",
-        "away": {
-          "abbr": "ATL",
-          "name": "Hawks",
-          "color": "#E03A3E",
-          "rec": "14-9"
-        },
-        "home": {
-          "abbr": "PHX",
-          "name": "Suns",
-          "color": "#E56020",
-          "rec": "10-14"
-        },
-        "score": 50,
-        "tier": "other",
-        "reasons": [
-          "Projected coin flip",
-          "Johnson vs Booker"
-        ]
-      },
-      {
         "id": "401910099",
         "kickoff": "2026-12-13T20:30Z",
         "network": "KSBI",
@@ -540,6 +493,49 @@
           "Celtics have won 5 straight",
           "Davis vs Tatum"
         ]
+      },
+      {
+        "id": "401910112",
+        "kickoff": "2026-12-15T02:00Z",
+        "network": "Suns Live",
+        "away": {
+          "abbr": "ATL",
+          "name": "Hawks",
+          "color": "#E03A3E",
+          "rec": "15-9"
+        },
+        "home": {
+          "abbr": "PHX",
+          "name": "Suns",
+          "color": "#E56020",
+          "rec": "10-14"
+        },
+        "score": 48,
+        "tier": "other",
+        "reasons": [
+          "Projected coin flip",
+          "Devin Booker"
+        ]
+      },
+      {
+        "id": "401910113",
+        "kickoff": "2026-12-15T02:00Z",
+        "network": "KJZZ-TV",
+        "away": {
+          "abbr": "MIN",
+          "name": "Timberwolves",
+          "color": "#236192",
+          "rec": "19-7"
+        },
+        "home": {
+          "abbr": "UTAH",
+          "name": "Jazz",
+          "color": "#3E2680",
+          "rec": "7-19"
+        },
+        "score": 46,
+        "tier": "other",
+        "reasons": []
       }
     ]
   },
@@ -1349,12 +1345,12 @@
               "city": "Atlanta",
               "name": "Hawks",
               "color": "#E03A3E",
-              "w": 14,
+              "w": 15,
               "l": 9,
               "t": 0,
-              "pf": 2626,
-              "pa": 2566,
-              "rank": 10,
+              "pf": 2747,
+              "pa": 2680,
+              "rank": 9,
               "heat": "Warm",
               "seed": 5,
               "form": "7-3",
@@ -1381,19 +1377,20 @@
                 6,
                 5,
                 6,
-                5
+                5,
+                6
               ],
-              "story": "The Hawks are 14-9 with a +60 point differential but lost the NBA Cup semifinal 111-97 to BOS.",
+              "story": "The Hawks are 15-9 after beating POR 121-114, but Jalen Johnson left that game with a left ankle injury.",
               "player": {
-                "name": "Onyeka Okongwu",
-                "pos": "F",
-                "line": "19 pts, 14 reb and 8 ast vs BOS"
+                "name": "Nickeil Alexander-Walker",
+                "pos": "G",
+                "line": "20.5 pts per game and 24 pts in the win at POR"
               },
               "next": {
-                "opp": "POR",
+                "opp": "PHX",
                 "home": false,
-                "kickoff": "2026-12-13T03:00Z",
-                "network": "KUNP 16"
+                "kickoff": "2026-12-15T02:00Z",
+                "network": "Suns Live"
               }
             },
             {
@@ -1626,14 +1623,14 @@
               "name": "Trail Blazers",
               "color": "#E03A3E",
               "w": 15,
-              "l": 9,
+              "l": 10,
               "t": 0,
-              "pf": 2735,
-              "pa": 2643,
-              "rank": 9,
+              "pf": 2849,
+              "pa": 2764,
+              "rank": 10,
               "heat": "Steady",
               "seed": 6,
-              "form": "6-4",
+              "form": "5-5",
               "trend": [
                 1,
                 2,
@@ -1658,19 +1655,20 @@
                 7,
                 8,
                 7,
-                6
+                6,
+                5
               ],
-              "story": "The Trail Blazers are 15-9 but have lost two straight, most recently 129-95 at DAL.",
+              "story": "The Trail Blazers are 15-10 but have lost three straight, the latest 121-114 to ATL.",
               "player": {
                 "name": "Deni Avdija",
                 "pos": "F",
-                "line": "27 pts, 9 reb vs DAL; 24 ppg on the season"
+                "line": "25 pts, 8 reb and 11 ast vs ATL"
               },
               "next": {
-                "opp": "ATL",
+                "opp": "DEN",
                 "home": true,
-                "kickoff": "2026-12-13T03:00Z",
-                "network": "KUNP 16"
+                "kickoff": "2026-12-16T04:00Z",
+                "network": "NBC"
               }
             },
             {
