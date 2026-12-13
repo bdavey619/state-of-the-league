@@ -10,7 +10,7 @@
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-12-12T13:24:49.908Z",
+  "updatedAt": "2026-12-13T05:14:00.224Z",
   "powerSource": "CBS Sports, Pete Prisco (Week 14, Dec 8)",
   "aiStorylines": true,
   "changes": [
@@ -362,6 +362,43 @@
     "window": "this week",
     "games": [
       {
+        "id": "401873126",
+        "kickoff": "2026-12-20T01:20Z",
+        "network": "CBS",
+        "away": {
+          "abbr": "CHI",
+          "name": "Bears",
+          "color": "#0B162A",
+          "rec": "10-2"
+        },
+        "home": {
+          "abbr": "BUF",
+          "name": "Bills",
+          "color": "#00338D",
+          "rec": "10-2"
+        },
+        "score": 83,
+        "tier": "must",
+        "reasons": [
+          "Top-8 vs top-8",
+          "Should be close",
+          "Bears have won 7 straight"
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nfl-chi-buf-2026-12-20",
+          "slug": "nfl-chi-buf-2026-12-20",
+          "marketSlug": "nfl-chi-buf-2026-12-20",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.465,
+          "home": 0.535,
+          "volume": 17485,
+          "at": "2026-12-13T05:14:00.224Z"
+        }
+      },
+      {
         "id": "401873120",
         "kickoff": "2026-12-13T21:25Z",
         "network": "Fox",
@@ -394,8 +431,8 @@
           ],
           "away": 0.305,
           "home": 0.695,
-          "volume": 136027,
-          "at": "2026-12-12T13:24:49.908Z"
+          "volume": 163282,
+          "at": "2026-12-13T05:14:00.224Z"
         }
       },
       {
@@ -428,10 +465,10 @@
             "away",
             "home"
           ],
-          "away": 0.575,
-          "home": 0.425,
-          "volume": 153086,
-          "at": "2026-12-12T13:24:49.908Z"
+          "away": 0.565,
+          "home": 0.435,
+          "volume": 191314,
+          "at": "2026-12-13T05:14:00.224Z"
         }
       },
       {
@@ -455,20 +492,7 @@
         "reasons": [
           "Two winning teams",
           "Should be close"
-        ],
-        "polymarket": {
-          "url": "https://polymarket.com/event/nfl-buf-gb-2026-12-14",
-          "slug": "nfl-buf-gb-2026-12-14",
-          "marketSlug": "nfl-buf-gb-2026-12-14",
-          "sides": [
-            "away",
-            "home"
-          ],
-          "away": 0.565,
-          "home": 0.435,
-          "volume": 106916,
-          "at": "2026-12-12T13:24:49.908Z"
-        }
+        ]
       },
       {
         "id": "401873112",
@@ -600,28 +624,6 @@
         "tier": "other",
         "reasons": [
           "49ers have won 5 straight"
-        ]
-      },
-      {
-        "id": "401873115",
-        "kickoff": "2026-12-13T18:00Z",
-        "network": "CBS",
-        "away": {
-          "abbr": "NO",
-          "name": "Saints",
-          "color": "#D3BC8D",
-          "rec": "3-9"
-        },
-        "home": {
-          "abbr": "CAR",
-          "name": "Panthers",
-          "color": "#0085CA",
-          "rec": "6-6"
-        },
-        "score": 40,
-        "tier": "other",
-        "reasons": [
-          "Should be close"
         ]
       }
     ]
