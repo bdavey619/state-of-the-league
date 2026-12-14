@@ -10,7 +10,7 @@
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-14T04:26:19.681Z",
+  "updatedAt": "2026-12-14T09:33:49.332Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -247,28 +247,29 @@
     }
   ],
   "recap": {
-    "label": "Week of Dec 7",
-    "at": "2026-12-14T04:26:19.681Z",
+    "label": "Week of Dec 14",
+    "at": "2026-12-14T09:33:49.332Z",
     "bullets": [
       {
-        "text": "The Spurs lead the West Southwest at 21-6 with the league's best point differential, but De'Aaron Fox is out several weeks.",
+        "text": "The Spurs lead the West at 21-6 with the league's best point differential, but De'Aaron Fox is out several weeks.",
         "teams": [
           "SA"
         ]
       },
       {
-        "text": "The 76ers are 18-8 and atop the East with a +4 differential and three straight losses, while the Raptors are 10-14 at +30.",
+        "text": "The 76ers and Celtics are both 18-8, but Philadelphia's point differential is +4 while Boston's is +226.",
         "teams": [
           "PHI",
-          "TOR"
+          "BOS"
         ]
       },
       {
-        "text": "The Cavaliers are 2-8 in their last 10 at 10-15, and the Clippers (5-19) and Kings (3-20) have also gone cold.",
+        "text": "The Kings are 3-21, the Bucks 5-21 and the Clippers 5-19, while the Cavaliers have slid to 2-8 in their last 10.",
         "teams": [
-          "CLE",
+          "SAC",
+          "MIL",
           "LAC",
-          "SAC"
+          "CLE"
         ]
       }
     ]
@@ -305,10 +306,10 @@
             "away",
             "home"
           ],
-          "away": 0.49,
-          "home": 0.51,
-          "volume": 663,
-          "at": "2026-12-14T04:26:19.681Z"
+          "away": 0.495,
+          "home": 0.505,
+          "volume": 674,
+          "at": "2026-12-14T09:33:49.332Z"
         }
       },
       {
@@ -341,10 +342,10 @@
             "away",
             "home"
           ],
-          "away": 0.375,
-          "home": 0.625,
-          "volume": 8047,
-          "at": "2026-12-14T04:26:19.681Z"
+          "away": 0.385,
+          "home": 0.615,
+          "volume": 24553,
+          "at": "2026-12-14T09:33:49.332Z"
         }
       },
       {
@@ -379,8 +380,8 @@
           ],
           "away": 0.725,
           "home": 0.275,
-          "volume": 5286,
-          "at": "2026-12-14T04:26:19.681Z"
+          "volume": 17437,
+          "at": "2026-12-14T09:33:49.332Z"
         }
       },
       {
@@ -476,26 +477,6 @@
         ]
       },
       {
-        "id": "401910113",
-        "kickoff": "2026-12-15T02:00Z",
-        "network": "KJZZ-TV",
-        "away": {
-          "abbr": "MIN",
-          "name": "Timberwolves",
-          "color": "#236192",
-          "rec": "19-7"
-        },
-        "home": {
-          "abbr": "UTAH",
-          "name": "Jazz",
-          "color": "#3E2680",
-          "rec": "7-19"
-        },
-        "score": 46,
-        "tier": "other",
-        "reasons": []
-      },
-      {
         "id": "401910110",
         "kickoff": "2026-12-15T01:00Z",
         "network": "DAZN MEM",
@@ -518,26 +499,45 @@
         ]
       },
       {
-        "id": "401910104",
-        "kickoff": "2026-12-15T00:00Z",
-        "network": "",
+        "id": "401910113",
+        "kickoff": "2026-12-15T02:00Z",
+        "network": "KJZZ-TV",
         "away": {
-          "abbr": "TOR",
-          "name": "Raptors",
-          "color": "#CE1141",
-          "rec": "10-14"
+          "abbr": "MIN",
+          "name": "Timberwolves",
+          "color": "#236192",
+          "rec": "19-7"
         },
         "home": {
-          "abbr": "CHA",
-          "name": "Hornets",
-          "color": "#00788C",
-          "rec": "6-17"
+          "abbr": "UTAH",
+          "name": "Jazz",
+          "color": "#3E2680",
+          "rec": "7-19"
         },
-        "score": 38,
+        "score": 45,
+        "tier": "other",
+        "reasons": []
+      },
+      {
+        "id": "401910114",
+        "kickoff": "2026-12-15T03:00Z",
+        "network": "NBA TV",
+        "away": {
+          "abbr": "NO",
+          "name": "Pelicans",
+          "color": "#0C2340",
+          "rec": "8-18"
+        },
+        "home": {
+          "abbr": "LAL",
+          "name": "Lakers",
+          "color": "#552583",
+          "rec": "18-6"
+        },
+        "score": 39,
         "tier": "other",
         "reasons": [
-          "Projected coin flip",
-          "Scottie Barnes"
+          "Williamson vs Doncic"
         ]
       }
     ]
@@ -701,19 +701,6 @@
     },
     {
       "rank": 13,
-      "name": "Zion Williamson",
-      "pos": "F",
-      "team": "NO",
-      "gp": 22,
-      "ppg": 23.1,
-      "rpg": 5.9,
-      "apg": 3.1,
-      "ts": 66.2,
-      "gs": 19.6,
-      "trend": "up"
-    },
-    {
-      "rank": 14,
       "name": "Karl-Anthony Towns",
       "pos": "C",
       "team": "NY",
@@ -724,6 +711,19 @@
       "ts": 64.4,
       "gs": 19.6,
       "trend": "flat"
+    },
+    {
+      "rank": 14,
+      "name": "Zion Williamson",
+      "pos": "F",
+      "team": "NO",
+      "gp": 23,
+      "ppg": 23.1,
+      "rpg": 5.7,
+      "apg": 3.1,
+      "ts": 65.8,
+      "gs": 19.4,
+      "trend": "up"
     },
     {
       "rank": 15,
@@ -1796,7 +1796,7 @@
               "t": 0,
               "pf": 2870,
               "pa": 3010,
-              "rank": 25,
+              "rank": 26,
               "heat": "Steady",
               "seed": 13,
               "form": "4-6",
@@ -2064,10 +2064,10 @@
               "name": "Kings",
               "color": "#5A2D81",
               "w": 3,
-              "l": 20,
+              "l": 21,
               "t": 0,
-              "pf": 2441,
-              "pa": 2724,
+              "pf": 2551,
+              "pa": 2846,
               "rank": 30,
               "heat": "Cold",
               "seed": 15,
@@ -2095,19 +2095,20 @@
                 -16,
                 -17,
                 -18,
-                -17
+                -17,
+                -18
               ],
-              "story": "The Kings are 3-20 with the NBA's worst margin, -12.3 per game, but beat MIN 109-106 in their last game.",
+              "story": "The Kings are 3-21 with the NBA's worst point differential per game at -12.3.",
               "player": {
                 "name": "Darius Acuff Jr.",
                 "pos": "G",
-                "line": "29 pts, 8 reb and 7 ast vs MIN"
+                "line": "36 pts vs NO; averaging 25.5 pts per game"
               },
               "next": {
-                "opp": "NO",
-                "home": true,
-                "kickoff": "2026-12-14T02:00Z",
-                "network": "GCSEN"
+                "opp": "OKC",
+                "home": false,
+                "kickoff": "2026-12-17T01:00Z",
+                "network": "KSBI"
               }
             }
           ]
@@ -2337,15 +2338,15 @@
               "city": "New Orleans",
               "name": "Pelicans",
               "color": "#0C2340",
-              "w": 7,
+              "w": 8,
               "l": 18,
               "t": 0,
-              "pf": 2861,
-              "pa": 3019,
-              "rank": 26,
+              "pf": 2983,
+              "pa": 3129,
+              "rank": 25,
               "heat": "Cool",
               "seed": 12,
-              "form": "2-8",
+              "form": "3-7",
               "trend": [
                 -1,
                 -2,
@@ -2371,19 +2372,20 @@
                 -8,
                 -9,
                 -10,
-                -11
+                -11,
+                -10
               ],
-              "story": "The Pelicans are 7-18 and 2-8 in their last 10, most recently losing 121-116 at BKN.",
+              "story": "The Pelicans are 8-18, but beat SAC 122-110 in Michael Porter Jr.'s debut to end a three-game skid.",
               "player": {
-                "name": "Zion Williamson",
+                "name": "Michael Porter Jr.",
                 "pos": "F",
-                "line": "31 pts, 5 reb and 6 ast vs BKN"
+                "line": "28 pts and 7 reb in his debut vs SAC"
               },
               "next": {
-                "opp": "SAC",
+                "opp": "LAL",
                 "home": false,
-                "kickoff": "2026-12-14T02:00Z",
-                "network": "GCSEN"
+                "kickoff": "2026-12-15T03:00Z",
+                "network": "NBA TV"
               }
             }
           ]

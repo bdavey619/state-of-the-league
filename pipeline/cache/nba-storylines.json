@@ -312,14 +312,14 @@
     }
   },
   "SAC": {
-    "key": "401937116|401910103",
+    "key": "401910103|401910127",
     "result": {
       "abbr": "SAC",
-      "story": "The Kings are 3-20 with the NBA's worst margin, -12.3 per game, but beat MIN 109-106 in their last game.",
+      "story": "The Kings are 3-21 with the NBA's worst point differential per game at -12.3.",
       "player": {
         "name": "Darius Acuff Jr.",
         "pos": "G",
-        "line": "29 pts, 8 reb and 7 ast vs MIN"
+        "line": "36 pts vs NO; averaging 25.5 pts per game"
       },
       "source": "claude"
     }
@@ -377,14 +377,14 @@
     }
   },
   "NO": {
-    "key": "401937110|401910103",
+    "key": "401910103|401910114",
     "result": {
       "abbr": "NO",
-      "story": "The Pelicans are 7-18 and 2-8 in their last 10, most recently losing 121-116 at BKN.",
+      "story": "The Pelicans are 8-18, but beat SAC 122-110 in Michael Porter Jr.'s debut to end a three-game skid.",
       "player": {
-        "name": "Zion Williamson",
+        "name": "Michael Porter Jr.",
         "pos": "F",
-        "line": "31 pts, 5 reb and 6 ast vs BKN"
+        "line": "28 pts and 7 reb in his debut vs SAC"
       },
       "source": "claude"
     }

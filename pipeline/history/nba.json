@@ -232,7 +232,7 @@
       "w": 7,
       "l": 19,
       "t": 0,
-      "rank": 25,
+      "rank": 26,
       "heat": "Steady",
       "place": 5,
       "division": "West Northwest",
@@ -290,14 +290,14 @@
     },
     "SAC": {
       "w": 3,
-      "l": 20,
+      "l": 21,
       "t": 0,
       "rank": 30,
       "heat": "Cold",
       "place": 5,
       "division": "West Pacific",
-      "streak": "W1",
-      "pct": 0.13043478260869565,
+      "streak": "L1",
+      "pct": 0.125,
       "seed": 15
     },
     "SA": {
@@ -349,15 +349,15 @@
       "seed": 8
     },
     "NO": {
-      "w": 7,
+      "w": 8,
       "l": 18,
       "t": 0,
-      "rank": 26,
+      "rank": 25,
       "heat": "Cool",
       "place": 5,
       "division": "West Southwest",
-      "streak": "L3",
-      "pct": 0.28,
+      "streak": "W1",
+      "pct": 0.3076923076923077,
       "seed": 12
     }
   },
@@ -596,29 +596,30 @@
     }
   ],
   "recap": {
-    "key": "wk-2026-12-07",
-    "label": "Week of Dec 7",
-    "at": "2026-12-14T04:26:19.681Z",
+    "key": "wk-2026-12-14",
+    "label": "Week of Dec 14",
+    "at": "2026-12-14T09:33:49.332Z",
     "bullets": [
       {
-        "text": "The Spurs lead the West Southwest at 21-6 with the league's best point differential, but De'Aaron Fox is out several weeks.",
+        "text": "The Spurs lead the West at 21-6 with the league's best point differential, but De'Aaron Fox is out several weeks.",
         "teams": [
           "SA"
         ]
       },
       {
-        "text": "The 76ers are 18-8 and atop the East with a +4 differential and three straight losses, while the Raptors are 10-14 at +30.",
+        "text": "The 76ers and Celtics are both 18-8, but Philadelphia's point differential is +4 while Boston's is +226.",
         "teams": [
           "PHI",
-          "TOR"
+          "BOS"
         ]
       },
       {
-        "text": "The Cavaliers are 2-8 in their last 10 at 10-15, and the Clippers (5-19) and Kings (3-20) have also gone cold.",
+        "text": "The Kings are 3-21, the Bucks 5-21 and the Clippers 5-19, while the Cavaliers have slid to 2-8 in their last 10.",
         "teams": [
-          "CLE",
+          "SAC",
+          "MIL",
           "LAC",
-          "SAC"
+          "CLE"
         ]
       }
     ],

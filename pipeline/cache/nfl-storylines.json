@@ -1,13 +1,13 @@
 {
   "BUF": {
-    "key": "401873105|401873122",
+    "key": "401873122|401873126",
     "result": {
       "abbr": "BUF",
-      "story": "The Bills are 10-2 but lost 26-24 at NE in Week 13 after Allen was stopped at the goal line.",
+      "story": "The Bills beat GB 40-37 after trailing by 17 in the second half and are 11-2.",
       "player": {
-        "name": "Khalil Shakir",
-        "pos": "WR",
-        "line": "5 catches, 90 yds and a TD at NE"
+        "name": "Josh Allen",
+        "pos": "QB",
+        "line": "256 yds, 4 TDs and the winning score at GB"
       },
       "source": "claude"
     }
@@ -299,14 +299,14 @@
     }
   },
   "GB": {
-    "key": "401873099|401873122",
+    "key": "401873122|401873133",
     "result": {
       "abbr": "GB",
-      "story": "The Packers are 7-5 with a +5 point differential, coming off a 33-20 win at NO.",
+      "story": "The Packers are 7-6 after losing 40-37 to BUF in a game where they had led by 17 in the second half.",
       "player": {
         "name": "Jordan Love",
         "pos": "QB",
-        "line": "19/31, 344 YDS and 3 TD vs NO"
+        "line": "282 yds and 3 TDs in the loss to BUF"
       },
       "source": "claude"
     }

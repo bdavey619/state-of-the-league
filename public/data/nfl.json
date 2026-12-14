@@ -10,7 +10,7 @@
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-12-14T04:24:45.712Z",
+  "updatedAt": "2026-12-14T09:33:27.373Z",
   "powerSource": "CBS Sports, Pete Prisco (Week 14, Dec 8)",
   "aiStorylines": true,
   "changes": [
@@ -381,7 +381,7 @@
           "abbr": "BUF",
           "name": "Bills",
           "color": "#00338D",
-          "rec": "10-2"
+          "rec": "11-2"
         },
         "score": 83,
         "tier": "must",
@@ -398,10 +398,10 @@
             "away",
             "home"
           ],
-          "away": 0.47,
-          "home": 0.53,
-          "volume": 24780,
-          "at": "2026-12-14T04:24:45.712Z"
+          "away": 0.45,
+          "home": 0.55,
+          "volume": 30042,
+          "at": "2026-12-14T09:33:27.373Z"
         }
       },
       {
@@ -435,10 +435,10 @@
             "away",
             "home"
           ],
-          "away": 0.37,
-          "home": 0.63,
-          "volume": 16478,
-          "at": "2026-12-14T04:24:45.712Z"
+          "away": 0.35,
+          "home": 0.65,
+          "volume": 17050,
+          "at": "2026-12-14T09:33:27.373Z"
         }
       },
       {
@@ -470,10 +470,10 @@
             "away",
             "home"
           ],
-          "away": 0.65,
-          "home": 0.35,
-          "volume": 18005,
-          "at": "2026-12-14T04:24:45.712Z"
+          "away": 0.64,
+          "home": 0.36,
+          "volume": 18943,
+          "at": "2026-12-14T09:33:27.373Z"
         }
       },
       {
@@ -643,22 +643,14 @@
               "city": "Buffalo",
               "name": "Bills",
               "color": "#00338D",
-              "w": 10,
+              "w": 11,
               "l": 2,
               "t": 0,
-              "pf": 350,
-              "pa": 244,
+              "pf": 390,
+              "pa": 281,
               "rank": 3,
               "heat": "Warm",
               "last3": [
-                {
-                  "week": 11,
-                  "result": "W",
-                  "for": 26,
-                  "against": 9,
-                  "opp": "MIA",
-                  "home": true
-                },
                 {
                   "week": 12,
                   "result": "W",
@@ -674,19 +666,27 @@
                   "against": 26,
                   "opp": "NE",
                   "home": false
+                },
+                {
+                  "week": 14,
+                  "result": "W",
+                  "for": 40,
+                  "against": 37,
+                  "opp": "GB",
+                  "home": false
                 }
               ],
-              "story": "The Bills are 10-2 but lost 26-24 at NE in Week 13 after Allen was stopped at the goal line.",
+              "story": "The Bills beat GB 40-37 after trailing by 17 in the second half and are 11-2.",
               "player": {
-                "name": "Khalil Shakir",
-                "pos": "WR",
-                "line": "5 catches, 90 yds and a TD at NE"
+                "name": "Josh Allen",
+                "pos": "QB",
+                "line": "256 yds, 4 TDs and the winning score at GB"
               },
               "next": {
-                "opp": "GB",
-                "home": false,
-                "kickoff": "2026-12-14T01:20Z",
-                "network": "NBC"
+                "opp": "CHI",
+                "home": true,
+                "kickoff": "2026-12-20T01:20Z",
+                "network": "CBS"
               }
             },
             {
@@ -1832,17 +1832,13 @@
               "name": "Packers",
               "color": "#203731",
               "w": 7,
-              "l": 5,
+              "l": 6,
               "t": 0,
-              "pf": 272,
-              "pa": 267,
+              "pf": 309,
+              "pa": 307,
               "rank": 14,
               "heat": "Steady",
               "last3": [
-                {
-                  "week": 11,
-                  "result": "BYE"
-                },
                 {
                   "week": 12,
                   "result": "L",
@@ -1858,19 +1854,27 @@
                   "against": 20,
                   "opp": "NO",
                   "home": false
+                },
+                {
+                  "week": 14,
+                  "result": "L",
+                  "for": 37,
+                  "against": 40,
+                  "opp": "BUF",
+                  "home": true
                 }
               ],
-              "story": "The Packers are 7-5 with a +5 point differential, coming off a 33-20 win at NO.",
+              "story": "The Packers are 7-6 after losing 40-37 to BUF in a game where they had led by 17 in the second half.",
               "player": {
                 "name": "Jordan Love",
                 "pos": "QB",
-                "line": "19/31, 344 YDS and 3 TD vs NO"
+                "line": "282 yds and 3 TDs in the loss to BUF"
               },
               "next": {
-                "opp": "BUF",
+                "opp": "MIA",
                 "home": true,
-                "kickoff": "2026-12-14T01:20Z",
-                "network": "NBC"
+                "kickoff": "2026-12-20T18:00Z",
+                "network": "Fox"
               }
             }
           ]

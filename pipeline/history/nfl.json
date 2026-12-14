@@ -1,15 +1,15 @@
 {
   "snapshot": {
     "BUF": {
-      "w": 10,
+      "w": 11,
       "l": 2,
       "t": 0,
       "rank": 3,
       "heat": "Warm",
       "place": 1,
       "division": "AFC East",
-      "streak": "L1",
-      "pct": 0.8333333333333334,
+      "streak": "W1",
+      "pct": 0.8461538461538461,
       "seed": 1
     },
     "NE": {
@@ -202,7 +202,7 @@
       "division": "NFC East",
       "streak": "L2",
       "pct": 0.5769230769230769,
-      "seed": 7
+      "seed": 6
     },
     "WSH": {
       "w": 6,
@@ -278,15 +278,15 @@
     },
     "GB": {
       "w": 7,
-      "l": 5,
+      "l": 6,
       "t": 0,
       "rank": 14,
       "heat": "Steady",
       "place": 4,
       "division": "NFC North",
-      "streak": "W1",
-      "pct": 0.5833333333333334,
-      "seed": 6
+      "streak": "L1",
+      "pct": 0.5384615384615384,
+      "seed": 9
     },
     "CAR": {
       "w": 7,
@@ -298,7 +298,7 @@
       "division": "NFC South",
       "streak": "W1",
       "pct": 0.5384615384615384,
-      "seed": 9
+      "seed": 8
     },
     "TB": {
       "w": 5,
@@ -370,7 +370,7 @@
       "division": "NFC West",
       "streak": "L2",
       "pct": 0.5384615384615384,
-      "seed": 8
+      "seed": 7
     },
     "ARI": {
       "w": 4,
