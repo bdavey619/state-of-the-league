@@ -13,27 +13,27 @@
     }
   },
   "BOS": {
-    "key": "401909456|401910098",
+    "key": "401910098|401910107",
     "result": {
       "abbr": "BOS",
-      "story": "The Celtics have won five straight, the latest 94-84 over SA, and are 17-8 with a +216 differential.",
+      "story": "The Celtics lead the East at 18-8 on a 6-game win streak, with a +226 point differential.",
       "player": {
         "name": "Jayson Tatum",
         "pos": "F",
-        "line": "14 pts, 18 reb and 7 ast vs SA"
+        "line": "36 pts and 11 ast vs BKN; 26.2 pts per game"
       },
       "source": "claude"
     }
   },
   "TOR": {
-    "key": "401937112|401910099",
+    "key": "401910099|401910104",
     "result": {
       "abbr": "TOR",
-      "story": "The Raptors are 10-13 despite a +36 point differential, and have won two straight, including 130-119 at MIL.",
+      "story": "The Raptors are 10-14 despite a +30 point differential, and just lost 116-110 at OKC.",
       "player": {
         "name": "Scottie Barnes",
         "pos": "F",
-        "line": "29 ppg; 27 pts and a season-high 11 ast vs MIL"
+        "line": "28.7 pts per game; 24 pts and 14 reb vs OKC"
       },
       "source": "claude"
     }
@@ -52,27 +52,27 @@
     }
   },
   "BKN": {
-    "key": "401937110|401910098",
+    "key": "401910098|401910105",
     "result": {
       "abbr": "BKN",
-      "story": "The Nets are 8-15 with a -128 differential but have won three straight, the latest 121-116 over NO in OT.",
+      "story": "The Nets are 8-16 with a -138 point differential, and fell to BOS 115-105 in their latest game.",
       "player": {
         "name": "Julius Randle",
         "pos": "F",
-        "line": "32 pts vs NO in the OT win; 22.4 ppg on the season"
+        "line": "26 pts and 8 reb vs BOS; 22.6 pts per game"
       },
       "source": "claude"
     }
   },
   "DET": {
-    "key": "401938680|401910100",
+    "key": "401910100|401910105",
     "result": {
       "abbr": "DET",
-      "story": "The Pistons are 15-8 and beat PHI 110-93, but Cade Cunningham is expected to miss two more weeks with a knee injury.",
+      "story": "The Pistons lead East Central at 15-9 but are 5-5 in their last 10 after losing 122-108 at IND.",
       "player": {
-        "name": "Ausar Thompson",
+        "name": "Cade Cunningham",
         "pos": "G",
-        "line": "12 pts, 11 reb and 7 ast vs PHI"
+        "line": "24.2 pts, 8.3 ast a game over 15 games"
       },
       "source": "claude"
     }
@@ -91,27 +91,27 @@
     }
   },
   "IND": {
-    "key": "401937109|401910100",
+    "key": "401910100|401910120",
     "result": {
       "abbr": "IND",
-      "story": "The Pacers are 9-15 but only -33 in point differential, and lost 106-105 at WSH on a late Trae Young floater.",
+      "story": "The Pacers are 10-15 but only -19 in scoring margin, and just beat DET 122-108.",
       "player": {
-        "name": "Tyrese Haliburton",
-        "pos": "G",
-        "line": "20.9 pts and 8 ast per game in only 7 games"
+        "name": "Ivica Zubac",
+        "pos": "C",
+        "line": "28 pts and 16 reb vs DET, his best game of the season"
       },
       "source": "claude"
     }
   },
   "CHI": {
-    "key": "401937108|401910101",
+    "key": "401910101|401910108",
     "result": {
       "abbr": "CHI",
-      "story": "The Bulls are 9-14 with a -138 point differential, but beat ORL 106-101 to end its 4-game win streak.",
+      "story": "The Bulls are 10-14 with a -130 scoring margin, but have won 2 straight, beating HOU 115-107.",
       "player": {
         "name": "Norman Powell",
         "pos": "G",
-        "line": "20.4 pts per game over 14 games"
+        "line": "20.4 pts a game across 14 games"
       },
       "source": "claude"
     }
@@ -195,14 +195,14 @@
     }
   },
   "OKC": {
-    "key": "401937113|401910099",
+    "key": "401910099|401910127",
     "result": {
       "abbr": "OKC",
-      "story": "The Thunder are 12-12 with a +57 point differential and beat PHX 123-104 on Dec 10.",
+      "story": "The Thunder are 13-12 but have outscored opponents by 63 points, and they have won 2 straight.",
       "player": {
         "name": "Shai Gilgeous-Alexander",
         "pos": "G",
-        "line": "31.3 ppg; 25 pts and 9 reb vs PHX"
+        "line": "32 pts vs TOR, 31.3 pts per game"
       },
       "source": "claude"
     }
@@ -299,14 +299,14 @@
     }
   },
   "LAC": {
-    "key": "401937117|401910102",
+    "key": "401910102|401910118",
     "result": {
       "abbr": "LAC",
-      "story": "The Clippers are 5-18 and 1-9 in their last 10, with the latest loss 127-113 to HOU.",
+      "story": "The Clippers are 5-19 and have lost 4 straight, 111-106 in OT at SA after leading by 24.",
       "player": {
         "name": "Darius Garland",
         "pos": "G",
-        "line": "22 pts and 7 ast vs HOU"
+        "line": "28 pts and 7 ast vs SA; 20.1 pts per game"
       },
       "source": "claude"
     }
@@ -325,27 +325,27 @@
     }
   },
   "HOU": {
-    "key": "401937117|401910101",
+    "key": "401910101|401910111",
     "result": {
       "abbr": "HOU",
-      "story": "The Rockets have won 7 straight and are 19-5, second in the West behind San Antonio.",
+      "story": "The Rockets are 19-6, but their seven-game win streak ended with a 115-107 loss at CHI.",
       "player": {
         "name": "Alperen Sengun",
         "pos": "C",
-        "line": "21 pts, 10 reb and 11 ast vs LAC"
+        "line": "22.4 pts, 9.1 reb, 7.5 ast per game; 11 ast vs CHI"
       },
       "source": "claude"
     }
   },
   "SA": {
-    "key": "401909456|401910102",
+    "key": "401910102|401910115",
     "result": {
       "abbr": "SA",
-      "story": "The Spurs are 20-6 with the league's best margin (+9.9 per game) but lost the Cup final 94-84 to BOS.",
+      "story": "The Spurs are 21-6 with the NBA's best point differential (+9.7), but De'Aaron Fox is out several weeks.",
       "player": {
         "name": "Victor Wembanyama",
         "pos": "F",
-        "line": "31.5 pts, 12.4 reb per game; 30 and 14 vs BOS"
+        "line": "46 pts, 15 reb and 8 ast vs LAC in an overtime win"
       },
       "source": "claude"
     }

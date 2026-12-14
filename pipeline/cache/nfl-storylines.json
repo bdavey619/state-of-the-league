@@ -26,27 +26,27 @@
     }
   },
   "NYJ": {
-    "key": "401873089|401873112",
+    "key": "401873112|401873135",
     "result": {
       "abbr": "NYJ",
-      "story": "The Jets are 4-8 but have won 2 straight, beating MIA 23-12 for Aaron Glenn's first AFC East win.",
+      "story": "The Jets are 4-9 after losing 24-22 to DEN on Sunday, following a Week 13 bye.",
       "player": {
-        "name": "Geno Smith",
-        "pos": "QB",
-        "line": "243 yds and a TD vs MIA"
+        "name": "Garrett Wilson",
+        "pos": "WR",
+        "line": "Led the team in receiving in 6 games; 94 yds vs MIA"
       },
       "source": "claude"
     }
   },
   "MIA": {
-    "key": "401873103|401873111",
+    "key": "401873111|401873133",
     "result": {
       "abbr": "MIA",
-      "story": "The Dolphins are 1-11 and have lost 6 straight, the latest 41-10 at DEN.",
+      "story": "The Dolphins are 1-12 and have lost seven straight, the latest a 29-23 defeat to CHI.",
       "player": {
-        "name": "Ollie Gordon II",
-        "pos": "RB",
-        "line": "16 carries for 65 yds vs NYJ"
+        "name": "Kyle McCord",
+        "pos": "QB",
+        "line": "315 yds and a TD vs CHI in Wk 14"
       },
       "source": "claude"
     }
@@ -65,40 +65,40 @@
     }
   },
   "CIN": {
-    "key": "401873097|401873119",
+    "key": "401873119|401873129",
     "result": {
       "abbr": "CIN",
-      "story": "The Bengals lead the AFC North at 8-4 but lost 27-10 at CLE, their second loss in three games.",
+      "story": "The Bengals beat KC 30-20 to reach 9-4 and lead the AFC North, a week after losing 27-10 at CLE.",
       "player": {
         "name": "Ja'Marr Chase",
         "pos": "WR",
-        "line": "12 catches for 172 yds vs CLE"
+        "line": "12 catches, 172 yds in the loss at CLE"
       },
       "source": "claude"
     }
   },
   "CLE": {
-    "key": "401873097|401873110",
+    "key": "401873110|401873130",
     "result": {
       "abbr": "CLE",
-      "story": "The Browns are 7-5 despite a -18 point differential, and beat CIN 27-10 in Week 13.",
+      "story": "The Browns are 8-5 with a -4 point differential, winners of two straight: 27-10 over CIN and 27-13 over ATL.",
       "player": {
         "name": "Shedeur Sanders",
         "pos": "QB",
-        "line": "75 rushing yds on 11 carries vs CIN"
+        "line": "Ran 11 times for 75 yds vs CIN"
       },
       "source": "claude"
     }
   },
   "BAL": {
-    "key": "401873085|401873116",
+    "key": "401873116|401873128",
     "result": {
       "abbr": "BAL",
-      "story": "The Ravens have lost 7 straight, the latest 26-23 at HOU in overtime, and sit 4-8 in last place in the AFC North.",
+      "story": "The Ravens have lost eight straight, the latest 33-32 to TB at home, and sit 4-9 in the AFC North.",
       "player": {
         "name": "Zay Flowers",
         "pos": "WR",
-        "line": "5 REC, 110 yds and a TD vs HOU"
+        "line": "4 catches, 104 yds and a TD vs TB"
       },
       "source": "claude"
     }
@@ -117,101 +117,101 @@
     }
   },
   "HOU": {
-    "key": "401873107|401873113",
+    "key": "401873113|401873132",
     "result": {
       "abbr": "HOU",
-      "story": "The Texans are 5-7 despite a +37 differential, and lost 13-10 at PIT to all but end playoff hopes.",
+      "story": "The Texans are 5-8 with a +34 point differential, and lost 22-19 in overtime at WSH.",
       "player": {
         "name": "C.J. Stroud",
         "pos": "QB",
-        "line": "346 yds and 2 TD vs BAL in Wk 12"
+        "line": "32/50, 254 yds, 1 TD, 1 INT vs WSH"
       },
       "source": "claude"
     }
   },
   "IND": {
-    "key": "401873088|401873114",
+    "key": "401873114|401873131",
     "result": {
       "abbr": "IND",
-      "story": "The Colts are 3-9 and have lost 2 straight, most recently 34-30 to NYG in Week 12.",
+      "story": "The Colts are 4-9 but are coming off a 27-0 win at PHI, and visit TEN next.",
       "player": {
-        "name": "Jonathan Taylor",
-        "pos": "RB",
-        "line": "133 yds and 2 TD vs NYG"
+        "name": "Anthony Richardson Sr.",
+        "pos": "QB",
+        "line": "19/31, 210 yds and 3 TD vs PHI"
       },
       "source": "claude"
     }
   },
   "TEN": {
-    "key": "401873102|401873117",
+    "key": "401873117|401873131",
     "result": {
       "abbr": "TEN",
-      "story": "The Titans are 2-10 and rank 32nd of 32 in the power rankings, but they beat WSH 27-20 in Week 13.",
+      "story": "The Titans are 2-11 and lost a shootout 31-24 at DET, with a -110 point differential.",
       "player": {
         "name": "Carnell Tate",
         "pos": "WR",
-        "line": "187 yds and a TD vs WSH"
+        "line": "6 catches, 187 yds and a TD vs WSH in Wk 13"
       },
       "source": "claude"
     }
   },
   "DEN": {
-    "key": "401873103|401873112",
+    "key": "401873112|401873137",
     "result": {
       "abbr": "DEN",
-      "story": "The Broncos are 9-3 on a +35 point differential and beat MIA 41-10 after paying tribute to Jamar Cain.",
+      "story": "The Broncos won 24-22 at NYJ for a 17th straight one-score win and sit 10-3 with a +37 margin.",
       "player": {
         "name": "Bo Nix",
         "pos": "QB",
-        "line": "23/27, 258 yds and 3 TD vs MIA"
+        "line": "314 yds and a TD in the win at NYJ"
       },
       "source": "claude"
     }
   },
   "KC": {
-    "key": "401873096|401873119",
+    "key": "401873119|401873139",
     "result": {
       "abbr": "KC",
-      "story": "The Chiefs are 9-3 after beating LAR 17-10 in Justin Tucker's debut, where he hit three field goals.",
+      "story": "The Chiefs are 9-4 with a +102 differential, but lost 30-20 at CIN and have dropped two of three.",
       "player": {
-        "name": "Patrick Mahomes",
-        "pos": "QB",
-        "line": "315 yds and 2 INT in the 17-10 win at LAR"
+        "name": "Travis Kelce",
+        "pos": "TE",
+        "line": "7 rec, 100 yds and a TD at CIN"
       },
       "source": "claude"
     }
   },
   "LV": {
-    "key": "401873086|401873118",
+    "key": "401873118|401873137",
     "result": {
       "abbr": "LV",
-      "story": "The Raiders beat CLE 16-13 as rookie QB Fernando Mendoza earned his first win as a starter.",
+      "story": "The Raiders are 5-8 with a -72 point differential after losing 41-18 to LAC.",
       "player": {
-        "name": "Fernando Mendoza",
-        "pos": "QB",
-        "line": "First career win as a starter, at CLE in Wk 12"
+        "name": "Ashton Jeanty",
+        "pos": "RB",
+        "line": "90 rec yds and a TD vs DEN in Wk 11"
       },
       "source": "claude"
     }
   },
   "LAC": {
-    "key": "401873101|401873118",
+    "key": "401873118|401873124",
     "result": {
       "abbr": "LAC",
-      "story": "The Chargers are 1-11 and have lost three straight, the latest 20-12 at TB with Justin Herbert starting.",
+      "story": "The Chargers are 2-11 but beat LV 41-18 in their first game since firing offensive coordinator Mike McDaniel.",
       "player": {
-        "name": "Ladd McConkey",
-        "pos": "WR",
-        "line": "6 REC and 112 yds vs TB in Wk 13"
+        "name": "Justin Herbert",
+        "pos": "QB",
+        "line": "272 yds and four TDs in the win at LV"
       },
       "source": "claude"
     }
   },
   "NYG": {
-    "key": "401873095|401873121",
+    "key": "401873121|401873130",
     "result": {
       "abbr": "NYG",
-      "story": "The Giants lead the NFC East at 7-4-1 with only a +6 point differential, after losing 33-23 to SF.",
+      "story": "The Giants lead the NFC East at 7-5-1 despite a -22 point differential, after losing 38-10 at SEA.",
       "player": {
         "name": "J.J. McCarthy",
         "pos": "QB",
@@ -234,27 +234,27 @@
     }
   },
   "WSH": {
-    "key": "401873102|401873113",
+    "key": "401873113|401873127",
     "result": {
       "abbr": "WSH",
-      "story": "The Commanders lost 27-20 at TEN, and Jayden Daniels could not return because of an ankle injury.",
+      "story": "The Commanders are 6-6-1 and 2nd in the NFC East after beating HOU 22-19 in Week 14.",
       "player": {
-        "name": "Jayden Daniels",
-        "pos": "QB",
-        "line": "Left the TEN game with an ankle injury"
+        "name": "Jacory Croskey-Merritt",
+        "pos": "RB",
+        "line": "130 yds on 17 carries in the win vs HOU"
       },
       "source": "claude"
     }
   },
   "PHI": {
-    "key": "401873104|401873114",
+    "key": "401873114|401873125",
     "result": {
       "abbr": "PHI",
-      "story": "The Eagles are 4-8 and last in the NFC East with a -70 point differential, after a 39-38 loss at ARI.",
+      "story": "The Eagles are 4-9 with a -97 point differential after losing 27-0 at home to IND.",
       "player": {
         "name": "DeVonta Smith",
         "pos": "WR",
-        "line": "11 catches, 200 yds and 2 TD vs DAL"
+        "line": "200 yds and 2 TD vs DAL in Wk 12"
       },
       "source": "claude"
     }
@@ -273,27 +273,27 @@
     }
   },
   "CHI": {
-    "key": "401873100|401873111",
+    "key": "401873111|401873126",
     "result": {
       "abbr": "CHI",
-      "story": "The Bears have won seven straight and beat JAX 27-9 in Week 13 to move to 10-2 atop the NFC North.",
+      "story": "The Bears are 11-2 and have won 8 straight, though they beat 1-win MIA only 29-23 last week.",
       "player": {
         "name": "Rome Odunze",
         "pos": "WR",
-        "line": "5 REC, 129 YDS and 2 TD vs JAX"
+        "line": "129 yds and 2 TDs vs JAX in Wk 13"
       },
       "source": "claude"
     }
   },
   "DET": {
-    "key": "401873098|401873117",
+    "key": "401873117|401873138",
     "result": {
       "abbr": "DET",
-      "story": "The Lions are 9-3, but All-Pro OT Penei Sewell was carted off with a knee injury in a 20-12 win at ATL.",
+      "story": "The Lions beat TEN 31-24 to reach 10-3, tied with MIN for 2nd in the NFC North, and play at MIN next.",
       "player": {
-        "name": "Jahmyr Gibbs",
-        "pos": "RB",
-        "line": "5 REC and 91 YDS vs ATL"
+        "name": "Jameson Williams",
+        "pos": "WR",
+        "line": "132 yds and a TD vs TEN in Wk 14"
       },
       "source": "claude"
     }
@@ -312,92 +312,92 @@
     }
   },
   "CAR": {
-    "key": "401873106|401873115",
+    "key": "401873115|401873129",
     "result": {
       "abbr": "CAR",
-      "story": "The Panthers are 6-6 and top the NFC South despite a -10 point differential, after losing 30-17 at MIN.",
+      "story": "The Panthers lead the NFC South at 7-6 after beating NO 52-35 in Week 14.",
       "player": {
         "name": "Chuba Hubbard",
         "pos": "RB",
-        "line": "198 rushing yds and 3 TD vs TB in Wk 12"
+        "line": "174 yds and 3 TD on 31 carries vs NO"
       },
       "source": "claude"
     }
   },
   "TB": {
-    "key": "401873101|401873116",
+    "key": "401873116|401873134",
     "result": {
       "abbr": "TB",
-      "story": "The Buccaneers are 4-8 despite a +4 point differential, and beat LAC 20-12 in Wk 13.",
+      "story": "The Buccaneers are 5-8 but beat BAL 33-32 on a final-play TD pass for their 2nd straight win.",
       "player": {
         "name": "Baker Mayfield",
         "pos": "QB",
-        "line": "234 yds, 1 TD and 1 INT vs LAC"
+        "line": "35/47, 306 yds and 4 TD vs BAL"
       },
       "source": "claude"
     }
   },
   "ATL": {
-    "key": "401873098|401873110",
+    "key": "401873110|401873127",
     "result": {
       "abbr": "ATL",
-      "story": "The Falcons have lost five straight, most recently 20-12 to DET, and sit 3-9 at the bottom of the NFC South.",
+      "story": "The Falcons have lost 6 straight and are out of playoff contention for a 9th consecutive season.",
       "player": {
-        "name": "Bijan Robinson",
-        "pos": "RB",
-        "line": "151 yds and a TD vs MIN in Wk 12"
+        "name": "Drake London",
+        "pos": "WR",
+        "line": "8 catches, 126 yds and a TD vs CLE"
       },
       "source": "claude"
     }
   },
   "NO": {
-    "key": "401873099|401873115",
+    "key": "401873115|401873134",
     "result": {
       "abbr": "NO",
-      "story": "The Saints have lost four straight, most recently 33-20 to GB, and are 3-9 with CAR next.",
+      "story": "The Saints are 3-10 and have lost 5 straight, most recently 52-35 at CAR.",
       "player": {
-        "name": "Travis Etienne Jr.",
-        "pos": "RB",
-        "line": "118 rushing yds vs GB in Wk 13"
+        "name": "Chris Olave",
+        "pos": "WR",
+        "line": "7 catches, 146 yds and a TD vs CAR"
       },
       "source": "claude"
     }
   },
   "SF": {
-    "key": "401873095|401873120",
+    "key": "401873120|401873124",
     "result": {
       "abbr": "SF",
-      "story": "The 49ers are 11-1 and have won 5 straight, most recently beating NYG 33-23, with LAR up next.",
+      "story": "The 49ers are 12-1 and clinched the NFC West by beating LAR 27-12, the earliest since 2011.",
       "player": {
         "name": "Brock Purdy",
         "pos": "QB",
-        "line": "308 yds and 4 TD vs NYG"
+        "line": "25/34, 308 yds and 4 TD vs NYG in Wk 13"
       },
       "source": "claude"
     }
   },
   "LAR": {
-    "key": "401873096|401873120",
+    "key": "401873120|401873136",
     "result": {
       "abbr": "LAR",
-      "story": "The Rams are 7-5 after a 17-10 loss to KC, and Stafford downplayed injury concerns afterward.",
+      "story": "The Rams are 7-6 and lost 27-12 at SF, though their +52 point differential is better than the record.",
       "player": {
-        "name": "Blake Corum",
-        "pos": "RB",
-        "line": "107 yds on 19 carries vs KC"
+        "name": "Matthew Stafford",
+        "pos": "QB",
+        "line": "Says elbow is fine; 236 yds and 2 INT vs SF"
       },
       "source": "claude"
     }
   },
   "SEA": {
-    "key": "401873108|401873121",
+    "key": "401873121|401873125",
     "result": {
       "abbr": "SEA",
-      "story": "The Seahawks are 7-5 with a +71 point differential and beat DAL 36-10 last week.",
+      "story": "The Seahawks are 8-5 with a +99 point differential and beat NYG 38-10 last week.",
       "player": {
         "name": "Jaxon Smith-Njigba",
         "pos": "WR",
-        "line": "1,377 receiving yards through 12 games"
+        "line": "7 REC, 171 yds and 3 TD vs NYG"
       },
       "source": "claude"
     }
