@@ -14,15 +14,15 @@
     },
     "PHI": {
       "w": 18,
-      "l": 8,
+      "l": 9,
       "t": 0,
-      "rank": 13,
-      "heat": "Steady",
+      "rank": 16,
+      "heat": "Cool",
       "place": 2,
       "division": "East Atlantic",
-      "streak": "L3",
-      "pct": 0.6923076923076923,
-      "seed": 2
+      "streak": "L4",
+      "pct": 0.6666666666666666,
+      "seed": 3
     },
     "NY": {
       "w": 13,
@@ -38,39 +38,39 @@
     },
     "TOR": {
       "w": 10,
-      "l": 14,
+      "l": 15,
       "t": 0,
-      "rank": 17,
+      "rank": 18,
       "heat": "Steady",
       "place": 4,
       "division": "East Atlantic",
-      "streak": "L1",
-      "pct": 0.4166666666666667,
-      "seed": 8
+      "streak": "L2",
+      "pct": 0.4,
+      "seed": 9
     },
     "BKN": {
-      "w": 8,
+      "w": 9,
       "l": 16,
       "t": 0,
-      "rank": 22,
+      "rank": 21,
       "heat": "Steady",
       "place": 5,
       "division": "East Atlantic",
-      "streak": "L1",
-      "pct": 0.3333333333333333,
-      "seed": 13
+      "streak": "W1",
+      "pct": 0.36,
+      "seed": 12
     },
     "DET": {
       "w": 15,
-      "l": 9,
+      "l": 10,
       "t": 0,
-      "rank": 8,
+      "rank": 9,
       "heat": "Steady",
       "place": 1,
       "division": "East Central",
-      "streak": "L1",
-      "pct": 0.625,
-      "seed": 4
+      "streak": "L2",
+      "pct": 0.6,
+      "seed": 5
     },
     "CHI": {
       "w": 10,
@@ -82,7 +82,7 @@
       "division": "East Central",
       "streak": "W2",
       "pct": 0.4166666666666667,
-      "seed": 9
+      "seed": 8
     },
     "IND": {
       "w": 10,
@@ -130,30 +130,30 @@
       "division": "East Southeast",
       "streak": "W2",
       "pct": 0.6666666666666666,
-      "seed": 3
+      "seed": 2
     },
     "ATL": {
       "w": 15,
       "l": 9,
       "t": 0,
-      "rank": 9,
+      "rank": 8,
       "heat": "Warm",
       "place": 2,
       "division": "East Southeast",
       "streak": "W1",
       "pct": 0.625,
-      "seed": 5
+      "seed": 4
     },
     "ORL": {
-      "w": 12,
+      "w": 13,
       "l": 11,
       "t": 0,
-      "rank": 16,
+      "rank": 11,
       "heat": "Warm",
       "place": 3,
       "division": "East Southeast",
-      "streak": "W1",
-      "pct": 0.5217391304347826,
+      "streak": "W2",
+      "pct": 0.5416666666666666,
       "seed": 6
     },
     "WSH": {
@@ -166,18 +166,18 @@
       "division": "East Southeast",
       "streak": "L1",
       "pct": 0.36,
-      "seed": 12
+      "seed": 13
     },
     "CHA": {
-      "w": 6,
+      "w": 7,
       "l": 17,
       "t": 0,
       "rank": 27,
       "heat": "Cool",
       "place": 5,
       "division": "East Southeast",
-      "streak": "W1",
-      "pct": 0.2608695652173913,
+      "streak": "W2",
+      "pct": 0.2916666666666667,
       "seed": 14
     },
     "MIN": {
@@ -208,7 +208,7 @@
       "w": 13,
       "l": 10,
       "t": 0,
-      "rank": 18,
+      "rank": 17,
       "heat": "Steady",
       "place": 3,
       "division": "West Northwest",
@@ -256,7 +256,7 @@
       "w": 14,
       "l": 10,
       "t": 0,
-      "rank": 11,
+      "rank": 12,
       "heat": "Warm",
       "place": 2,
       "division": "West Pacific",
@@ -268,7 +268,7 @@
       "w": 10,
       "l": 14,
       "t": 0,
-      "rank": 21,
+      "rank": 22,
       "heat": "Cool",
       "place": 3,
       "division": "West Pacific",
@@ -340,7 +340,7 @@
       "w": 13,
       "l": 10,
       "t": 0,
-      "rank": 12,
+      "rank": 13,
       "heat": "Steady",
       "place": 4,
       "division": "West Southwest",
@@ -363,13 +363,6 @@
   },
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "events": [
-    {
-      "at": "2026-11-23T13:29:15.829Z",
-      "abbr": "NY",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The Knicks have won 5 straight."
-    },
     {
       "at": "2026-11-24T05:22:34.718Z",
       "abbr": "BKN",
@@ -593,6 +586,13 @@
       "kind": "heat",
       "weight": 3,
       "text": "The Celtics are now running hot."
+    },
+    {
+      "at": "2026-12-15T02:44:08.126Z",
+      "abbr": "ORL",
+      "kind": "rank",
+      "weight": 3,
+      "text": "The Magic climbed to No. 11 in the power rankings."
     }
   ],
   "recap": {

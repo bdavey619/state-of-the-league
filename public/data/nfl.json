@@ -10,7 +10,7 @@
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-12-14T13:24:49.153Z",
+  "updatedAt": "2026-12-15T02:44:05.123Z",
   "powerSource": "CBS Sports, Pete Prisco (Week 14, Dec 8)",
   "aiStorylines": true,
   "changes": [
@@ -328,13 +328,6 @@
       "kind": "streak",
       "weight": 2,
       "text": "The Rams have won 5 straight."
-    },
-    {
-      "at": "2026-11-23T13:28:56.460Z",
-      "abbr": "SF",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The 49ers have won 3 straight."
     }
   ],
   "recap": {
@@ -398,10 +391,10 @@
             "away",
             "home"
           ],
-          "away": 0.45,
-          "home": 0.55,
-          "volume": 30152,
-          "at": "2026-12-14T13:24:49.153Z"
+          "away": 0.445,
+          "home": 0.555,
+          "volume": 33242,
+          "at": "2026-12-15T02:44:05.123Z"
         }
       },
       {
@@ -437,8 +430,8 @@
           ],
           "away": 0.355,
           "home": 0.645,
-          "volume": 17457,
-          "at": "2026-12-14T13:24:49.153Z"
+          "volume": 19873,
+          "at": "2026-12-15T02:44:05.123Z"
         }
       },
       {
@@ -470,10 +463,10 @@
             "away",
             "home"
           ],
-          "away": 0.64,
-          "home": 0.36,
-          "volume": 19325,
-          "at": "2026-12-14T13:24:49.153Z"
+          "away": 0.645,
+          "home": 0.355,
+          "volume": 23047,
+          "at": "2026-12-15T02:44:05.123Z"
         }
       },
       {
@@ -565,6 +558,28 @@
         ]
       },
       {
+        "id": "401873139",
+        "kickoff": "2026-12-22T01:15Z",
+        "network": "ESPN",
+        "away": {
+          "abbr": "NE",
+          "name": "Patriots",
+          "color": "#002244",
+          "rec": "7-6"
+        },
+        "home": {
+          "abbr": "KC",
+          "name": "Chiefs",
+          "color": "#E31837",
+          "rec": "9-4"
+        },
+        "score": 49,
+        "tier": "other",
+        "reasons": [
+          "Two winning teams"
+        ]
+      },
+      {
         "id": "401873124",
         "kickoff": "2026-12-18T01:15Z",
         "network": "Prime Video",
@@ -605,28 +620,6 @@
         "score": 44,
         "tier": "other",
         "reasons": []
-      },
-      {
-        "id": "401873136",
-        "kickoff": "2026-12-20T21:25Z",
-        "network": "CBS",
-        "away": {
-          "abbr": "DAL",
-          "name": "Cowboys",
-          "color": "#003594",
-          "rec": "5-8"
-        },
-        "home": {
-          "abbr": "LAR",
-          "name": "Rams",
-          "color": "#003594",
-          "rec": "7-6"
-        },
-        "score": 42,
-        "tier": "other",
-        "reasons": [
-          "Should be close"
-        ]
       }
     ]
   },

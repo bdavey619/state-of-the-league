@@ -1,13 +1,13 @@
 {
   "PHI": {
-    "key": "401910092|401910106",
+    "key": "401910106|401910131",
     "result": {
       "abbr": "PHI",
-      "story": "The 76ers are 18-8 and lead the East despite a +4 point differential and three straight losses.",
+      "story": "The 76ers are 18-9 despite a -28 point differential, and have lost four straight, the last 133-101 at ORL.",
       "player": {
-        "name": "Tyrese Maxey",
+        "name": "Jaylen Brown",
         "pos": "G",
-        "line": "24.6 pts per game; scored 29 vs ORL in the latest loss"
+        "line": "Targets Thursday return from a hamstring injury"
       },
       "source": "claude"
     }
@@ -26,14 +26,14 @@
     }
   },
   "TOR": {
-    "key": "401910099|401910104",
+    "key": "401910104|401910123",
     "result": {
       "abbr": "TOR",
-      "story": "The Raptors are 10-14 despite a +30 point differential, and just lost 116-110 at OKC.",
+      "story": "The Raptors are 10-15 despite a +19 point differential and have lost two straight, latest 110-99 at CHA.",
       "player": {
         "name": "Scottie Barnes",
         "pos": "F",
-        "line": "28.7 pts per game; 24 pts and 14 reb vs OKC"
+        "line": "28.7 pts per game, 29 pts vs CHA"
       },
       "source": "claude"
     }
@@ -52,27 +52,27 @@
     }
   },
   "BKN": {
-    "key": "401910098|401910105",
+    "key": "401910105|401910122",
     "result": {
       "abbr": "BKN",
-      "story": "The Nets are 8-16 with a -138 point differential, and fell to BOS 115-105 in their latest game.",
+      "story": "The Nets are 9-16 with a -136 point differential, but are 6-4 in the last 10 after beating DET 108-106.",
       "player": {
         "name": "Julius Randle",
         "pos": "F",
-        "line": "26 pts and 8 reb vs BOS; 22.6 pts per game"
+        "line": "25 pts and 11 reb vs DET, 22.7 pts per game"
       },
       "source": "claude"
     }
   },
   "DET": {
-    "key": "401910100|401910105",
+    "key": "401910105|401910119",
     "result": {
       "abbr": "DET",
-      "story": "The Pistons lead East Central at 15-9 but are 5-5 in their last 10 after losing 122-108 at IND.",
+      "story": "The Pistons are 15-10 and lead the East Central, but they have lost two straight, the latest 108-106 to BKN.",
       "player": {
         "name": "Cade Cunningham",
         "pos": "G",
-        "line": "24.2 pts, 8.3 ast a game over 15 games"
+        "line": "24.2 pts and 8.3 ast per game over 15 games"
       },
       "source": "claude"
     }
@@ -169,27 +169,27 @@
     }
   },
   "CHA": {
-    "key": "401910091|401910104",
+    "key": "401910104|401910118",
     "result": {
       "abbr": "CHA",
-      "story": "The Hornets are 6-17 and 2-8 in their last 10, but rallied from 23 down to beat WSH 96-90 on Saturday.",
+      "story": "The Hornets are 7-17 but have won 2 straight, including a rally from 23 down to beat WSH 96-90.",
       "player": {
-        "name": "Moussa Diabate",
+        "name": "Brandon Miller",
         "pos": "F",
-        "line": "10.4 reb per game; 11 pts, 10 reb vs WSH"
+        "line": "19.5 pts per game; 23 pts vs TOR in the latest win"
       },
       "source": "claude"
     }
   },
   "ORL": {
-    "key": "401910092|401910106",
+    "key": "401910106|401910121",
     "result": {
       "abbr": "ORL",
-      "story": "The Magic are 12-11 with a -18 differential, and Franz Wagner left Saturday's win with a sprained ankle.",
+      "story": "The Magic have won 2 straight to reach 13-11, but Franz Wagner has a sprained left ankle.",
       "player": {
-        "name": "Franz Wagner",
-        "pos": "F",
-        "line": "24.7 pts a game; sprained left ankle vs PHI"
+        "name": "Anthony Black",
+        "pos": "G",
+        "line": "26 pts and 8 ast vs PHI in his latest game"
       },
       "source": "claude"
     }
