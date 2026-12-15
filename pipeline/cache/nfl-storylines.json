@@ -52,14 +52,14 @@
     }
   },
   "PIT": {
-    "key": "401873107|401873123",
+    "key": "401873123|401873128",
     "result": {
       "abbr": "PIT",
-      "story": "The Steelers beat HOU 13-10 for a second straight win and are 8-4, second in the AFC North.",
+      "story": "The Steelers lost 27-9 at JAX and sit 8-5, second in the AFC North, with BAL up next.",
       "player": {
-        "name": "Mason Rudolph",
-        "pos": "QB",
-        "line": "286 YDS, 1 TD, 1 INT in the win over HOU"
+        "name": "DK Metcalf",
+        "pos": "WR",
+        "line": "91 yds on 3 catches at JAX"
       },
       "source": "claude"
     }
@@ -104,14 +104,14 @@
     }
   },
   "JAX": {
-    "key": "401873100|401873123",
+    "key": "401873123|401873132",
     "result": {
       "abbr": "JAX",
-      "story": "The Jaguars are 8-4 and lead the AFC South, but they lost 27-9 at CHI in Week 13.",
+      "story": "The Jaguars are 9-4 but QB Trevor Lawrence is in concussion protocol after the win over PIT, 27-9.",
       "player": {
-        "name": "Trevor Lawrence",
-        "pos": "QB",
-        "line": "25/31 and 258 yds vs TEN in Wk 12"
+        "name": "Bhayshul Tuten",
+        "pos": "RB",
+        "line": "20 carries, 79 yds and a TD vs PIT"
       },
       "source": "claude"
     }

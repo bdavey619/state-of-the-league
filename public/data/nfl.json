@@ -2,18 +2,25 @@
   "league": "NFL",
   "season": 2026,
   "seasonLabel": "2026",
-  "week": 14,
-  "badge": "WK 14",
-  "kicker": "Week 14 · through Sun, Dec 13",
-  "throughLabel": "through Sun, Dec 13",
+  "week": 15,
+  "badge": "WK 15",
+  "kicker": "Week 15 · through Mon, Dec 14",
+  "throughLabel": "through Mon, Dec 14",
   "formNote": "Hot/cold reads each team's last three weeks, weighting the latest game most and factoring in margin.",
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-12-15T02:44:05.123Z",
-  "powerSource": "CBS Sports, Pete Prisco (Week 14, Dec 8)",
+  "updatedAt": "2026-12-15T10:49:30.012Z",
+  "powerSource": "computed from point differential (45%), record (35%) and recent form (20%)",
   "aiStorylines": true,
   "changes": [
+    {
+      "at": "2026-12-15T10:49:30.012Z",
+      "abbr": "JAX",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Jaguars have warmed up after a rough stretch."
+    },
     {
       "at": "2026-12-14T04:24:45.712Z",
       "abbr": "DEN",
@@ -331,17 +338,11 @@
     }
   ],
   "recap": {
-    "label": "Week 13 recap",
-    "at": "2026-12-14T04:24:45.712Z",
+    "label": "Week 14 recap",
+    "at": "2026-12-15T10:49:30.012Z",
     "bullets": [
       {
-        "text": "The Broncos took over the AFC West at 10-3 on a 17th straight one-score win, with a point margin of only +37.",
-        "teams": [
-          "DEN"
-        ]
-      },
-      {
-        "text": "The Bears lead the NFC North at 11-2, with the Lions and Vikings both 10-3 and meeting next.",
+        "text": "The Bears are 11-2, but the Lions and Vikings are both 10-3 and meet next, which keeps the NFC North race alive.",
         "teams": [
           "CHI",
           "DET",
@@ -349,7 +350,14 @@
         ]
       },
       {
-        "text": "The Giants lead the NFC East at 7-5-1 despite a -22 point differential, while the 7-6 Rams carry a +52 mark.",
+        "text": "The Ravens have lost eight straight to fall to 4-9, and the Dolphins have dropped seven in a row and sit at 1-12.",
+        "teams": [
+          "BAL",
+          "MIA"
+        ]
+      },
+      {
+        "text": "The Giants lead the NFC East at 7-5-1 despite a -22 point differential, while the Rams are 7-6 with a +52 mark.",
         "teams": [
           "NYG",
           "LAR"
@@ -391,10 +399,10 @@
             "away",
             "home"
           ],
-          "away": 0.445,
-          "home": 0.555,
-          "volume": 33242,
-          "at": "2026-12-15T02:44:05.123Z"
+          "away": 0.435,
+          "home": 0.565,
+          "volume": 34260,
+          "at": "2026-12-15T10:49:30.012Z"
         }
       },
       {
@@ -413,7 +421,7 @@
           "color": "#4F2683",
           "rec": "10-3"
         },
-        "score": 80,
+        "score": 82,
         "tier": "must",
         "reasons": [
           "Top-8 vs top-8",
@@ -428,10 +436,10 @@
             "away",
             "home"
           ],
-          "away": 0.355,
-          "home": 0.645,
-          "volume": 19873,
-          "at": "2026-12-15T02:44:05.123Z"
+          "away": 0.345,
+          "home": 0.655,
+          "volume": 24922,
+          "at": "2026-12-15T10:49:30.012Z"
         }
       },
       {
@@ -450,9 +458,10 @@
           "color": "#0085CA",
           "rec": "7-6"
         },
-        "score": 56,
+        "score": 59,
         "tier": "other",
         "reasons": [
+          "Two winning teams",
           "Projected coin flip"
         ],
         "polymarket": {
@@ -465,9 +474,31 @@
           ],
           "away": 0.645,
           "home": 0.355,
-          "volume": 23047,
-          "at": "2026-12-15T02:44:05.123Z"
+          "volume": 24175,
+          "at": "2026-12-15T10:49:30.012Z"
         }
+      },
+      {
+        "id": "401873132",
+        "kickoff": "2026-12-20T18:00Z",
+        "network": "CBS",
+        "away": {
+          "abbr": "JAX",
+          "name": "Jaguars",
+          "color": "#006778",
+          "rec": "9-4"
+        },
+        "home": {
+          "abbr": "HOU",
+          "name": "Texans",
+          "color": "#03202F",
+          "rec": "5-8"
+        },
+        "score": 59,
+        "tier": "other",
+        "reasons": [
+          "Should be close"
+        ]
       },
       {
         "id": "401873137",
@@ -485,98 +516,10 @@
           "color": "#A5ACAF",
           "rec": "5-8"
         },
-        "score": 56,
-        "tier": "other",
-        "reasons": [
-          "Should be close"
-        ]
-      },
-      {
-        "id": "401873132",
-        "kickoff": "2026-12-20T18:00Z",
-        "network": "CBS",
-        "away": {
-          "abbr": "JAX",
-          "name": "Jaguars",
-          "color": "#006778",
-          "rec": "8-4"
-        },
-        "home": {
-          "abbr": "HOU",
-          "name": "Texans",
-          "color": "#03202F",
-          "rec": "5-8"
-        },
-        "score": 55,
-        "tier": "other",
-        "reasons": [
-          "Should be close"
-        ]
-      },
-      {
-        "id": "401873130",
-        "kickoff": "2026-12-20T18:00Z",
-        "network": "CBS",
-        "away": {
-          "abbr": "CLE",
-          "name": "Browns",
-          "color": "#FF3C00",
-          "rec": "8-5"
-        },
-        "home": {
-          "abbr": "NYG",
-          "name": "Giants",
-          "color": "#0B2265",
-          "rec": "7-5-1"
-        },
-        "score": 54,
-        "tier": "other",
-        "reasons": [
-          "Projected coin flip"
-        ]
-      },
-      {
-        "id": "401873123",
-        "kickoff": "2026-12-15T01:15Z",
-        "network": "ESPN",
-        "away": {
-          "abbr": "PIT",
-          "name": "Steelers",
-          "color": "#FFB612",
-          "rec": "8-4"
-        },
-        "home": {
-          "abbr": "JAX",
-          "name": "Jaguars",
-          "color": "#006778",
-          "rec": "8-4"
-        },
         "score": 52,
         "tier": "other",
         "reasons": [
-          "Two winning teams"
-        ]
-      },
-      {
-        "id": "401873139",
-        "kickoff": "2026-12-22T01:15Z",
-        "network": "ESPN",
-        "away": {
-          "abbr": "NE",
-          "name": "Patriots",
-          "color": "#002244",
-          "rec": "7-6"
-        },
-        "home": {
-          "abbr": "KC",
-          "name": "Chiefs",
-          "color": "#E31837",
-          "rec": "9-4"
-        },
-        "score": 49,
-        "tier": "other",
-        "reasons": [
-          "Two winning teams"
+          "Should be close"
         ]
       },
       {
@@ -595,11 +538,53 @@
           "color": "#0080C6",
           "rec": "2-11"
         },
-        "score": 47,
+        "score": 51,
         "tier": "other",
         "reasons": [
           "49ers have won 6 straight"
         ]
+      },
+      {
+        "id": "401873130",
+        "kickoff": "2026-12-20T18:00Z",
+        "network": "CBS",
+        "away": {
+          "abbr": "CLE",
+          "name": "Browns",
+          "color": "#FF3C00",
+          "rec": "8-5"
+        },
+        "home": {
+          "abbr": "NYG",
+          "name": "Giants",
+          "color": "#0B2265",
+          "rec": "7-5-1"
+        },
+        "score": 50,
+        "tier": "other",
+        "reasons": [
+          "Projected coin flip"
+        ]
+      },
+      {
+        "id": "401873139",
+        "kickoff": "2026-12-22T01:15Z",
+        "network": "ESPN",
+        "away": {
+          "abbr": "NE",
+          "name": "Patriots",
+          "color": "#002244",
+          "rec": "7-6"
+        },
+        "home": {
+          "abbr": "KC",
+          "name": "Chiefs",
+          "color": "#E31837",
+          "rec": "9-4"
+        },
+        "score": 48,
+        "tier": "other",
+        "reasons": []
       },
       {
         "id": "401873128",
@@ -615,11 +600,35 @@
           "abbr": "PIT",
           "name": "Steelers",
           "color": "#FFB612",
-          "rec": "8-4"
+          "rec": "8-5"
         },
-        "score": 44,
+        "score": 45,
         "tier": "other",
-        "reasons": []
+        "reasons": [
+          "Should be close"
+        ]
+      },
+      {
+        "id": "401873131",
+        "kickoff": "2026-12-20T18:00Z",
+        "network": "CBS",
+        "away": {
+          "abbr": "IND",
+          "name": "Colts",
+          "color": "#002C5F",
+          "rec": "4-9"
+        },
+        "home": {
+          "abbr": "TEN",
+          "name": "Titans",
+          "color": "#4B92DB",
+          "rec": "2-11"
+        },
+        "score": 43,
+        "tier": "other",
+        "reasons": [
+          "Projected coin flip"
+        ]
       }
     ]
   },
@@ -692,7 +701,7 @@
               "t": 0,
               "pf": 291,
               "pa": 286,
-              "rank": 16,
+              "rank": 14,
               "heat": "Warm",
               "last3": [
                 {
@@ -790,7 +799,7 @@
               "t": 0,
               "pf": 202,
               "pa": 343,
-              "rank": 31,
+              "rank": 32,
               "heat": "Cold",
               "last3": [
                 {
@@ -893,21 +902,13 @@
               "name": "Steelers",
               "color": "#FFB612",
               "w": 8,
-              "l": 4,
+              "l": 5,
               "t": 0,
-              "pf": 254,
-              "pa": 216,
-              "rank": 11,
-              "heat": "Warm",
+              "pf": 263,
+              "pa": 243,
+              "rank": 12,
+              "heat": "Steady",
               "last3": [
-                {
-                  "week": 11,
-                  "result": "L",
-                  "for": 16,
-                  "against": 19,
-                  "opp": "PHI",
-                  "home": false
-                },
                 {
                   "week": 12,
                   "result": "W",
@@ -923,19 +924,27 @@
                   "against": 10,
                   "opp": "HOU",
                   "home": true
+                },
+                {
+                  "week": 14,
+                  "result": "L",
+                  "for": 9,
+                  "against": 27,
+                  "opp": "JAX",
+                  "home": false
                 }
               ],
-              "story": "The Steelers beat HOU 13-10 for a second straight win and are 8-4, second in the AFC North.",
+              "story": "The Steelers lost 27-9 at JAX and sit 8-5, second in the AFC North, with BAL up next.",
               "player": {
-                "name": "Mason Rudolph",
-                "pos": "QB",
-                "line": "286 YDS, 1 TD, 1 INT in the win over HOU"
+                "name": "DK Metcalf",
+                "pos": "WR",
+                "line": "91 yds on 3 catches at JAX"
               },
               "next": {
-                "opp": "JAX",
-                "home": false,
-                "kickoff": "2026-12-15T01:15Z",
-                "network": "ESPN"
+                "opp": "BAL",
+                "home": true,
+                "kickoff": "2026-12-20T18:00Z",
+                "network": "CBS"
               }
             },
             {
@@ -948,7 +957,7 @@
               "t": 0,
               "pf": 255,
               "pa": 259,
-              "rank": 12,
+              "rank": 11,
               "heat": "Warm",
               "last3": [
                 {
@@ -999,7 +1008,7 @@
               "t": 0,
               "pf": 297,
               "pa": 353,
-              "rank": 26,
+              "rank": 25,
               "heat": "Cool",
               "last3": [
                 {
@@ -1046,22 +1055,14 @@
               "city": "Jacksonville",
               "name": "Jaguars",
               "color": "#006778",
-              "w": 8,
+              "w": 9,
               "l": 4,
               "t": 0,
-              "pf": 333,
-              "pa": 214,
-              "rank": 9,
-              "heat": "Cool",
+              "pf": 360,
+              "pa": 223,
+              "rank": 4,
+              "heat": "Warm",
               "last3": [
-                {
-                  "week": 11,
-                  "result": "L",
-                  "for": 18,
-                  "against": 23,
-                  "opp": "NYG",
-                  "home": false
-                },
                 {
                   "week": 12,
                   "result": "W",
@@ -1077,19 +1078,27 @@
                   "against": 27,
                   "opp": "CHI",
                   "home": false
+                },
+                {
+                  "week": 14,
+                  "result": "W",
+                  "for": 27,
+                  "against": 9,
+                  "opp": "PIT",
+                  "home": true
                 }
               ],
-              "story": "The Jaguars are 8-4 and lead the AFC South, but they lost 27-9 at CHI in Week 13.",
+              "story": "The Jaguars are 9-4 but QB Trevor Lawrence is in concussion protocol after the win over PIT, 27-9.",
               "player": {
-                "name": "Trevor Lawrence",
-                "pos": "QB",
-                "line": "25/31 and 258 yds vs TEN in Wk 12"
+                "name": "Bhayshul Tuten",
+                "pos": "RB",
+                "line": "20 carries, 79 yds and a TD vs PIT"
               },
               "next": {
-                "opp": "PIT",
-                "home": true,
-                "kickoff": "2026-12-15T01:15Z",
-                "network": "ESPN"
+                "opp": "HOU",
+                "home": false,
+                "kickoff": "2026-12-20T18:00Z",
+                "network": "CBS"
               }
             },
             {
@@ -1102,7 +1111,7 @@
               "t": 0,
               "pf": 314,
               "pa": 280,
-              "rank": 18,
+              "rank": 19,
               "heat": "Cool",
               "last3": [
                 {
@@ -1153,7 +1162,7 @@
               "t": 0,
               "pf": 268,
               "pa": 331,
-              "rank": 30,
+              "rank": 22,
               "heat": "Warm",
               "last3": [
                 {
@@ -1200,7 +1209,7 @@
               "t": 0,
               "pf": 268,
               "pa": 378,
-              "rank": 29,
+              "rank": 30,
               "heat": "Cool",
               "last3": [
                 {
@@ -1256,7 +1265,7 @@
               "t": 0,
               "pf": 306,
               "pa": 269,
-              "rank": 4,
+              "rank": 9,
               "heat": "Warm",
               "last3": [
                 {
@@ -1307,7 +1316,7 @@
               "t": 0,
               "pf": 318,
               "pa": 216,
-              "rank": 5,
+              "rank": 10,
               "heat": "Cool",
               "last3": [
                 {
@@ -1358,7 +1367,7 @@
               "t": 0,
               "pf": 309,
               "pa": 381,
-              "rank": 22,
+              "rank": 24,
               "heat": "Cool",
               "last3": [
                 {
@@ -1405,7 +1414,7 @@
               "t": 0,
               "pf": 231,
               "pa": 339,
-              "rank": 32,
+              "rank": 27,
               "heat": "Steady",
               "last3": [
                 {
@@ -1467,7 +1476,7 @@
               "t": 1,
               "pf": 293,
               "pa": 315,
-              "rank": 15,
+              "rank": 20,
               "heat": "Cool",
               "last3": [
                 {
@@ -1518,7 +1527,7 @@
               "t": 1,
               "pf": 287,
               "pa": 306,
-              "rank": 19,
+              "rank": 17,
               "heat": "Warm",
               "last3": [
                 {
@@ -1569,7 +1578,7 @@
               "t": 0,
               "pf": 385,
               "pa": 387,
-              "rank": 20,
+              "rank": 21,
               "heat": "Cool",
               "last3": [
                 {
@@ -1620,7 +1629,7 @@
               "t": 0,
               "pf": 244,
               "pa": 341,
-              "rank": 24,
+              "rank": 26,
               "heat": "Cool",
               "last3": [
                 {
@@ -1778,7 +1787,7 @@
               "t": 0,
               "pf": 254,
               "pa": 201,
-              "rank": 7,
+              "rank": 5,
               "heat": "Hot",
               "last3": [
                 {
@@ -1829,7 +1838,7 @@
               "t": 0,
               "pf": 309,
               "pa": 307,
-              "rank": 14,
+              "rank": 16,
               "heat": "Steady",
               "last3": [
                 {
@@ -1885,7 +1894,7 @@
               "t": 0,
               "pf": 361,
               "pa": 354,
-              "rank": 17,
+              "rank": 13,
               "heat": "Warm",
               "last3": [
                 {
@@ -1936,7 +1945,7 @@
               "t": 0,
               "pf": 296,
               "pa": 291,
-              "rank": 21,
+              "rank": 18,
               "heat": "Warm",
               "last3": [
                 {
@@ -1987,7 +1996,7 @@
               "t": 0,
               "pf": 279,
               "pa": 361,
-              "rank": 27,
+              "rank": 29,
               "heat": "Cold",
               "last3": [
                 {
@@ -2038,7 +2047,7 @@
               "t": 0,
               "pf": 240,
               "pa": 333,
-              "rank": 25,
+              "rank": 31,
               "heat": "Cold",
               "last3": [
                 {
@@ -2145,7 +2154,7 @@
               "t": 0,
               "pf": 314,
               "pa": 215,
-              "rank": 10,
+              "rank": 7,
               "heat": "Hot",
               "last3": [
                 {
@@ -2196,7 +2205,7 @@
               "t": 0,
               "pf": 296,
               "pa": 244,
-              "rank": 13,
+              "rank": 15,
               "heat": "Cool",
               "last3": [
                 {
