@@ -10,8 +10,8 @@
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-12-15T10:49:30.012Z",
-  "powerSource": "computed from point differential (45%), record (35%) and recent form (20%)",
+  "updatedAt": "2026-12-15T13:25:26.154Z",
+  "powerSource": "ESPN NFL Nation (Week 15, Dec 15)",
   "aiStorylines": true,
   "changes": [
     {
@@ -401,8 +401,8 @@
           ],
           "away": 0.435,
           "home": 0.565,
-          "volume": 34260,
-          "at": "2026-12-15T10:49:30.012Z"
+          "volume": 34710,
+          "at": "2026-12-15T13:25:26.154Z"
         }
       },
       {
@@ -421,7 +421,7 @@
           "color": "#4F2683",
           "rec": "10-3"
         },
-        "score": 82,
+        "score": 83,
         "tier": "must",
         "reasons": [
           "Top-8 vs top-8",
@@ -438,8 +438,8 @@
           ],
           "away": 0.345,
           "home": 0.655,
-          "volume": 24922,
-          "at": "2026-12-15T10:49:30.012Z"
+          "volume": 28651,
+          "at": "2026-12-15T13:25:26.154Z"
         }
       },
       {
@@ -458,10 +458,9 @@
           "color": "#0085CA",
           "rec": "7-6"
         },
-        "score": 59,
+        "score": 57,
         "tier": "other",
         "reasons": [
-          "Two winning teams",
           "Projected coin flip"
         ],
         "polymarket": {
@@ -474,8 +473,8 @@
           ],
           "away": 0.645,
           "home": 0.355,
-          "volume": 24175,
-          "at": "2026-12-15T10:49:30.012Z"
+          "volume": 24469,
+          "at": "2026-12-15T13:25:26.154Z"
         }
       },
       {
@@ -494,7 +493,7 @@
           "color": "#03202F",
           "rec": "5-8"
         },
-        "score": 59,
+        "score": 56,
         "tier": "other",
         "reasons": [
           "Should be close"
@@ -516,32 +515,10 @@
           "color": "#A5ACAF",
           "rec": "5-8"
         },
-        "score": 52,
+        "score": 54,
         "tier": "other",
         "reasons": [
           "Should be close"
-        ]
-      },
-      {
-        "id": "401873124",
-        "kickoff": "2026-12-18T01:15Z",
-        "network": "Prime Video",
-        "away": {
-          "abbr": "SF",
-          "name": "49ers",
-          "color": "#AA0000",
-          "rec": "12-1"
-        },
-        "home": {
-          "abbr": "LAC",
-          "name": "Chargers",
-          "color": "#0080C6",
-          "rec": "2-11"
-        },
-        "score": 51,
-        "tier": "other",
-        "reasons": [
-          "49ers have won 6 straight"
         ]
       },
       {
@@ -560,10 +537,32 @@
           "color": "#0B2265",
           "rec": "7-5-1"
         },
-        "score": 50,
+        "score": 53,
         "tier": "other",
         "reasons": [
           "Projected coin flip"
+        ]
+      },
+      {
+        "id": "401873124",
+        "kickoff": "2026-12-18T01:15Z",
+        "network": "Prime Video",
+        "away": {
+          "abbr": "SF",
+          "name": "49ers",
+          "color": "#AA0000",
+          "rec": "12-1"
+        },
+        "home": {
+          "abbr": "LAC",
+          "name": "Chargers",
+          "color": "#0080C6",
+          "rec": "2-11"
+        },
+        "score": 48,
+        "tier": "other",
+        "reasons": [
+          "49ers have won 6 straight"
         ]
       },
       {
@@ -602,32 +601,32 @@
           "color": "#FFB612",
           "rec": "8-5"
         },
-        "score": 45,
+        "score": 43,
         "tier": "other",
         "reasons": [
           "Should be close"
         ]
       },
       {
-        "id": "401873131",
-        "kickoff": "2026-12-20T18:00Z",
+        "id": "401873136",
+        "kickoff": "2026-12-20T21:25Z",
         "network": "CBS",
         "away": {
-          "abbr": "IND",
-          "name": "Colts",
-          "color": "#002C5F",
-          "rec": "4-9"
+          "abbr": "DAL",
+          "name": "Cowboys",
+          "color": "#003594",
+          "rec": "5-8"
         },
         "home": {
-          "abbr": "TEN",
-          "name": "Titans",
-          "color": "#4B92DB",
-          "rec": "2-11"
+          "abbr": "LAR",
+          "name": "Rams",
+          "color": "#003594",
+          "rec": "7-6"
         },
-        "score": 43,
+        "score": 42,
         "tier": "other",
         "reasons": [
-          "Projected coin flip"
+          "Should be close"
         ]
       }
     ]
@@ -650,7 +649,7 @@
               "t": 0,
               "pf": 390,
               "pa": 281,
-              "rank": 3,
+              "rank": 2,
               "heat": "Warm",
               "last3": [
                 {
@@ -701,7 +700,7 @@
               "t": 0,
               "pf": 291,
               "pa": 286,
-              "rank": 14,
+              "rank": 17,
               "heat": "Warm",
               "last3": [
                 {
@@ -855,7 +854,7 @@
               "t": 0,
               "pf": 357,
               "pa": 271,
-              "rank": 8,
+              "rank": 7,
               "heat": "Warm",
               "last3": [
                 {
@@ -906,7 +905,7 @@
               "t": 0,
               "pf": 263,
               "pa": 243,
-              "rank": 12,
+              "rank": 14,
               "heat": "Steady",
               "last3": [
                 {
@@ -957,7 +956,7 @@
               "t": 0,
               "pf": 255,
               "pa": 259,
-              "rank": 11,
+              "rank": 13,
               "heat": "Warm",
               "last3": [
                 {
@@ -1008,7 +1007,7 @@
               "t": 0,
               "pf": 297,
               "pa": 353,
-              "rank": 25,
+              "rank": 26,
               "heat": "Cool",
               "last3": [
                 {
@@ -1060,7 +1059,7 @@
               "t": 0,
               "pf": 360,
               "pa": 223,
-              "rank": 4,
+              "rank": 9,
               "heat": "Warm",
               "last3": [
                 {
@@ -1162,7 +1161,7 @@
               "t": 0,
               "pf": 268,
               "pa": 331,
-              "rank": 22,
+              "rank": 28,
               "heat": "Warm",
               "last3": [
                 {
@@ -1265,7 +1264,7 @@
               "t": 0,
               "pf": 306,
               "pa": 269,
-              "rank": 9,
+              "rank": 8,
               "heat": "Warm",
               "last3": [
                 {
@@ -1316,7 +1315,7 @@
               "t": 0,
               "pf": 318,
               "pa": 216,
-              "rank": 10,
+              "rank": 6,
               "heat": "Cool",
               "last3": [
                 {
@@ -1367,7 +1366,7 @@
               "t": 0,
               "pf": 309,
               "pa": 381,
-              "rank": 24,
+              "rank": 22,
               "heat": "Cool",
               "last3": [
                 {
@@ -1414,7 +1413,7 @@
               "t": 0,
               "pf": 231,
               "pa": 339,
-              "rank": 27,
+              "rank": 31,
               "heat": "Steady",
               "last3": [
                 {
@@ -1476,7 +1475,7 @@
               "t": 1,
               "pf": 293,
               "pa": 315,
-              "rank": 20,
+              "rank": 15,
               "heat": "Cool",
               "last3": [
                 {
@@ -1527,7 +1526,7 @@
               "t": 1,
               "pf": 287,
               "pa": 306,
-              "rank": 17,
+              "rank": 18,
               "heat": "Warm",
               "last3": [
                 {
@@ -1629,7 +1628,7 @@
               "t": 0,
               "pf": 244,
               "pa": 341,
-              "rank": 26,
+              "rank": 24,
               "heat": "Cool",
               "last3": [
                 {
@@ -1685,7 +1684,7 @@
               "t": 0,
               "pf": 357,
               "pa": 264,
-              "rank": 2,
+              "rank": 3,
               "heat": "Hot",
               "last3": [
                 {
@@ -1736,7 +1735,7 @@
               "t": 0,
               "pf": 374,
               "pa": 295,
-              "rank": 6,
+              "rank": 4,
               "heat": "Warm",
               "last3": [
                 {
@@ -1838,7 +1837,7 @@
               "t": 0,
               "pf": 309,
               "pa": 307,
-              "rank": 16,
+              "rank": 12,
               "heat": "Steady",
               "last3": [
                 {
@@ -1894,7 +1893,7 @@
               "t": 0,
               "pf": 361,
               "pa": 354,
-              "rank": 13,
+              "rank": 16,
               "heat": "Warm",
               "last3": [
                 {
@@ -1945,7 +1944,7 @@
               "t": 0,
               "pf": 296,
               "pa": 291,
-              "rank": 18,
+              "rank": 20,
               "heat": "Warm",
               "last3": [
                 {
@@ -2047,7 +2046,7 @@
               "t": 0,
               "pf": 240,
               "pa": 333,
-              "rank": 31,
+              "rank": 25,
               "heat": "Cold",
               "last3": [
                 {
@@ -2154,7 +2153,7 @@
               "t": 0,
               "pf": 314,
               "pa": 215,
-              "rank": 7,
+              "rank": 10,
               "heat": "Hot",
               "last3": [
                 {
@@ -2205,7 +2204,7 @@
               "t": 0,
               "pf": 296,
               "pa": 244,
-              "rank": 15,
+              "rank": 11,
               "heat": "Cool",
               "last3": [
                 {
@@ -2256,7 +2255,7 @@
               "t": 0,
               "pf": 247,
               "pa": 388,
-              "rank": 28,
+              "rank": 27,
               "heat": "Cool",
               "last3": [
                 {
