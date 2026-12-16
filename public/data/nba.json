@@ -10,7 +10,7 @@
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-16T06:33:57.300Z",
+  "updatedAt": "2026-12-16T09:31:40.901Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -289,8 +289,8 @@
           ],
           "away": 0.425,
           "home": 0.575,
-          "volume": 28988,
-          "at": "2026-12-16T06:33:57.300Z"
+          "volume": 31678,
+          "at": "2026-12-16T09:31:40.901Z"
         }
       },
       {
@@ -323,45 +323,10 @@
             "away",
             "home"
           ],
-          "away": 0.525,
-          "home": 0.475,
-          "volume": 34711,
-          "at": "2026-12-16T06:33:57.300Z"
-        }
-      },
-      {
-        "id": "401910116",
-        "kickoff": "2026-12-16T04:00Z",
-        "network": "NBC",
-        "away": {
-          "abbr": "DEN",
-          "name": "Nuggets",
-          "color": "#0E2240",
-          "rec": "13-10"
-        },
-        "home": {
-          "abbr": "POR",
-          "name": "Trail Blazers",
-          "color": "#E03A3E",
-          "rec": "15-10"
-        },
-        "score": 57,
-        "tier": "other",
-        "reasons": [
-          "Jokic vs Avdija"
-        ],
-        "polymarket": {
-          "url": "https://polymarket.com/event/nba-den-por-2026-12-15",
-          "slug": "nba-den-por-2026-12-15",
-          "marketSlug": "nba-den-por-2026-12-15",
-          "sides": [
-            "away",
-            "home"
-          ],
-          "away": 0.985,
-          "home": 0.016,
-          "volume": 4376483,
-          "at": "2026-12-16T06:33:57.300Z"
+          "away": 0.515,
+          "home": 0.485,
+          "volume": 41533,
+          "at": "2026-12-16T09:31:40.901Z"
         }
       },
       {
@@ -385,7 +350,20 @@
         "reasons": [
           "Top-8 vs top-8",
           "Giannis Antetokounmpo"
-        ]
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nba-mia-mem-2026-12-16",
+          "slug": "nba-mia-mem-2026-12-16",
+          "marketSlug": "nba-mia-mem-2026-12-16",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.545,
+          "home": 0.455,
+          "volume": 35323,
+          "at": "2026-12-16T09:31:40.901Z"
+        }
       },
       {
         "id": "401910132",
@@ -401,9 +379,9 @@
           "abbr": "DEN",
           "name": "Nuggets",
           "color": "#0E2240",
-          "rec": "13-10"
+          "rec": "14-10"
         },
-        "score": 55,
+        "score": 56,
         "tier": "other",
         "reasons": [
           "Projected coin flip",
@@ -464,7 +442,7 @@
           "abbr": "POR",
           "name": "Trail Blazers",
           "color": "#E03A3E",
-          "rec": "15-10"
+          "rec": "15-11"
         },
         "home": {
           "abbr": "IND",
@@ -472,7 +450,7 @@
           "color": "#FDBB30",
           "rec": "10-15"
         },
-        "score": 52,
+        "score": 51,
         "tier": "other",
         "reasons": [
           "Projected coin flip",
@@ -524,6 +502,29 @@
           "Projected coin flip",
           "Pascal Siakam"
         ]
+      },
+      {
+        "id": "401910126",
+        "kickoff": "2026-12-17T01:00Z",
+        "network": "GCSEN",
+        "away": {
+          "abbr": "NY",
+          "name": "Knicks",
+          "color": "#F58426",
+          "rec": "14-12"
+        },
+        "home": {
+          "abbr": "NO",
+          "name": "Pelicans",
+          "color": "#0C2340",
+          "rec": "8-19"
+        },
+        "score": 44,
+        "tier": "other",
+        "reasons": [
+          "Projected coin flip",
+          "Towns vs Williamson"
+        ]
       }
     ]
   },
@@ -572,12 +573,12 @@
       "name": "Nikola Jokic",
       "pos": "C",
       "team": "DEN",
-      "gp": 23,
-      "ppg": 23.8,
-      "rpg": 10.7,
-      "apg": 8.9,
-      "ts": 61.5,
-      "gs": 22.9,
+      "gp": 24,
+      "ppg": 24.1,
+      "rpg": 10.4,
+      "apg": 8.8,
+      "ts": 61.2,
+      "gs": 22.8,
       "trend": "flat"
     },
     {
@@ -621,19 +622,6 @@
     },
     {
       "rank": 8,
-      "name": "Jamal Murray",
-      "pos": "G",
-      "team": "DEN",
-      "gp": 22,
-      "ppg": 25.9,
-      "rpg": 4.5,
-      "apg": 5.3,
-      "ts": 65.2,
-      "gs": 21.3,
-      "trend": "flat"
-    },
-    {
-      "rank": 9,
       "name": "Anthony Davis",
       "pos": "F",
       "team": "WSH",
@@ -646,7 +634,7 @@
       "trend": "flat"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "name": "Alperen Sengun",
       "pos": "C",
       "team": "HOU",
@@ -656,6 +644,19 @@
       "apg": 7.5,
       "ts": 62.7,
       "gs": 21,
+      "trend": "flat"
+    },
+    {
+      "rank": 10,
+      "name": "Jamal Murray",
+      "pos": "G",
+      "team": "DEN",
+      "gp": 23,
+      "ppg": 25.6,
+      "rpg": 4.3,
+      "apg": 5.1,
+      "ts": 65.3,
+      "gs": 20.9,
       "trend": "flat"
     },
     {
@@ -798,7 +799,7 @@
               "t": 0,
               "pf": 3004,
               "pa": 3032,
-              "rank": 16,
+              "rank": 17,
               "heat": "Cool",
               "seed": 3,
               "form": "4-6",
@@ -1354,7 +1355,7 @@
               "t": 0,
               "pf": 2853,
               "pa": 2804,
-              "rank": 12,
+              "rank": 11,
               "heat": "Steady",
               "seed": 5,
               "form": "6-4",
@@ -1408,7 +1409,7 @@
               "t": 0,
               "pf": 2624,
               "pa": 2610,
-              "rank": 11,
+              "rank": 10,
               "heat": "Warm",
               "seed": 6,
               "form": "7-3",
@@ -1627,82 +1628,73 @@
               }
             },
             {
+              "abbr": "DEN",
+              "city": "Denver",
+              "name": "Nuggets",
+              "color": "#0E2240",
+              "w": 14,
+              "l": 10,
+              "t": 0,
+              "pf": 2772,
+              "pa": 2782,
+              "rank": 16,
+              "heat": "Steady",
+              "seed": 7,
+              "form": "5-5",
+              "trend": [
+                -1,
+                0,
+                -1,
+                0,
+                1,
+                0,
+                1,
+                2,
+                1,
+                2,
+                3,
+                2,
+                3,
+                4,
+                5,
+                4,
+                5,
+                4,
+                3,
+                2,
+                3,
+                2,
+                3,
+                4
+              ],
+              "story": "The Nuggets are 14-10 despite a -10 point differential, and beat POR 120-111 for their second straight win.",
+              "player": {
+                "name": "Nikola Jokic",
+                "pos": "C",
+                "line": "30 pts before ejection at POR; 8.8 ast per game"
+              },
+              "next": {
+                "opp": "ATL",
+                "home": true,
+                "kickoff": "2026-12-18T02:00Z",
+                "network": ""
+              }
+            },
+            {
               "abbr": "POR",
               "city": "Portland",
               "name": "Trail Blazers",
               "color": "#E03A3E",
               "w": 15,
-              "l": 10,
+              "l": 11,
               "t": 0,
-              "pf": 2849,
-              "pa": 2764,
-              "rank": 10,
-              "heat": "Steady",
-              "seed": 6,
-              "form": "5-5",
-              "trend": [
-                1,
-                2,
-                3,
-                2,
-                3,
-                4,
-                5,
-                4,
-                3,
-                4,
-                5,
-                6,
-                5,
-                4,
-                5,
-                4,
-                5,
-                6,
-                7,
-                8,
-                7,
-                8,
-                7,
-                6,
-                5
-              ],
-              "story": "The Trail Blazers are 15-10 but have lost three straight, the latest 121-114 to ATL.",
-              "player": {
-                "name": "Deni Avdija",
-                "pos": "F",
-                "line": "25 pts, 8 reb and 11 ast vs ATL"
-              },
-              "next": {
-                "opp": "DEN",
-                "home": true,
-                "kickoff": "2026-12-16T04:00Z",
-                "network": "NBC"
-              }
-            },
-            {
-              "abbr": "DEN",
-              "city": "Denver",
-              "name": "Nuggets",
-              "color": "#0E2240",
-              "w": 13,
-              "l": 10,
-              "t": 0,
-              "pf": 2652,
-              "pa": 2671,
-              "rank": 17,
+              "pf": 2960,
+              "pa": 2884,
+              "rank": 12,
               "heat": "Steady",
               "seed": 8,
               "form": "5-5",
               "trend": [
-                -1,
-                0,
-                -1,
-                0,
-                1,
-                0,
-                1,
-                2,
                 1,
                 2,
                 3,
@@ -1711,25 +1703,36 @@
                 4,
                 5,
                 4,
+                3,
+                4,
+                5,
+                6,
                 5,
                 4,
-                3,
-                2,
-                3,
-                2,
-                3
+                5,
+                4,
+                5,
+                6,
+                7,
+                8,
+                7,
+                8,
+                7,
+                6,
+                5,
+                4
               ],
-              "story": "The Nuggets are 13-10 despite being outscored by 19 points, and beat UTAH 137-123 on Dec 12.",
+              "story": "The Trail Blazers have lost 4 straight, most recently 120-111 to DEN, but are still 15-11.",
               "player": {
-                "name": "Nikola Jokic",
-                "pos": "C",
-                "line": "23.8 pts, 10.7 reb, 8.9 ast per game"
+                "name": "Deni Avdija",
+                "pos": "F",
+                "line": "24.1 pts, 7.1 reb, 6.2 ast per game this season"
               },
               "next": {
-                "opp": "POR",
+                "opp": "IND",
                 "home": false,
-                "kickoff": "2026-12-16T04:00Z",
-                "network": "NBC"
+                "kickoff": "2026-12-18T00:00Z",
+                "network": "BlazerVision"
               }
             },
             {
@@ -2300,7 +2303,7 @@
               "pa": 2679,
               "rank": 9,
               "heat": "Warm",
-              "seed": 7,
+              "seed": 6,
               "form": "7-3",
               "trend": [
                 -1,
