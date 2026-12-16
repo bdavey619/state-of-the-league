@@ -10,7 +10,7 @@
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-15T15:29:18.478Z",
+  "updatedAt": "2026-12-16T02:39:21.196Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -287,10 +287,10 @@
             "away",
             "home"
           ],
-          "away": 0.425,
-          "home": 0.575,
-          "volume": 5547,
-          "at": "2026-12-15T15:29:18.478Z"
+          "away": 0.445,
+          "home": 0.555,
+          "volume": 19427,
+          "at": "2026-12-16T02:39:21.196Z"
         }
       },
       {
@@ -325,8 +325,8 @@
           ],
           "away": 0.52,
           "home": 0.48,
-          "volume": 7073,
-          "at": "2026-12-15T15:29:18.478Z"
+          "volume": 16120,
+          "at": "2026-12-16T02:39:21.196Z"
         }
       },
       {
@@ -358,10 +358,10 @@
             "away",
             "home"
           ],
-          "away": 0.545,
-          "home": 0.455,
-          "volume": 113399,
-          "at": "2026-12-15T15:29:18.478Z"
+          "away": 0.555,
+          "home": 0.445,
+          "volume": 412877,
+          "at": "2026-12-16T02:39:21.196Z"
         }
       },
       {
@@ -388,6 +388,52 @@
         ]
       },
       {
+        "id": "401910132",
+        "kickoff": "2026-12-18T02:00Z",
+        "network": "",
+        "away": {
+          "abbr": "ATL",
+          "name": "Hawks",
+          "color": "#E03A3E",
+          "rec": "15-10"
+        },
+        "home": {
+          "abbr": "DEN",
+          "name": "Nuggets",
+          "color": "#0E2240",
+          "rec": "13-10"
+        },
+        "score": 55,
+        "tier": "other",
+        "reasons": [
+          "Projected coin flip",
+          "Nikola Jokic"
+        ]
+      },
+      {
+        "id": "401910131",
+        "kickoff": "2026-12-18T00:00Z",
+        "network": "NBA TV",
+        "away": {
+          "abbr": "DAL",
+          "name": "Mavericks",
+          "color": "#00538C",
+          "rec": "14-10"
+        },
+        "home": {
+          "abbr": "PHI",
+          "name": "76ers",
+          "color": "#006BB6",
+          "rec": "18-9"
+        },
+        "score": 54,
+        "tier": "other",
+        "reasons": [
+          "Projected coin flip",
+          "Flagg vs Maxey"
+        ]
+      },
+      {
         "id": "401910122",
         "kickoff": "2026-12-17T00:30Z",
         "network": "DAZN (YES)",
@@ -408,6 +454,29 @@
         "reasons": [
           "Projected coin flip",
           "Flagg vs Randle"
+        ]
+      },
+      {
+        "id": "401910130",
+        "kickoff": "2026-12-18T00:00Z",
+        "network": "BlazerVision",
+        "away": {
+          "abbr": "POR",
+          "name": "Trail Blazers",
+          "color": "#E03A3E",
+          "rec": "15-10"
+        },
+        "home": {
+          "abbr": "IND",
+          "name": "Pacers",
+          "color": "#FDBB30",
+          "rec": "10-15"
+        },
+        "score": 52,
+        "tier": "other",
+        "reasons": [
+          "Projected coin flip",
+          "Avdija vs Siakam"
         ]
       },
       {
@@ -454,74 +523,6 @@
         "reasons": [
           "Celtics have won 7 straight",
           "Davis vs Tatum"
-        ]
-      },
-      {
-        "id": "401910120",
-        "kickoff": "2026-12-17T00:00Z",
-        "network": "DAZN IND",
-        "away": {
-          "abbr": "GS",
-          "name": "Warriors",
-          "color": "#1D428A",
-          "rec": "14-11"
-        },
-        "home": {
-          "abbr": "IND",
-          "name": "Pacers",
-          "color": "#FDBB30",
-          "rec": "10-15"
-        },
-        "score": 45,
-        "tier": "other",
-        "reasons": [
-          "Projected coin flip",
-          "Pascal Siakam"
-        ]
-      },
-      {
-        "id": "401910126",
-        "kickoff": "2026-12-17T01:00Z",
-        "network": "GCSEN",
-        "away": {
-          "abbr": "NY",
-          "name": "Knicks",
-          "color": "#F58426",
-          "rec": "14-12"
-        },
-        "home": {
-          "abbr": "NO",
-          "name": "Pelicans",
-          "color": "#0C2340",
-          "rec": "8-19"
-        },
-        "score": 44,
-        "tier": "other",
-        "reasons": [
-          "Projected coin flip",
-          "Towns vs Williamson"
-        ]
-      },
-      {
-        "id": "401910119",
-        "kickoff": "2026-12-17T00:00Z",
-        "network": "Suns Live",
-        "away": {
-          "abbr": "PHX",
-          "name": "Suns",
-          "color": "#E56020",
-          "rec": "11-14"
-        },
-        "home": {
-          "abbr": "DET",
-          "name": "Pistons",
-          "color": "#C8102E",
-          "rec": "15-10"
-        },
-        "score": 40,
-        "tier": "other",
-        "reasons": [
-          "Booker vs Cunningham"
         ]
       }
     ]
