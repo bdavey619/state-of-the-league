@@ -78,14 +78,14 @@
     }
   },
   "CLE": {
-    "key": "401910093|401910115",
+    "key": "401910115|401910121",
     "result": {
       "abbr": "CLE",
-      "story": "The Cavaliers are 2-8 in their last 10 and 10-15 overall, most recently losing 116-106 to GS.",
+      "story": "The Cavaliers have lost four straight and are 2-8 in their last 10, falling 117-113 to SA on Dec 15.",
       "player": {
         "name": "Donovan Mitchell",
         "pos": "G",
-        "line": "38 pts vs GS; 25.6 per game this season"
+        "line": "25.5 pts per game; 23 pts and 7 ast vs SA"
       },
       "source": "claude"
     }
@@ -338,14 +338,14 @@
     }
   },
   "SA": {
-    "key": "401910102|401910115",
+    "key": "401910115|401910123",
     "result": {
       "abbr": "SA",
-      "story": "The Spurs are 21-6 with the NBA's best point differential (+9.7), but De'Aaron Fox is out several weeks.",
+      "story": "The Spurs are 22-6 and lead the West, with a +9.5 point differential and a 117-113 win at CLE.",
       "player": {
         "name": "Victor Wembanyama",
         "pos": "F",
-        "line": "46 pts, 15 reb and 8 ast vs LAC in an overtime win"
+        "line": "39 pts and 12 reb vs CLE, 19 pts in the 4th"
       },
       "source": "claude"
     }

@@ -84,28 +84,28 @@
       "pct": 0.4,
       "seed": 9
     },
-    "CLE": {
-      "w": 10,
-      "l": 15,
-      "t": 0,
-      "rank": 23,
-      "heat": "Cold",
-      "place": 3,
-      "division": "East Central",
-      "streak": "L3",
-      "pct": 0.4,
-      "seed": 10
-    },
     "CHI": {
       "w": 10,
       "l": 15,
       "t": 0,
       "rank": 21,
       "heat": "Steady",
-      "place": 4,
+      "place": 3,
       "division": "East Central",
       "streak": "L1",
       "pct": 0.4,
+      "seed": 10
+    },
+    "CLE": {
+      "w": 10,
+      "l": 16,
+      "t": 0,
+      "rank": 23,
+      "heat": "Cold",
+      "place": 4,
+      "division": "East Central",
+      "streak": "L4",
+      "pct": 0.38461538461538464,
       "seed": 11
     },
     "MIL": {
@@ -301,15 +301,15 @@
       "seed": 15
     },
     "SA": {
-      "w": 21,
+      "w": 22,
       "l": 6,
       "t": 0,
       "rank": 2,
       "heat": "Warm",
       "place": 1,
       "division": "West Southwest",
-      "streak": "W1",
-      "pct": 0.7777777777777778,
+      "streak": "W2",
+      "pct": 0.7857142857142857,
       "seed": 1
     },
     "HOU": {

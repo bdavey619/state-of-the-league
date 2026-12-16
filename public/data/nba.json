@@ -4,13 +4,13 @@
   "seasonLabel": "2026-27",
   "week": null,
   "badge": "2026-27",
-  "kicker": "2026-27 · through Mon, Dec 14",
-  "throughLabel": "through Mon, Dec 14",
+  "kicker": "2026-27 · through Tue, Dec 15",
+  "throughLabel": "through Tue, Dec 15",
   "formNote": "Hot/cold reads each team's last 10 games, weighting recent games more and factoring in margin.",
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-16T02:39:21.196Z",
+  "updatedAt": "2026-12-16T06:33:57.300Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -287,10 +287,10 @@
             "away",
             "home"
           ],
-          "away": 0.445,
-          "home": 0.555,
-          "volume": 19427,
-          "at": "2026-12-16T02:39:21.196Z"
+          "away": 0.425,
+          "home": 0.575,
+          "volume": 28988,
+          "at": "2026-12-16T06:33:57.300Z"
         }
       },
       {
@@ -301,7 +301,7 @@
           "abbr": "SA",
           "name": "Spurs",
           "color": "#8A8D8F",
-          "rec": "21-6"
+          "rec": "22-6"
         },
         "home": {
           "abbr": "TOR",
@@ -323,10 +323,10 @@
             "away",
             "home"
           ],
-          "away": 0.52,
-          "home": 0.48,
-          "volume": 16120,
-          "at": "2026-12-16T02:39:21.196Z"
+          "away": 0.525,
+          "home": 0.475,
+          "volume": 34711,
+          "at": "2026-12-16T06:33:57.300Z"
         }
       },
       {
@@ -358,10 +358,10 @@
             "away",
             "home"
           ],
-          "away": 0.555,
-          "home": 0.445,
-          "volume": 412877,
-          "at": "2026-12-16T02:39:21.196Z"
+          "away": 0.985,
+          "home": 0.016,
+          "volume": 4376483,
+          "at": "2026-12-16T06:33:57.300Z"
         }
       },
       {
@@ -480,29 +480,6 @@
         ]
       },
       {
-        "id": "401910115",
-        "kickoff": "2026-12-16T01:00Z",
-        "network": "NBC",
-        "away": {
-          "abbr": "SA",
-          "name": "Spurs",
-          "color": "#8A8D8F",
-          "rec": "21-6"
-        },
-        "home": {
-          "abbr": "CLE",
-          "name": "Cavaliers",
-          "color": "#860038",
-          "rec": "10-15"
-        },
-        "score": 47,
-        "tier": "other",
-        "reasons": [
-          "Should be close",
-          "Wembanyama vs Mitchell"
-        ]
-      },
-      {
         "id": "401910117",
         "kickoff": "2026-12-17T00:00Z",
         "network": "ESPN",
@@ -524,6 +501,29 @@
           "Celtics have won 7 straight",
           "Davis vs Tatum"
         ]
+      },
+      {
+        "id": "401910120",
+        "kickoff": "2026-12-17T00:00Z",
+        "network": "DAZN IND",
+        "away": {
+          "abbr": "GS",
+          "name": "Warriors",
+          "color": "#1D428A",
+          "rec": "14-11"
+        },
+        "home": {
+          "abbr": "IND",
+          "name": "Pacers",
+          "color": "#FDBB30",
+          "rec": "10-15"
+        },
+        "score": 45,
+        "tier": "other",
+        "reasons": [
+          "Projected coin flip",
+          "Pascal Siakam"
+        ]
       }
     ]
   },
@@ -533,10 +533,10 @@
       "name": "Victor Wembanyama",
       "pos": "F",
       "team": "SA",
-      "gp": 25,
-      "ppg": 32.1,
+      "gp": 26,
+      "ppg": 32.3,
       "rpg": 12.5,
-      "apg": 3.2,
+      "apg": 3.1,
       "ts": 62.7,
       "gs": 28.6,
       "trend": "flat"
@@ -1121,60 +1121,6 @@
               }
             },
             {
-              "abbr": "CLE",
-              "city": "Cleveland",
-              "name": "Cavaliers",
-              "color": "#860038",
-              "w": 10,
-              "l": 15,
-              "t": 0,
-              "pf": 2872,
-              "pa": 2948,
-              "rank": 23,
-              "heat": "Cold",
-              "seed": 10,
-              "form": "2-8",
-              "trend": [
-                -1,
-                0,
-                1,
-                2,
-                1,
-                2,
-                1,
-                0,
-                1,
-                0,
-                -1,
-                0,
-                -1,
-                0,
-                1,
-                0,
-                1,
-                0,
-                -1,
-                -2,
-                -3,
-                -2,
-                -3,
-                -4,
-                -5
-              ],
-              "story": "The Cavaliers are 2-8 in their last 10 and 10-15 overall, most recently losing 116-106 to GS.",
-              "player": {
-                "name": "Donovan Mitchell",
-                "pos": "G",
-                "line": "38 pts vs GS; 25.6 per game this season"
-              },
-              "next": {
-                "opp": "SA",
-                "home": true,
-                "kickoff": "2026-12-16T01:00Z",
-                "network": "NBC"
-              }
-            },
-            {
               "abbr": "CHI",
               "city": "Chicago",
               "name": "Bulls",
@@ -1186,7 +1132,7 @@
               "pa": 2997,
               "rank": 21,
               "heat": "Steady",
-              "seed": 11,
+              "seed": 10,
               "form": "6-4",
               "trend": [
                 -1,
@@ -1226,6 +1172,61 @@
                 "home": true,
                 "kickoff": "2026-12-17T01:00Z",
                 "network": "KJZZ-TV"
+              }
+            },
+            {
+              "abbr": "CLE",
+              "city": "Cleveland",
+              "name": "Cavaliers",
+              "color": "#860038",
+              "w": 10,
+              "l": 16,
+              "t": 0,
+              "pf": 2985,
+              "pa": 3065,
+              "rank": 23,
+              "heat": "Cold",
+              "seed": 11,
+              "form": "2-8",
+              "trend": [
+                -1,
+                0,
+                1,
+                2,
+                1,
+                2,
+                1,
+                0,
+                1,
+                0,
+                -1,
+                0,
+                -1,
+                0,
+                1,
+                0,
+                1,
+                0,
+                -1,
+                -2,
+                -3,
+                -2,
+                -3,
+                -4,
+                -5,
+                -6
+              ],
+              "story": "The Cavaliers have lost four straight and are 2-8 in their last 10, falling 117-113 to SA on Dec 15.",
+              "player": {
+                "name": "Donovan Mitchell",
+                "pos": "G",
+                "line": "25.5 pts per game; 23 pts and 7 ast vs SA"
+              },
+              "next": {
+                "opp": "ORL",
+                "home": false,
+                "kickoff": "2026-12-17T00:00Z",
+                "network": "DAZN CLE"
               }
             },
             {
@@ -2124,11 +2125,11 @@
               "city": "San Antonio",
               "name": "Spurs",
               "color": "#8A8D8F",
-              "w": 21,
+              "w": 22,
               "l": 6,
               "t": 0,
-              "pf": 3131,
-              "pa": 2869,
+              "pf": 3248,
+              "pa": 2982,
               "rank": 2,
               "heat": "Warm",
               "seed": 1,
@@ -2160,19 +2161,20 @@
                 14,
                 15,
                 14,
-                15
+                15,
+                16
               ],
-              "story": "The Spurs are 21-6 with the NBA's best point differential (+9.7), but De'Aaron Fox is out several weeks.",
+              "story": "The Spurs are 22-6 and lead the West, with a +9.5 point differential and a 117-113 win at CLE.",
               "player": {
                 "name": "Victor Wembanyama",
                 "pos": "F",
-                "line": "46 pts, 15 reb and 8 ast vs LAC in an overtime win"
+                "line": "39 pts and 12 reb vs CLE, 19 pts in the 4th"
               },
               "next": {
-                "opp": "CLE",
+                "opp": "TOR",
                 "home": false,
-                "kickoff": "2026-12-16T01:00Z",
-                "network": "NBC"
+                "kickoff": "2026-12-17T00:30Z",
+                "network": "DAZN SAS"
               }
             },
             {
