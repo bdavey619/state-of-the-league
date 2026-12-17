@@ -10,7 +10,7 @@
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-12-17T01:49:09.346Z",
+  "updatedAt": "2026-12-17T13:25:08.150Z",
   "powerSource": "ESPN NFL Nation (Week 15, Dec 15)",
   "aiStorylines": true,
   "changes": [
@@ -321,20 +321,6 @@
       "kind": "lead",
       "weight": 5,
       "text": "The Bears took over first place in the NFC North."
-    },
-    {
-      "at": "2026-11-26T13:25:03.437Z",
-      "abbr": "GB",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Packers have gone cold."
-    },
-    {
-      "at": "2026-11-26T13:25:03.437Z",
-      "abbr": "LAR",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The Rams have won 5 straight."
     }
   ],
   "recap": {
@@ -399,10 +385,10 @@
             "away",
             "home"
           ],
-          "away": 0.405,
-          "home": 0.595,
-          "volume": 66133,
-          "at": "2026-12-17T01:49:09.346Z"
+          "away": 0.395,
+          "home": 0.605,
+          "volume": 156025,
+          "at": "2026-12-17T13:25:08.150Z"
         }
       },
       {
@@ -438,8 +424,8 @@
           ],
           "away": 0.345,
           "home": 0.655,
-          "volume": 45802,
-          "at": "2026-12-17T01:49:09.346Z"
+          "volume": 83826,
+          "at": "2026-12-17T13:25:08.150Z"
         }
       },
       {
@@ -473,8 +459,8 @@
           ],
           "away": 0.645,
           "home": 0.355,
-          "volume": 26750,
-          "at": "2026-12-17T01:49:09.346Z"
+          "volume": 27238,
+          "at": "2026-12-17T13:25:08.150Z"
         }
       },
       {

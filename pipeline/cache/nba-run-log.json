@@ -1,13 +1,20 @@
 {
-  "at": "2026-12-17T01:49:12.135Z",
+  "at": "2026-12-17T13:25:12.045Z",
   "model": "claude-sonnet-5-5",
   "claudeStories": 30,
   "recap": "claude",
-  "newChanges": 0,
+  "newChanges": 2,
   "polymarket": [
-    "HOU@MEM: 64-37 via slug (0h)",
-    "LAL@MIN: 51-50 via slug (0h)",
-    "LAL@MIN: 49-52 via slug (0h)"
+    "HOU@MEM: 60-40 via slug (0h)",
+    "LAL@MIN: 51-49 via slug (0h)",
+    "DAL@PHI: 28-73 via slug (0h)"
   ],
-  "issues": []
+  "issues": [
+    {
+      "attempt": 1,
+      "problems": [
+        "NY: numbers not in facts: 5"
+      ]
+    }
+  ]
 }
