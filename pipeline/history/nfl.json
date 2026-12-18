@@ -142,7 +142,7 @@
       "division": "AFC South",
       "streak": "L1",
       "pct": 0.15384615384615385,
-      "seed": 15
+      "seed": 14
     },
     "DEN": {
       "w": 10,
@@ -182,15 +182,15 @@
     },
     "LAC": {
       "w": 2,
-      "l": 11,
+      "l": 12,
       "t": 0,
       "rank": 31,
       "heat": "Steady",
       "place": 4,
       "division": "AFC West",
-      "streak": "W1",
-      "pct": 0.15384615384615385,
-      "seed": 14
+      "streak": "L1",
+      "pct": 0.14285714285714285,
+      "seed": 15
     },
     "NYG": {
       "w": 7,
@@ -337,15 +337,15 @@
       "seed": 16
     },
     "SF": {
-      "w": 12,
+      "w": 13,
       "l": 1,
       "t": 0,
       "rank": 1,
       "heat": "Hot",
       "place": 1,
       "division": "NFC West",
-      "streak": "W6",
-      "pct": 0.9230769230769231,
+      "streak": "W7",
+      "pct": 0.9285714285714286,
       "seed": 1
     },
     "SEA": {
@@ -687,6 +687,13 @@
       "kind": "heat",
       "weight": 3,
       "text": "The Jaguars have warmed up after a rough stretch."
+    },
+    {
+      "at": "2026-12-18T13:24:57.237Z",
+      "abbr": "SF",
+      "kind": "streak",
+      "weight": 2,
+      "text": "The 49ers have won 7 straight."
     }
   ],
   "recap": {

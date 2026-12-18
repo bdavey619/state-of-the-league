@@ -1,13 +1,13 @@
 {
   "PHI": {
-    "key": "401910106|401910131",
+    "key": "401910131|401910159",
     "result": {
       "abbr": "PHI",
-      "story": "The 76ers are 18-9 despite a -28 point differential, and have lost four straight, the last 133-101 at ORL.",
+      "story": "The 76ers are 19-9 despite a -25 point differential, and beat DAL 111-108 to end a four-game skid.",
       "player": {
-        "name": "Jaylen Brown",
+        "name": "Tyrese Maxey",
         "pos": "G",
-        "line": "Targets Thursday return from a hamstring injury"
+        "line": "24.5 pts a game; 31 in the win over DAL"
       },
       "source": "claude"
     }
@@ -91,14 +91,14 @@
     }
   },
   "IND": {
-    "key": "401910120|401910130",
+    "key": "401910130|401910158",
     "result": {
       "abbr": "IND",
-      "story": "The Pacers are 11-15 with a +4 differential, and Haliburton left their win over GS with a hamstring injury.",
+      "story": "The Pacers are 11-16 but their point differential is only -4, and they lost 108-100 to POR last time out.",
       "player": {
         "name": "Tyrese Haliburton",
         "pos": "G",
-        "line": "Exited vs GS with a hamstring injury; MRI to follow"
+        "line": "19.9 pts and 7.9 ast per game over 8 games"
       },
       "source": "claude"
     }
@@ -130,14 +130,14 @@
     }
   },
   "ATL": {
-    "key": "401910112|401910132",
+    "key": "401910132|401910146",
     "result": {
       "abbr": "ATL",
-      "story": "The Hawks are 15-10, but Jalen Johnson is out at least 2 weeks with a left ankle sprain.",
+      "story": "The Hawks are 16-10 and rallied from a 19-point deficit to beat DEN 122-115 on Thursday.",
       "player": {
-        "name": "Dyson Daniels",
+        "name": "Nickeil Alexander-Walker",
         "pos": "G",
-        "line": "7 pts, 15 reb and 11 ast vs PHX"
+        "line": "32 pts vs DEN; averaging 20.7 pts this season"
       },
       "source": "claude"
     }
@@ -208,14 +208,14 @@
     }
   },
   "POR": {
-    "key": "401910116|401910130",
+    "key": "401910130|401910145",
     "result": {
       "abbr": "POR",
-      "story": "The Trail Blazers have lost 4 straight, most recently 120-111 to DEN, but are still 15-11.",
+      "story": "The Trail Blazers are 16-11 and beat IND 108-100 to end a 4-game losing streak.",
       "player": {
         "name": "Deni Avdija",
         "pos": "F",
-        "line": "24.1 pts, 7.1 reb, 6.2 ast per game this season"
+        "line": "24 pts per game; 22 pts and 10 reb vs IND"
       },
       "source": "claude"
     }
@@ -234,14 +234,14 @@
     }
   },
   "DEN": {
-    "key": "401910116|401910132",
+    "key": "401910132|401910148",
     "result": {
       "abbr": "DEN",
-      "story": "The Nuggets are 14-10 despite a -10 point differential, and beat POR 120-111 for their second straight win.",
+      "story": "The Nuggets are 14-11 despite a -17 point differential, and lost 122-115 to ATL, going 4-6 in their last 10.",
       "player": {
         "name": "Nikola Jokic",
         "pos": "C",
-        "line": "30 pts before ejection at POR; 8.8 ast per game"
+        "line": "24.3 pts, 10.4 reb, 8.8 ast per game"
       },
       "source": "claude"
     }
@@ -364,14 +364,14 @@
     }
   },
   "DAL": {
-    "key": "401910122|401910131",
+    "key": "401910131|401910147",
     "result": {
       "abbr": "DAL",
-      "story": "The Mavericks have won 3 straight at 15-10, but Kyrie Irving left his return early with knee soreness.",
+      "story": "The Mavericks are 15-11 with a thin +1.3 per game margin and lost 111-108 at PHI on Dec 17.",
       "player": {
         "name": "Cooper Flagg",
         "pos": "F",
-        "line": "26 pts per game; 35 pts vs BKN"
+        "line": "19 pts, 13 reb, 13 ast vs PHI, his first triple-double"
       },
       "source": "claude"
     }

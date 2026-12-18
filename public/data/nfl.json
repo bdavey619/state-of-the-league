@@ -4,16 +4,23 @@
   "seasonLabel": "2026",
   "week": 15,
   "badge": "WK 15",
-  "kicker": "Week 15 · through Mon, Dec 14",
-  "throughLabel": "through Mon, Dec 14",
+  "kicker": "Week 15 · through Thu, Dec 17",
+  "throughLabel": "through Thu, Dec 17",
   "formNote": "Hot/cold reads each team's last three weeks, weighting the latest game most and factoring in margin.",
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-12-18T00:46:31.881Z",
+  "updatedAt": "2026-12-18T13:24:57.237Z",
   "powerSource": "ESPN NFL Nation (Week 15, Dec 15)",
   "aiStorylines": true,
   "changes": [
+    {
+      "at": "2026-12-18T13:24:57.237Z",
+      "abbr": "SF",
+      "kind": "streak",
+      "weight": 2,
+      "text": "The 49ers have won 7 straight."
+    },
     {
       "at": "2026-12-15T10:49:30.012Z",
       "abbr": "JAX",
@@ -380,8 +387,8 @@
           ],
           "away": 0.395,
           "home": 0.605,
-          "volume": 168683,
-          "at": "2026-12-18T00:46:31.881Z"
+          "volume": 170481,
+          "at": "2026-12-18T13:24:57.237Z"
         }
       },
       {
@@ -417,8 +424,8 @@
           ],
           "away": 0.345,
           "home": 0.655,
-          "volume": 87791,
-          "at": "2026-12-18T00:46:31.881Z"
+          "volume": 90268,
+          "at": "2026-12-18T13:24:57.237Z"
         }
       },
       {
@@ -452,8 +459,8 @@
           ],
           "away": 0.635,
           "home": 0.365,
-          "volume": 30758,
-          "at": "2026-12-18T00:46:31.881Z"
+          "volume": 33598,
+          "at": "2026-12-18T13:24:57.237Z"
         }
       },
       {
@@ -523,28 +530,6 @@
         ]
       },
       {
-        "id": "401873124",
-        "kickoff": "2026-12-18T01:15Z",
-        "network": "Prime Video",
-        "away": {
-          "abbr": "SF",
-          "name": "49ers",
-          "color": "#AA0000",
-          "rec": "12-1"
-        },
-        "home": {
-          "abbr": "LAC",
-          "name": "Chargers",
-          "color": "#0080C6",
-          "rec": "2-11"
-        },
-        "score": 48,
-        "tier": "other",
-        "reasons": [
-          "49ers have won 6 straight"
-        ]
-      },
-      {
         "id": "401873139",
         "kickoff": "2026-12-22T01:15Z",
         "network": "ESPN",
@@ -607,6 +592,26 @@
         "reasons": [
           "Should be close"
         ]
+      },
+      {
+        "id": "401873125",
+        "kickoff": "2026-12-19T22:00Z",
+        "network": "Fox",
+        "away": {
+          "abbr": "SEA",
+          "name": "Seahawks",
+          "color": "#69BE28",
+          "rec": "8-5"
+        },
+        "home": {
+          "abbr": "PHI",
+          "name": "Eagles",
+          "color": "#004C54",
+          "rec": "4-9"
+        },
+        "score": 40,
+        "tier": "other",
+        "reasons": []
       }
     ]
   },
@@ -1388,21 +1393,13 @@
               "name": "Chargers",
               "color": "#0080C6",
               "w": 2,
-              "l": 11,
+              "l": 12,
               "t": 0,
-              "pf": 231,
-              "pa": 339,
+              "pf": 252,
+              "pa": 370,
               "rank": 31,
               "heat": "Steady",
               "last3": [
-                {
-                  "week": 12,
-                  "result": "L",
-                  "for": 10,
-                  "against": 35,
-                  "opp": "NE",
-                  "home": true
-                },
                 {
                   "week": 13,
                   "result": "L",
@@ -1418,19 +1415,27 @@
                   "against": 18,
                   "opp": "LV",
                   "home": false
+                },
+                {
+                  "week": 15,
+                  "result": "L",
+                  "for": 21,
+                  "against": 31,
+                  "opp": "SF",
+                  "home": true
                 }
               ],
-              "story": "The Chargers are 2-11 but beat LV 41-18 in their first game since firing offensive coordinator Mike McDaniel.",
+              "story": "The Chargers are 2-12 after losing 31-21 to SF in Week 15, with a -118 point differential.",
               "player": {
                 "name": "Justin Herbert",
                 "pos": "QB",
-                "line": "272 yds and four TDs in the win at LV"
+                "line": "272 yds and 3 TD vs LV in Week 14"
               },
               "next": {
-                "opp": "SF",
-                "home": true,
-                "kickoff": "2026-12-18T01:15Z",
-                "network": "Prime Video"
+                "opp": "MIA",
+                "home": false,
+                "kickoff": "2026-12-27T18:00Z",
+                "network": "Fox"
               }
             }
           ]
@@ -2076,22 +2081,14 @@
               "city": "San Francisco",
               "name": "49ers",
               "color": "#AA0000",
-              "w": 12,
+              "w": 13,
               "l": 1,
               "t": 0,
-              "pf": 396,
-              "pa": 258,
+              "pf": 427,
+              "pa": 279,
               "rank": 1,
               "heat": "Hot",
               "last3": [
-                {
-                  "week": 12,
-                  "result": "W",
-                  "for": 20,
-                  "against": 17,
-                  "opp": "SEA",
-                  "home": true
-                },
                 {
                   "week": 13,
                   "result": "W",
@@ -2107,19 +2104,27 @@
                   "against": 12,
                   "opp": "LAR",
                   "home": true
+                },
+                {
+                  "week": 15,
+                  "result": "W",
+                  "for": 31,
+                  "against": 21,
+                  "opp": "LAC",
+                  "home": false
                 }
               ],
-              "story": "The 49ers are 12-1 and clinched the NFC West by beating LAR 27-12, the earliest since 2011.",
+              "story": "The 49ers are 13-1 on a 7-game streak, but Mike Evans and Deebo Samuel were hurt in the 31-21 win at LAC.",
               "player": {
                 "name": "Brock Purdy",
                 "pos": "QB",
-                "line": "25/34, 308 yds and 4 TD vs NYG in Wk 13"
+                "line": "327 yds, 3 TD and an INT vs LAC"
               },
               "next": {
-                "opp": "LAC",
+                "opp": "KC",
                 "home": false,
-                "kickoff": "2026-12-18T01:15Z",
-                "network": "Prime Video"
+                "kickoff": "2026-12-27T21:25Z",
+                "network": "CBS"
               }
             },
             {

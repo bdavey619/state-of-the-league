@@ -195,14 +195,14 @@
     }
   },
   "LAC": {
-    "key": "401873118|401873124",
+    "key": "401873124|401873150",
     "result": {
       "abbr": "LAC",
-      "story": "The Chargers are 2-11 but beat LV 41-18 in their first game since firing offensive coordinator Mike McDaniel.",
+      "story": "The Chargers are 2-12 after losing 31-21 to SF in Week 15, with a -118 point differential.",
       "player": {
         "name": "Justin Herbert",
         "pos": "QB",
-        "line": "272 yds and four TDs in the win at LV"
+        "line": "272 yds and 3 TD vs LV in Week 14"
       },
       "source": "claude"
     }
@@ -364,14 +364,14 @@
     }
   },
   "SF": {
-    "key": "401873120|401873124",
+    "key": "401873124|401873153",
     "result": {
       "abbr": "SF",
-      "story": "The 49ers are 12-1 and clinched the NFC West by beating LAR 27-12, the earliest since 2011.",
+      "story": "The 49ers are 13-1 on a 7-game streak, but Mike Evans and Deebo Samuel were hurt in the 31-21 win at LAC.",
       "player": {
         "name": "Brock Purdy",
         "pos": "QB",
-        "line": "25/34, 308 yds and 4 TD vs NYG in Wk 13"
+        "line": "327 yds, 3 TD and an INT vs LAC"
       },
       "source": "claude"
     }
