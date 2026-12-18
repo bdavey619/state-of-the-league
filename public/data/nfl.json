@@ -10,7 +10,7 @@
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-12-18T13:24:57.237Z",
+  "updatedAt": "2026-12-18T18:08:04.487Z",
   "powerSource": "ESPN NFL Nation (Week 15, Dec 15)",
   "aiStorylines": true,
   "changes": [
@@ -307,20 +307,6 @@
       "kind": "heat",
       "weight": 3,
       "text": "The Steelers have warmed up after a rough stretch."
-    },
-    {
-      "at": "2026-11-27T13:25:19.225Z",
-      "abbr": "DEN",
-      "kind": "lead",
-      "weight": 5,
-      "text": "The Broncos took over first place in the AFC West."
-    },
-    {
-      "at": "2026-11-27T13:25:19.225Z",
-      "abbr": "BUF",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The Bills have won 7 straight."
     }
   ],
   "recap": {
@@ -387,8 +373,8 @@
           ],
           "away": 0.395,
           "home": 0.605,
-          "volume": 170481,
-          "at": "2026-12-18T13:24:57.237Z"
+          "volume": 172024,
+          "at": "2026-12-18T18:08:04.487Z"
         }
       },
       {
@@ -424,8 +410,44 @@
           ],
           "away": 0.345,
           "home": 0.655,
-          "volume": 90268,
-          "at": "2026-12-18T13:24:57.237Z"
+          "volume": 91135,
+          "at": "2026-12-18T18:08:04.487Z"
+        }
+      },
+      {
+        "id": "401873141",
+        "kickoff": "2026-12-25T18:00Z",
+        "network": "Netflix",
+        "away": {
+          "abbr": "GB",
+          "name": "Packers",
+          "color": "#203731",
+          "rec": "7-6"
+        },
+        "home": {
+          "abbr": "CHI",
+          "name": "Bears",
+          "color": "#0B162A",
+          "rec": "11-2"
+        },
+        "score": 68,
+        "tier": "worth",
+        "reasons": [
+          "Two winning teams",
+          "Bears have won 8 straight"
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nfl-gb-chi-2026-12-25",
+          "slug": "nfl-gb-chi-2026-12-25",
+          "marketSlug": "nfl-gb-chi-2026-12-25",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.34,
+          "home": 0.66,
+          "volume": 395,
+          "at": "2026-12-18T18:08:04.487Z"
         }
       },
       {
@@ -448,20 +470,7 @@
         "tier": "other",
         "reasons": [
           "Projected coin flip"
-        ],
-        "polymarket": {
-          "url": "https://polymarket.com/event/nfl-cin-car-2026-12-20",
-          "slug": "nfl-cin-car-2026-12-20",
-          "marketSlug": "nfl-cin-car-2026-12-20",
-          "sides": [
-            "away",
-            "home"
-          ],
-          "away": 0.635,
-          "home": 0.365,
-          "volume": 33598,
-          "at": "2026-12-18T13:24:57.237Z"
-        }
+        ]
       },
       {
         "id": "401873132",
@@ -592,26 +601,6 @@
         "reasons": [
           "Should be close"
         ]
-      },
-      {
-        "id": "401873125",
-        "kickoff": "2026-12-19T22:00Z",
-        "network": "Fox",
-        "away": {
-          "abbr": "SEA",
-          "name": "Seahawks",
-          "color": "#69BE28",
-          "rec": "8-5"
-        },
-        "home": {
-          "abbr": "PHI",
-          "name": "Eagles",
-          "color": "#004C54",
-          "rec": "4-9"
-        },
-        "score": 40,
-        "tier": "other",
-        "reasons": []
       }
     ]
   },
