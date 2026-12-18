@@ -10,7 +10,7 @@
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-12-17T18:26:51.768Z",
+  "updatedAt": "2026-12-18T00:46:31.881Z",
   "powerSource": "ESPN NFL Nation (Week 15, Dec 15)",
   "aiStorylines": true,
   "changes": [
@@ -314,13 +314,6 @@
       "kind": "streak",
       "weight": 2,
       "text": "The Bills have won 7 straight."
-    },
-    {
-      "at": "2026-11-26T22:21:25.222Z",
-      "abbr": "CHI",
-      "kind": "lead",
-      "weight": 5,
-      "text": "The Bears took over first place in the NFC North."
     }
   ],
   "recap": {
@@ -387,8 +380,8 @@
           ],
           "away": 0.395,
           "home": 0.605,
-          "volume": 167773,
-          "at": "2026-12-17T18:26:51.768Z"
+          "volume": 168683,
+          "at": "2026-12-18T00:46:31.881Z"
         }
       },
       {
@@ -424,8 +417,8 @@
           ],
           "away": 0.345,
           "home": 0.655,
-          "volume": 84669,
-          "at": "2026-12-17T18:26:51.768Z"
+          "volume": 87791,
+          "at": "2026-12-18T00:46:31.881Z"
         }
       },
       {
@@ -457,10 +450,10 @@
             "away",
             "home"
           ],
-          "away": 0.645,
-          "home": 0.355,
-          "volume": 27975,
-          "at": "2026-12-17T18:26:51.768Z"
+          "away": 0.635,
+          "home": 0.365,
+          "volume": 30758,
+          "at": "2026-12-18T00:46:31.881Z"
         }
       },
       {

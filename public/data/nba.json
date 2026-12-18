@@ -10,7 +10,7 @@
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-17T18:26:54.029Z",
+  "updatedAt": "2026-12-18T00:46:33.924Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -273,10 +273,10 @@
             "away",
             "home"
           ],
-          "away": 0.595,
-          "home": 0.405,
-          "volume": 337,
-          "at": "2026-12-17T18:26:54.029Z"
+          "away": 0.605,
+          "home": 0.395,
+          "volume": 1441,
+          "at": "2026-12-18T00:46:33.924Z"
         }
       },
       {
@@ -310,10 +310,10 @@
             "away",
             "home"
           ],
-          "away": 0.515,
-          "home": 0.485,
-          "volume": 9926,
-          "at": "2026-12-17T18:26:54.029Z"
+          "away": 0.455,
+          "home": 0.545,
+          "volume": 38233,
+          "at": "2026-12-18T00:46:33.924Z"
         }
       },
       {
@@ -346,10 +346,10 @@
             "away",
             "home"
           ],
-          "away": 0.255,
-          "home": 0.745,
-          "volume": 589326,
-          "at": "2026-12-17T18:26:54.029Z"
+          "away": 0.325,
+          "home": 0.675,
+          "volume": 2194318,
+          "at": "2026-12-18T00:46:33.924Z"
         }
       },
       {
@@ -373,6 +373,29 @@
         "reasons": [
           "Projected coin flip",
           "Nikola Jokic"
+        ]
+      },
+      {
+        "id": "401910146",
+        "kickoff": "2026-12-20T00:00Z",
+        "network": "",
+        "away": {
+          "abbr": "ORL",
+          "name": "Magic",
+          "color": "#0077C0",
+          "rec": "13-12"
+        },
+        "home": {
+          "abbr": "ATL",
+          "name": "Hawks",
+          "color": "#E03A3E",
+          "rec": "15-10"
+        },
+        "score": 55,
+        "tier": "other",
+        "reasons": [
+          "Should be close",
+          "Franz Wagner"
         ]
       },
       {
@@ -487,29 +510,6 @@
         "tier": "other",
         "reasons": [
           "Donovan Mitchell"
-        ]
-      },
-      {
-        "id": "401910139",
-        "kickoff": "2026-12-19T00:00Z",
-        "network": "Prime Video",
-        "away": {
-          "abbr": "GS",
-          "name": "Warriors",
-          "color": "#1D428A",
-          "rec": "14-12"
-        },
-        "home": {
-          "abbr": "TOR",
-          "name": "Raptors",
-          "color": "#CE1141",
-          "rec": "10-16"
-        },
-        "score": 42,
-        "tier": "other",
-        "reasons": [
-          "Should be close",
-          "Scottie Barnes"
         ]
       }
     ]
