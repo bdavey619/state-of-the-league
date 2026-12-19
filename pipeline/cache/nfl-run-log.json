@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-19T00:40:40.346Z",
+  "at": "2026-12-19T13:24:53.431Z",
   "model": "claude-sonnet-5-5",
   "claudeStories": 32,
   "recap": "claude",
   "newChanges": 0,
   "polymarket": [
-    "CHI@BUF: 39-62 via slug (0h)",
+    "CHI@BUF: 37-64 via slug (0h)",
     "DET@MIN: 35-66 via slug (0h)",
-    "GB@CHI: 34-67 via slug (0h)"
+    "GB@CHI: 33-67 via slug (0h)"
   ],
   "issues": []
 }

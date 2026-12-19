@@ -388,13 +388,6 @@
   "powerSource": "ESPN NFL Nation (Week 15, Dec 15)",
   "events": [
     {
-      "at": "2026-11-28T03:21:17.352Z",
-      "abbr": "PIT",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Steelers have warmed up after a rough stretch."
-    },
-    {
       "at": "2026-11-29T21:18:03.746Z",
       "abbr": "TEN",
       "kind": "streak",

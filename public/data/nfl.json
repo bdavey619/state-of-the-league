@@ -10,7 +10,7 @@
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-12-19T00:40:40.346Z",
+  "updatedAt": "2026-12-19T13:24:53.431Z",
   "powerSource": "ESPN NFL Nation (Week 15, Dec 15)",
   "aiStorylines": true,
   "changes": [
@@ -300,13 +300,6 @@
       "kind": "streak",
       "weight": 3,
       "text": "The Saints have lost 3 straight."
-    },
-    {
-      "at": "2026-11-28T03:21:17.352Z",
-      "abbr": "PIT",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Steelers have warmed up after a rough stretch."
     }
   ],
   "recap": {
@@ -371,10 +364,10 @@
             "away",
             "home"
           ],
-          "away": 0.385,
-          "home": 0.615,
-          "volume": 174635,
-          "at": "2026-12-19T00:40:40.346Z"
+          "away": 0.365,
+          "home": 0.635,
+          "volume": 273638,
+          "at": "2026-12-19T13:24:53.431Z"
         }
       },
       {
@@ -410,8 +403,8 @@
           ],
           "away": 0.345,
           "home": 0.655,
-          "volume": 93610,
-          "at": "2026-12-19T00:40:40.346Z"
+          "volume": 94667,
+          "at": "2026-12-19T13:24:53.431Z"
         }
       },
       {
@@ -444,10 +437,10 @@
             "away",
             "home"
           ],
-          "away": 0.335,
-          "home": 0.665,
-          "volume": 653,
-          "at": "2026-12-19T00:40:40.346Z"
+          "away": 0.33,
+          "home": 0.67,
+          "volume": 685,
+          "at": "2026-12-19T13:24:53.431Z"
         }
       },
       {
@@ -471,6 +464,29 @@
         "reasons": [
           "Top-8 vs top-8",
           "Projected coin flip"
+        ]
+      },
+      {
+        "id": "401873143",
+        "kickoff": "2026-12-26T01:15Z",
+        "network": "Fox",
+        "away": {
+          "abbr": "LAR",
+          "name": "Rams",
+          "color": "#003594",
+          "rec": "7-6"
+        },
+        "home": {
+          "abbr": "SEA",
+          "name": "Seahawks",
+          "color": "#69BE28",
+          "rec": "8-5"
+        },
+        "score": 63,
+        "tier": "other",
+        "reasons": [
+          "Two winning teams",
+          "Should be close"
         ]
       },
       {
@@ -580,28 +596,6 @@
         "score": 48,
         "tier": "other",
         "reasons": []
-      },
-      {
-        "id": "401873128",
-        "kickoff": "2026-12-20T18:00Z",
-        "network": "CBS",
-        "away": {
-          "abbr": "BAL",
-          "name": "Ravens",
-          "color": "#241773",
-          "rec": "4-9"
-        },
-        "home": {
-          "abbr": "PIT",
-          "name": "Steelers",
-          "color": "#FFB612",
-          "rec": "8-5"
-        },
-        "score": 43,
-        "tier": "other",
-        "reasons": [
-          "Should be close"
-        ]
       }
     ]
   },
