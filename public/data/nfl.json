@@ -10,7 +10,7 @@
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-12-18T18:08:04.487Z",
+  "updatedAt": "2026-12-19T00:40:40.346Z",
   "powerSource": "ESPN NFL Nation (Week 15, Dec 15)",
   "aiStorylines": true,
   "changes": [
@@ -371,10 +371,10 @@
             "away",
             "home"
           ],
-          "away": 0.395,
-          "home": 0.605,
-          "volume": 172024,
-          "at": "2026-12-18T18:08:04.487Z"
+          "away": 0.385,
+          "home": 0.615,
+          "volume": 174635,
+          "at": "2026-12-19T00:40:40.346Z"
         }
       },
       {
@@ -410,8 +410,8 @@
           ],
           "away": 0.345,
           "home": 0.655,
-          "volume": 91135,
-          "at": "2026-12-18T18:08:04.487Z"
+          "volume": 93610,
+          "at": "2026-12-19T00:40:40.346Z"
         }
       },
       {
@@ -444,11 +444,34 @@
             "away",
             "home"
           ],
-          "away": 0.34,
-          "home": 0.66,
-          "volume": 395,
-          "at": "2026-12-18T18:08:04.487Z"
+          "away": 0.335,
+          "home": 0.665,
+          "volume": 653,
+          "at": "2026-12-19T00:40:40.346Z"
         }
+      },
+      {
+        "id": "401873142",
+        "kickoff": "2026-12-25T21:30Z",
+        "network": "Netflix",
+        "away": {
+          "abbr": "BUF",
+          "name": "Bills",
+          "color": "#00338D",
+          "rec": "11-2"
+        },
+        "home": {
+          "abbr": "DEN",
+          "name": "Broncos",
+          "color": "#FB4F14",
+          "rec": "10-3"
+        },
+        "score": 68,
+        "tier": "worth",
+        "reasons": [
+          "Top-8 vs top-8",
+          "Projected coin flip"
+        ]
       },
       {
         "id": "401873129",
@@ -575,28 +598,6 @@
           "rec": "8-5"
         },
         "score": 43,
-        "tier": "other",
-        "reasons": [
-          "Should be close"
-        ]
-      },
-      {
-        "id": "401873136",
-        "kickoff": "2026-12-20T21:25Z",
-        "network": "CBS",
-        "away": {
-          "abbr": "DAL",
-          "name": "Cowboys",
-          "color": "#003594",
-          "rec": "5-8"
-        },
-        "home": {
-          "abbr": "LAR",
-          "name": "Rams",
-          "color": "#003594",
-          "rec": "7-6"
-        },
-        "score": 42,
         "tier": "other",
         "reasons": [
           "Should be close"
