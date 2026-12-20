@@ -4,13 +4,13 @@
   "seasonLabel": "2026-27",
   "week": null,
   "badge": "2026-27",
-  "kicker": "2026-27 · through Fri, Dec 18",
-  "throughLabel": "through Fri, Dec 18",
+  "kicker": "2026-27 · through Sat, Dec 19",
+  "throughLabel": "through Sat, Dec 19",
   "formNote": "Hot/cold reads each team's last 10 games, weighting recent games more and factoring in margin.",
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-19T23:55:15.911Z",
+  "updatedAt": "2026-12-20T13:25:43.875Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -181,20 +181,6 @@
       "kind": "heat",
       "weight": 3,
       "text": "The Heat are now running hot."
-    },
-    {
-      "at": "2026-11-29T13:25:23.223Z",
-      "abbr": "HOU",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Rockets are now running hot."
-    },
-    {
-      "at": "2026-11-29T02:15:09.057Z",
-      "abbr": "CHA",
-      "kind": "streak",
-      "weight": 3,
-      "text": "The Hornets have lost 7 straight."
     }
   ],
   "recap": {
@@ -259,83 +245,10 @@
             "away",
             "home"
           ],
-          "away": 0.315,
-          "home": 0.685,
-          "volume": 3093,
-          "at": "2026-12-19T23:55:15.911Z"
-        }
-      },
-      {
-        "id": "401910146",
-        "kickoff": "2026-12-20T00:00Z",
-        "network": "NBA League Pass",
-        "away": {
-          "abbr": "ORL",
-          "name": "Magic",
-          "color": "#0077C0",
-          "rec": "14-12"
-        },
-        "home": {
-          "abbr": "ATL",
-          "name": "Hawks",
-          "color": "#E03A3E",
-          "rec": "16-10"
-        },
-        "score": 63,
-        "tier": "other",
-        "reasons": [
-          "Two winning teams",
-          "Should be close",
-          "East seeding battle"
-        ],
-        "polymarket": {
-          "url": "https://polymarket.com/event/nba-orl-atl-2026-12-19",
-          "slug": "nba-orl-atl-2026-12-19",
-          "marketSlug": "nba-orl-atl-2026-12-19",
-          "sides": [
-            "away",
-            "home"
-          ],
-          "away": 0.415,
-          "home": 0.585,
-          "volume": 1442724,
-          "at": "2026-12-19T23:55:15.911Z"
-        }
-      },
-      {
-        "id": "401910148",
-        "kickoff": "2026-12-20T02:00Z",
-        "network": "NBA TV",
-        "away": {
-          "abbr": "LAL",
-          "name": "Lakers",
-          "color": "#552583",
-          "rec": "21-6"
-        },
-        "home": {
-          "abbr": "DEN",
-          "name": "Nuggets",
-          "color": "#0E2240",
-          "rec": "14-11"
-        },
-        "score": 61,
-        "tier": "other",
-        "reasons": [
-          "Projected coin flip",
-          "Doncic vs Jokic"
-        ],
-        "polymarket": {
-          "url": "https://polymarket.com/event/nba-lal-den-2026-12-19",
-          "slug": "nba-lal-den-2026-12-19",
-          "marketSlug": "nba-lal-den-2026-12-19",
-          "sides": [
-            "away",
-            "home"
-          ],
-          "away": 0.305,
-          "home": 0.695,
-          "volume": 825144,
-          "at": "2026-12-19T23:55:15.911Z"
+          "away": 0.265,
+          "home": 0.735,
+          "volume": 31557,
+          "at": "2026-12-20T13:25:43.875Z"
         }
       },
       {
@@ -359,7 +272,55 @@
         "reasons": [
           "Projected coin flip",
           "Sengun vs Barnes"
-        ]
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nba-hou-tor-2026-12-20",
+          "slug": "nba-hou-tor-2026-12-20",
+          "marketSlug": "nba-hou-tor-2026-12-20",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.725,
+          "home": 0.275,
+          "volume": 80610,
+          "at": "2026-12-20T13:25:43.875Z"
+        }
+      },
+      {
+        "id": "401910167",
+        "kickoff": "2026-12-22T03:00Z",
+        "network": "NBA TV",
+        "away": {
+          "abbr": "IND",
+          "name": "Pacers",
+          "color": "#FDBB30",
+          "rec": "11-16"
+        },
+        "home": {
+          "abbr": "LAL",
+          "name": "Lakers",
+          "color": "#552583",
+          "rec": "22-6"
+        },
+        "score": 54,
+        "tier": "other",
+        "reasons": [
+          "Siakam vs Doncic"
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nba-ind-lal-2026-12-21",
+          "slug": "nba-ind-lal-2026-12-21",
+          "marketSlug": "nba-ind-lal-2026-12-21",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.275,
+          "home": 0.725,
+          "volume": 2448,
+          "at": "2026-12-20T13:25:43.875Z"
+        }
       },
       {
         "id": "401910154",
@@ -375,11 +336,12 @@
           "abbr": "ATL",
           "name": "Hawks",
           "color": "#E03A3E",
-          "rec": "16-10"
+          "rec": "17-10"
         },
-        "score": 52,
+        "score": 53,
         "tier": "other",
         "reasons": [
+          "Two winning teams",
           "Should be close",
           "Shai Gilgeous-Alexander"
         ]
@@ -407,93 +369,117 @@
         ]
       },
       {
-        "id": "401910145",
-        "kickoff": "2026-12-19T23:00Z",
+        "id": "401910160",
+        "kickoff": "2026-12-22T00:00Z",
+        "network": "NBCSN",
+        "away": {
+          "abbr": "NY",
+          "name": "Knicks",
+          "color": "#F58426",
+          "rec": "15-13"
+        },
+        "home": {
+          "abbr": "CLE",
+          "name": "Cavaliers",
+          "color": "#860038",
+          "rec": "11-17"
+        },
+        "score": 47,
+        "tier": "other",
+        "reasons": [
+          "Projected coin flip",
+          "Towns vs Mitchell"
+        ]
+      },
+      {
+        "id": "401910159",
+        "kickoff": "2026-12-22T00:00Z",
         "network": "NBA League Pass",
         "away": {
-          "abbr": "POR",
-          "name": "Trail Blazers",
-          "color": "#E03A3E",
-          "rec": "16-11"
+          "abbr": "PHI",
+          "name": "76ers",
+          "color": "#006BB6",
+          "rec": "19-9"
         },
         "home": {
           "abbr": "CHA",
           "name": "Hornets",
           "color": "#00788C",
-          "rec": "9-17"
+          "rec": "9-18"
         },
         "score": 46,
         "tier": "other",
         "reasons": [
           "Projected coin flip",
-          "Deni Avdija"
+          "Tyrese Maxey"
         ]
       },
       {
-        "id": "401910147",
-        "kickoff": "2026-12-20T01:00Z",
+        "id": "401910165",
+        "kickoff": "2026-12-22T01:00Z",
         "network": "NBA League Pass",
         "away": {
-          "abbr": "CHI",
-          "name": "Bulls",
-          "color": "#CE1141",
-          "rec": "12-15"
-        },
-        "home": {
-          "abbr": "DAL",
-          "name": "Mavericks",
-          "color": "#00538C",
-          "rec": "15-11"
-        },
-        "score": 42,
-        "tier": "other",
-        "reasons": [
-          "Cooper Flagg"
-        ]
-      },
-      {
-        "id": "401910151",
-        "kickoff": "2026-12-20T21:00Z",
-        "network": "NBA League Pass",
-        "away": {
-          "abbr": "PHX",
-          "name": "Suns",
-          "color": "#E56020",
-          "rec": "13-14"
-        },
-        "home": {
           "abbr": "MEM",
           "name": "Grizzlies",
           "color": "#5D76A9",
           "rec": "19-10"
         },
-        "score": 39,
+        "home": {
+          "abbr": "NO",
+          "name": "Pelicans",
+          "color": "#0C2340",
+          "rec": "8-21"
+        },
+        "score": 46,
         "tier": "other",
         "reasons": [
-          "Devin Booker"
+          "Should be close",
+          "Zion Williamson"
         ]
       },
       {
-        "id": "401910158",
-        "kickoff": "2026-12-21T03:00Z",
+        "id": "401910163",
+        "kickoff": "2026-12-22T00:30Z",
         "network": "NBA League Pass",
         "away": {
-          "abbr": "IND",
-          "name": "Pacers",
-          "color": "#FDBB30",
-          "rec": "11-16"
+          "abbr": "CHI",
+          "name": "Bulls",
+          "color": "#CE1141",
+          "rec": "12-16"
         },
         "home": {
-          "abbr": "LAC",
-          "name": "Clippers",
-          "color": "#C8102E",
-          "rec": "5-21"
+          "abbr": "MIA",
+          "name": "Heat",
+          "color": "#98002E",
+          "rec": "18-9"
         },
-        "score": 37,
+        "score": 45,
+        "tier": "other",
+        "reasons": [
+          "Giannis Antetokounmpo"
+        ]
+      },
+      {
+        "id": "401910162",
+        "kickoff": "2026-12-22T00:30Z",
+        "network": "NBA League Pass",
+        "away": {
+          "abbr": "POR",
+          "name": "Trail Blazers",
+          "color": "#E03A3E",
+          "rec": "17-11"
+        },
+        "home": {
+          "abbr": "BKN",
+          "name": "Nets",
+          "color": "#000000",
+          "rec": "9-18"
+        },
+        "score": 44,
         "tier": "other",
         "reasons": [
           "Projected coin flip",
-          "Pascal Siakam"
+          "Avdija vs Randle"
         ]
       }
     ]
@@ -540,29 +526,29 @@
     },
     {
       "rank": 4,
-      "name": "Nikola Jokic",
-      "pos": "C",
-      "team": "DEN",
-      "gp": 25,
-      "ppg": 24.3,
-      "rpg": 10.4,
-      "apg": 8.8,
-      "ts": 61.4,
-      "gs": 22.7,
-      "trend": "flat"
-    },
-    {
-      "rank": 5,
       "name": "Cooper Flagg",
       "pos": "F",
       "team": "DAL",
-      "gp": 25,
-      "ppg": 25.8,
+      "gp": 26,
+      "ppg": 26.6,
       "rpg": 6.8,
       "apg": 7.7,
-      "ts": 59.4,
-      "gs": 22.5,
+      "ts": 60.5,
+      "gs": 23.3,
       "trend": "up"
+    },
+    {
+      "rank": 5,
+      "name": "Nikola Jokic",
+      "pos": "C",
+      "team": "DEN",
+      "gp": 26,
+      "ppg": 24,
+      "rpg": 10.2,
+      "apg": 8.7,
+      "ts": 61.3,
+      "gs": 22.3,
+      "trend": "down"
     },
     {
       "rank": 6,
@@ -608,12 +594,12 @@
       "name": "Jamal Murray",
       "pos": "G",
       "team": "DEN",
-      "gp": 24,
-      "ppg": 25.9,
-      "rpg": 4.4,
-      "apg": 5.3,
+      "gp": 25,
+      "ppg": 26,
+      "rpg": 4.5,
+      "apg": 5.5,
       "ts": 64.7,
-      "gs": 21.1,
+      "gs": 21.3,
       "trend": "flat"
     },
     {
@@ -830,7 +816,7 @@
               "pa": 2984,
               "rank": 14,
               "heat": "Cool",
-              "seed": 7,
+              "seed": 6,
               "form": "3-7",
               "trend": [
                 -1,
@@ -1054,14 +1040,14 @@
               "name": "Bulls",
               "color": "#CE1141",
               "w": 12,
-              "l": 15,
+              "l": 16,
               "t": 0,
-              "pf": 3104,
-              "pa": 3200,
+              "pf": 3211,
+              "pa": 3328,
               "rank": 21,
-              "heat": "Warm",
+              "heat": "Steady",
               "seed": 8,
-              "form": "7-3",
+              "form": "6-4",
               "trend": [
                 -1,
                 0,
@@ -1089,18 +1075,19 @@
                 -4,
                 -5,
                 -4,
-                -3
+                -3,
+                -4
               ],
-              "story": "The Bulls are 12-15 with a -3.6 point differential but have won 7 of 10, including 111-107 at SA.",
+              "story": "The Bulls are 12-16 with a -117 point differential and just lost 128-107 at DAL.",
               "player": {
                 "name": "Norman Powell",
                 "pos": "G",
-                "line": "24 pts at SA, including the Bulls' final six"
+                "line": "20.7 pts per game over 18 games"
               },
               "next": {
-                "opp": "DAL",
+                "opp": "MIA",
                 "home": false,
-                "kickoff": "2026-12-20T01:00Z",
+                "kickoff": "2026-12-22T00:30Z",
                 "network": "NBA League Pass"
               }
             },
@@ -1341,11 +1328,11 @@
               "city": "Atlanta",
               "name": "Hawks",
               "color": "#E03A3E",
-              "w": 16,
+              "w": 17,
               "l": 10,
               "t": 0,
-              "pf": 2975,
-              "pa": 2919,
+              "pf": 3074,
+              "pa": 3010,
               "rank": 9,
               "heat": "Steady",
               "seed": 4,
@@ -1376,18 +1363,19 @@
                 5,
                 6,
                 5,
-                6
+                6,
+                7
               ],
-              "story": "The Hawks are 16-10 and rallied from a 19-point deficit to beat DEN 122-115 on Thursday.",
+              "story": "The Hawks are 17-10 and have won 2 straight, though their +64 point differential is modest for the record.",
               "player": {
                 "name": "Nickeil Alexander-Walker",
                 "pos": "G",
-                "line": "32 pts vs DEN; averaging 20.7 pts this season"
+                "line": "24 pts, 7 reb and 6 ast in the win over ORL"
               },
               "next": {
-                "opp": "ORL",
+                "opp": "OKC",
                 "home": true,
-                "kickoff": "2026-12-20T00:00Z",
+                "kickoff": "2026-12-21T00:00Z",
                 "network": "NBA League Pass"
               }
             },
@@ -1397,13 +1385,13 @@
               "name": "Magic",
               "color": "#0077C0",
               "w": 14,
-              "l": 12,
+              "l": 13,
               "t": 0,
-              "pf": 2837,
-              "pa": 2837,
-              "rank": 12,
+              "pf": 2928,
+              "pa": 2936,
+              "rank": 13,
               "heat": "Warm",
-              "seed": 6,
+              "seed": 7,
               "form": "7-3",
               "trend": [
                 -1,
@@ -1431,18 +1419,19 @@
                 1,
                 2,
                 1,
-                2
+                2,
+                1
               ],
-              "story": "The Magic are 14-12 with a 0 point differential, and Jalen Suggs scored 45 in a 101-97 win at BKN.",
+              "story": "The Magic are 14-13 and lost 99-91 at ATL on Dec 19, ending a six-game road winning streak.",
               "player": {
-                "name": "Franz Wagner",
-                "pos": "F",
-                "line": "24.7 pts and 7.7 ast per game in 23 games"
+                "name": "Desmond Bane",
+                "pos": "G",
+                "line": "22 pts vs ATL; averaging 18.8 pts this season"
               },
               "next": {
-                "opp": "ATL",
-                "home": false,
-                "kickoff": "2026-12-20T00:00Z",
+                "opp": "SAC",
+                "home": true,
+                "kickoff": "2026-12-22T00:00Z",
                 "network": "NBA League Pass"
               }
             },
@@ -1509,12 +1498,12 @@
               "name": "Hornets",
               "color": "#00788C",
               "w": 9,
-              "l": 17,
+              "l": 18,
               "t": 0,
-              "pf": 2695,
-              "pa": 2822,
+              "pf": 2803,
+              "pa": 2941,
               "rank": 22,
-              "heat": "Warm",
+              "heat": "Steady",
               "seed": 13,
               "form": "5-5",
               "trend": [
@@ -1543,18 +1532,19 @@
                 -11,
                 -10,
                 -9,
-                -8
+                -8,
+                -9
               ],
-              "story": "The Hornets are 9-17 but have won 4 straight, including 121-109 over OKC with a season-high 23 threes.",
+              "story": "The Hornets are 9-18 and lost 119-108 to POR in OT, ending a 4-game win streak.",
               "player": {
-                "name": "Grayson Allen",
+                "name": "Coby White",
                 "pos": "G",
-                "line": "28 pts vs OKC during the 4-game win streak"
+                "line": "30 pts vs POR; averaging 18.7 pts in 19 games"
               },
               "next": {
-                "opp": "POR",
+                "opp": "PHI",
                 "home": true,
-                "kickoff": "2026-12-19T23:00Z",
+                "kickoff": "2026-12-22T00:00Z",
                 "network": "NBA League Pass"
               }
             }
@@ -1632,12 +1622,12 @@
               "city": "Portland",
               "name": "Trail Blazers",
               "color": "#E03A3E",
-              "w": 16,
+              "w": 17,
               "l": 11,
               "t": 0,
-              "pf": 3068,
-              "pa": 2984,
-              "rank": 10,
+              "pf": 3187,
+              "pa": 3092,
+              "rank": 11,
               "heat": "Steady",
               "seed": 6,
               "form": "5-5",
@@ -1668,18 +1658,19 @@
                 6,
                 5,
                 4,
-                5
+                5,
+                6
               ],
-              "story": "The Trail Blazers are 16-11 and beat IND 108-100 to end a 4-game losing streak.",
+              "story": "The Trail Blazers are 17-11 and have won two straight, the latest 119-108 over CHA in overtime.",
               "player": {
-                "name": "Deni Avdija",
-                "pos": "F",
-                "line": "24 pts per game; 22 pts and 10 reb vs IND"
+                "name": "Ja Morant",
+                "pos": "G",
+                "line": "Season-high 31 pts vs CHA; 18.8 ppg in 13 games"
               },
               "next": {
-                "opp": "CHA",
+                "opp": "BKN",
                 "home": false,
-                "kickoff": "2026-12-19T23:00Z",
+                "kickoff": "2026-12-22T00:30Z",
                 "network": "NBA League Pass"
               }
             },
@@ -1689,12 +1680,12 @@
               "name": "Nuggets",
               "color": "#0E2240",
               "w": 14,
-              "l": 11,
+              "l": 12,
               "t": 0,
-              "pf": 2887,
-              "pa": 2904,
-              "rank": 17,
-              "heat": "Steady",
+              "pf": 2993,
+              "pa": 3018,
+              "rank": 18,
+              "heat": "Cool",
               "seed": 8,
               "form": "4-6",
               "trend": [
@@ -1722,19 +1713,20 @@
                 2,
                 3,
                 4,
-                3
+                3,
+                2
               ],
-              "story": "The Nuggets are 14-11 despite a -17 point differential, and lost 122-115 to ATL, going 4-6 in their last 10.",
+              "story": "The Nuggets are 14-12 but outscored by 25 overall, and lost 114-106 to LAL in three newcomers' debuts.",
               "player": {
-                "name": "Nikola Jokic",
-                "pos": "C",
-                "line": "24.3 pts, 10.4 reb, 8.8 ast per game"
+                "name": "Jamal Murray",
+                "pos": "G",
+                "line": "29 pts, 7 reb, 10 ast vs LAL; 26 ppg this season"
               },
               "next": {
-                "opp": "LAL",
-                "home": true,
-                "kickoff": "2026-12-20T02:00Z",
-                "network": "NBA TV"
+                "opp": "LAC",
+                "home": false,
+                "kickoff": "2026-12-22T03:30Z",
+                "network": "NBA League Pass"
               }
             },
             {
@@ -1747,7 +1739,7 @@
               "t": 0,
               "pf": 3052,
               "pa": 2990,
-              "rank": 13,
+              "rank": 12,
               "heat": "Steady",
               "seed": 9,
               "form": "4-6",
@@ -1861,11 +1853,11 @@
               "city": "Los Angeles",
               "name": "Lakers",
               "color": "#552583",
-              "w": 21,
+              "w": 22,
               "l": 6,
               "t": 0,
-              "pf": 3181,
-              "pa": 3026,
+              "pf": 3295,
+              "pa": 3132,
               "rank": 4,
               "heat": "Warm",
               "seed": 1,
@@ -1897,18 +1889,19 @@
                 12,
                 13,
                 14,
-                15
+                15,
+                16
               ],
-              "story": "The Lakers are 21-6 and lead the West, winning three straight after beating MIN 131-116 on Dec 18.",
+              "story": "The Lakers are 22-6 and have won 4 straight, beating DEN 114-106 without Luka Doncic.",
               "player": {
-                "name": "Luka Doncic",
+                "name": "Austin Reaves",
                 "pos": "G",
-                "line": "36.4 ppg; 42 pts and 11 ast vs MIN"
+                "line": "Scored 27 vs DEN with Doncic out; 25.9 ppg"
               },
               "next": {
-                "opp": "DEN",
-                "home": false,
-                "kickoff": "2026-12-20T02:00Z",
+                "opp": "IND",
+                "home": true,
+                "kickoff": "2026-12-22T03:00Z",
                 "network": "NBA TV"
               }
             },
@@ -1922,7 +1915,7 @@
               "t": 0,
               "pf": 3054,
               "pa": 3069,
-              "rank": 18,
+              "rank": 17,
               "heat": "Steady",
               "seed": 10,
               "form": "5-5",
@@ -2318,13 +2311,13 @@
               "city": "Dallas",
               "name": "Mavericks",
               "color": "#00538C",
-              "w": 15,
+              "w": 16,
               "l": 11,
               "t": 0,
-              "pf": 2943,
-              "pa": 2908,
-              "rank": 11,
-              "heat": "Steady",
+              "pf": 3071,
+              "pa": 3015,
+              "rank": 10,
+              "heat": "Warm",
               "seed": 7,
               "form": "6-4",
               "trend": [
@@ -2353,19 +2346,20 @@
                 3,
                 4,
                 5,
-                4
+                4,
+                5
               ],
-              "story": "The Mavericks are 15-11 with a thin +1.3 per game margin and lost 111-108 at PHI on Dec 17.",
+              "story": "The Mavericks are 16-11 after beating CHI 128-107 behind Cooper Flagg's 48 points.",
               "player": {
                 "name": "Cooper Flagg",
                 "pos": "F",
-                "line": "19 pts, 13 reb, 13 ast vs PHI, his first triple-double"
+                "line": "48 pts, 7 reb and 8 ast vs CHI; 26.6 pts per game"
               },
               "next": {
-                "opp": "CHI",
-                "home": true,
-                "kickoff": "2026-12-20T01:00Z",
-                "network": "NBA League Pass"
+                "opp": "GS",
+                "home": false,
+                "kickoff": "2026-12-23T03:30Z",
+                "network": "NBC"
               }
             },
             {

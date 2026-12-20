@@ -1,13 +1,13 @@
 {
   "BUF": {
-    "key": "401873122|401873126",
+    "key": "401873126|401873142",
     "result": {
       "abbr": "BUF",
-      "story": "The Bills beat GB 40-37 after trailing by 17 in the second half and are 11-2.",
+      "story": "The Bills clinched the AFC East by beating CHI 34-28 and are 12-2.",
       "player": {
-        "name": "Josh Allen",
-        "pos": "QB",
-        "line": "256 yds, 4 TDs and the winning score at GB"
+        "name": "Khalil Shakir",
+        "pos": "WR",
+        "line": "5 catches, 130 yds and a TD vs CHI"
       },
       "source": "claude"
     }
@@ -247,14 +247,14 @@
     }
   },
   "PHI": {
-    "key": "401873114|401873125",
+    "key": "401873125|401873140",
     "result": {
       "abbr": "PHI",
-      "story": "The Eagles are 4-9 with a -97 point differential after losing 27-0 at home to IND.",
+      "story": "The Eagles are 4-10 with a -105 point differential and have lost three straight, the latest 25-17 to SEA.",
       "player": {
-        "name": "DeVonta Smith",
-        "pos": "WR",
-        "line": "200 yds and 2 TD vs DAL in Wk 12"
+        "name": "Joe Milton III",
+        "pos": "QB",
+        "line": "235 yds, 1 TD vs SEA before an ankle injury exit"
       },
       "source": "claude"
     }
@@ -273,14 +273,14 @@
     }
   },
   "CHI": {
-    "key": "401873111|401873126",
+    "key": "401873126|401873141",
     "result": {
       "abbr": "CHI",
-      "story": "The Bears are 11-2 and have won 8 straight, though they beat 1-win MIA only 29-23 last week.",
+      "story": "The Bears lost 34-28 at BUF, ending an eight-game win streak, and lost three defensive backs to injury.",
       "player": {
-        "name": "Rome Odunze",
-        "pos": "WR",
-        "line": "129 yds and 2 TDs vs JAX in Wk 13"
+        "name": "Caleb Williams",
+        "pos": "QB",
+        "line": "26/36, 391 yds and a TD at BUF"
       },
       "source": "claude"
     }
@@ -390,10 +390,10 @@
     }
   },
   "SEA": {
-    "key": "401873121|401873125",
+    "key": "401873125|401873143",
     "result": {
       "abbr": "SEA",
-      "story": "The Seahawks are 8-5 with a +99 point differential and beat NYG 38-10 last week.",
+      "story": "The Seahawks are 9-5 after beating PHI 25-17, their 3rd straight win.",
       "player": {
         "name": "Jaxon Smith-Njigba",
         "pos": "WR",

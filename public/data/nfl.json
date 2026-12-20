@@ -4,16 +4,44 @@
   "seasonLabel": "2026",
   "week": 15,
   "badge": "WK 15",
-  "kicker": "Week 15 · through Thu, Dec 17",
-  "throughLabel": "through Thu, Dec 17",
+  "kicker": "Week 15 · through Sat, Dec 19",
+  "throughLabel": "through Sat, Dec 19",
   "formNote": "Hot/cold reads each team's last three weeks, weighting the latest game most and factoring in margin.",
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-12-19T23:55:11.752Z",
+  "updatedAt": "2026-12-20T13:24:58.640Z",
   "powerSource": "ESPN NFL Nation (Week 15, Dec 15)",
   "aiStorylines": true,
   "changes": [
+    {
+      "at": "2026-12-20T13:24:58.640Z",
+      "abbr": "PHI",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Eagles have gone cold."
+    },
+    {
+      "at": "2026-12-20T13:24:58.640Z",
+      "abbr": "PHI",
+      "kind": "streak",
+      "weight": 3,
+      "text": "The Eagles have lost 3 straight."
+    },
+    {
+      "at": "2026-12-20T13:24:58.640Z",
+      "abbr": "CHI",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Bears have cooled off."
+    },
+    {
+      "at": "2026-12-20T13:24:58.640Z",
+      "abbr": "SEA",
+      "kind": "streak",
+      "weight": 2,
+      "text": "The Seahawks have won 3 straight."
+    },
     {
       "at": "2026-12-18T13:24:57.237Z",
       "abbr": "SF",
@@ -334,43 +362,6 @@
     "window": "this week",
     "games": [
       {
-        "id": "401873126",
-        "kickoff": "2026-12-20T01:20Z",
-        "network": "CBS",
-        "away": {
-          "abbr": "CHI",
-          "name": "Bears",
-          "color": "#0B162A",
-          "rec": "11-2"
-        },
-        "home": {
-          "abbr": "BUF",
-          "name": "Bills",
-          "color": "#00338D",
-          "rec": "11-2"
-        },
-        "score": 83,
-        "tier": "must",
-        "reasons": [
-          "Top-8 vs top-8",
-          "Should be close",
-          "Bears have won 8 straight"
-        ],
-        "polymarket": {
-          "url": "https://polymarket.com/event/nfl-chi-buf-2026-12-20",
-          "slug": "nfl-chi-buf-2026-12-20",
-          "marketSlug": "nfl-chi-buf-2026-12-20",
-          "sides": [
-            "away",
-            "home"
-          ],
-          "away": 0.375,
-          "home": 0.625,
-          "volume": 1611804,
-          "at": "2026-12-19T23:55:11.752Z"
-        }
-      },
-      {
         "id": "401873138",
         "kickoff": "2026-12-21T01:20Z",
         "network": "NBC",
@@ -403,44 +394,8 @@
           ],
           "away": 0.345,
           "home": 0.655,
-          "volume": 97263,
-          "at": "2026-12-19T23:55:11.752Z"
-        }
-      },
-      {
-        "id": "401873141",
-        "kickoff": "2026-12-25T18:00Z",
-        "network": "Netflix",
-        "away": {
-          "abbr": "GB",
-          "name": "Packers",
-          "color": "#203731",
-          "rec": "7-6"
-        },
-        "home": {
-          "abbr": "CHI",
-          "name": "Bears",
-          "color": "#0B162A",
-          "rec": "11-2"
-        },
-        "score": 68,
-        "tier": "worth",
-        "reasons": [
-          "Two winning teams",
-          "Bears have won 8 straight"
-        ],
-        "polymarket": {
-          "url": "https://polymarket.com/event/nfl-gb-chi-2026-12-25",
-          "slug": "nfl-gb-chi-2026-12-25",
-          "marketSlug": "nfl-gb-chi-2026-12-25",
-          "sides": [
-            "away",
-            "home"
-          ],
-          "away": 0.335,
-          "home": 0.665,
-          "volume": 880,
-          "at": "2026-12-19T23:55:11.752Z"
+          "volume": 135784,
+          "at": "2026-12-20T13:24:58.640Z"
         }
       },
       {
@@ -451,7 +406,7 @@
           "abbr": "BUF",
           "name": "Bills",
           "color": "#00338D",
-          "rec": "11-2"
+          "rec": "12-2"
         },
         "home": {
           "abbr": "DEN",
@@ -464,7 +419,20 @@
         "reasons": [
           "Top-8 vs top-8",
           "Projected coin flip"
-        ]
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nfl-buf-den-2026-12-25",
+          "slug": "nfl-buf-den-2026-12-25",
+          "marketSlug": "nfl-buf-den-2026-12-25",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.58,
+          "home": 0.42,
+          "volume": 1311,
+          "at": "2026-12-20T13:24:58.640Z"
+        }
       },
       {
         "id": "401873143",
@@ -480,9 +448,70 @@
           "abbr": "SEA",
           "name": "Seahawks",
           "color": "#69BE28",
-          "rec": "8-5"
+          "rec": "9-5"
         },
-        "score": 63,
+        "score": 67,
+        "tier": "worth",
+        "reasons": [
+          "Two winning teams",
+          "Should be close",
+          "Seahawks have won 3 straight"
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nfl-la-sea-2026-12-26",
+          "slug": "nfl-la-sea-2026-12-26",
+          "marketSlug": "nfl-la-sea-2026-12-26",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.325,
+          "home": 0.675,
+          "volume": 548,
+          "at": "2026-12-20T13:24:58.640Z"
+        }
+      },
+      {
+        "id": "401873147",
+        "kickoff": "2026-12-27T01:00Z",
+        "network": "NFL Net",
+        "away": {
+          "abbr": "WSH",
+          "name": "Commanders",
+          "color": "#5A1414",
+          "rec": "6-6-1"
+        },
+        "home": {
+          "abbr": "MIN",
+          "name": "Vikings",
+          "color": "#4F2683",
+          "rec": "10-3"
+        },
+        "score": 64,
+        "tier": "other",
+        "reasons": [
+          "Should be close",
+          "Vikings have won 3 straight",
+          "Both teams hot"
+        ]
+      },
+      {
+        "id": "401873141",
+        "kickoff": "2026-12-25T18:00Z",
+        "network": "Netflix",
+        "away": {
+          "abbr": "GB",
+          "name": "Packers",
+          "color": "#203731",
+          "rec": "7-6"
+        },
+        "home": {
+          "abbr": "CHI",
+          "name": "Bears",
+          "color": "#0B162A",
+          "rec": "11-3"
+        },
+        "score": 62,
         "tier": "other",
         "reasons": [
           "Two winning teams",
@@ -612,22 +641,14 @@
               "city": "Buffalo",
               "name": "Bills",
               "color": "#00338D",
-              "w": 11,
+              "w": 12,
               "l": 2,
               "t": 0,
-              "pf": 390,
-              "pa": 281,
+              "pf": 424,
+              "pa": 309,
               "rank": 2,
               "heat": "Warm",
               "last3": [
-                {
-                  "week": 12,
-                  "result": "W",
-                  "for": 13,
-                  "against": 10,
-                  "opp": "KC",
-                  "home": true
-                },
                 {
                   "week": 13,
                   "result": "L",
@@ -643,19 +664,27 @@
                   "against": 37,
                   "opp": "GB",
                   "home": false
+                },
+                {
+                  "week": 15,
+                  "result": "W",
+                  "for": 34,
+                  "against": 28,
+                  "opp": "CHI",
+                  "home": true
                 }
               ],
-              "story": "The Bills beat GB 40-37 after trailing by 17 in the second half and are 11-2.",
+              "story": "The Bills clinched the AFC East by beating CHI 34-28 and are 12-2.",
               "player": {
-                "name": "Josh Allen",
-                "pos": "QB",
-                "line": "256 yds, 4 TDs and the winning score at GB"
+                "name": "Khalil Shakir",
+                "pos": "WR",
+                "line": "5 catches, 130 yds and a TD vs CHI"
               },
               "next": {
-                "opp": "CHI",
-                "home": true,
-                "kickoff": "2026-12-20T01:20Z",
-                "network": "CBS"
+                "opp": "DEN",
+                "home": false,
+                "kickoff": "2026-12-25T21:30Z",
+                "network": "Netflix"
               }
             },
             {
@@ -1592,21 +1621,13 @@
               "name": "Eagles",
               "color": "#004C54",
               "w": 4,
-              "l": 9,
+              "l": 10,
               "t": 0,
-              "pf": 244,
-              "pa": 341,
+              "pf": 261,
+              "pa": 366,
               "rank": 24,
-              "heat": "Cool",
+              "heat": "Cold",
               "last3": [
-                {
-                  "week": 12,
-                  "result": "W",
-                  "for": 39,
-                  "against": 38,
-                  "opp": "DAL",
-                  "home": false
-                },
                 {
                   "week": 13,
                   "result": "L",
@@ -1622,19 +1643,27 @@
                   "against": 27,
                   "opp": "IND",
                   "home": true
+                },
+                {
+                  "week": 15,
+                  "result": "L",
+                  "for": 17,
+                  "against": 25,
+                  "opp": "SEA",
+                  "home": true
                 }
               ],
-              "story": "The Eagles are 4-9 with a -97 point differential after losing 27-0 at home to IND.",
+              "story": "The Eagles are 4-10 with a -105 point differential and have lost three straight, the latest 25-17 to SEA.",
               "player": {
-                "name": "DeVonta Smith",
-                "pos": "WR",
-                "line": "200 yds and 2 TD vs DAL in Wk 12"
+                "name": "Joe Milton III",
+                "pos": "QB",
+                "line": "235 yds, 1 TD vs SEA before an ankle injury exit"
               },
               "next": {
-                "opp": "SEA",
+                "opp": "HOU",
                 "home": true,
-                "kickoff": "2026-12-19T22:00Z",
-                "network": "Fox"
+                "kickoff": "2026-12-25T01:15Z",
+                "network": "Prime Video"
               }
             }
           ]
@@ -1648,21 +1677,13 @@
               "name": "Bears",
               "color": "#0B162A",
               "w": 11,
-              "l": 2,
+              "l": 3,
               "t": 0,
-              "pf": 357,
-              "pa": 264,
+              "pf": 385,
+              "pa": 298,
               "rank": 3,
-              "heat": "Hot",
+              "heat": "Steady",
               "last3": [
-                {
-                  "week": 12,
-                  "result": "W",
-                  "for": 39,
-                  "against": 35,
-                  "opp": "DET",
-                  "home": false
-                },
                 {
                   "week": 13,
                   "result": "W",
@@ -1678,19 +1699,27 @@
                   "against": 23,
                   "opp": "MIA",
                   "home": false
+                },
+                {
+                  "week": 15,
+                  "result": "L",
+                  "for": 28,
+                  "against": 34,
+                  "opp": "BUF",
+                  "home": false
                 }
               ],
-              "story": "The Bears are 11-2 and have won 8 straight, though they beat 1-win MIA only 29-23 last week.",
+              "story": "The Bears lost 34-28 at BUF, ending an eight-game win streak, and lost three defensive backs to injury.",
               "player": {
-                "name": "Rome Odunze",
-                "pos": "WR",
-                "line": "129 yds and 2 TDs vs JAX in Wk 13"
+                "name": "Caleb Williams",
+                "pos": "QB",
+                "line": "26/36, 391 yds and a TD at BUF"
               },
               "next": {
-                "opp": "BUF",
-                "home": false,
-                "kickoff": "2026-12-20T01:20Z",
-                "network": "CBS"
+                "opp": "GB",
+                "home": true,
+                "kickoff": "2026-12-25T18:00Z",
+                "network": "Netflix"
               }
             },
             {
@@ -2116,22 +2145,14 @@
               "city": "Seattle",
               "name": "Seahawks",
               "color": "#69BE28",
-              "w": 8,
+              "w": 9,
               "l": 5,
               "t": 0,
-              "pf": 314,
-              "pa": 215,
+              "pf": 339,
+              "pa": 232,
               "rank": 10,
               "heat": "Hot",
               "last3": [
-                {
-                  "week": 12,
-                  "result": "L",
-                  "for": 17,
-                  "against": 20,
-                  "opp": "SF",
-                  "home": false
-                },
                 {
                   "week": 13,
                   "result": "W",
@@ -2147,18 +2168,26 @@
                   "against": 10,
                   "opp": "NYG",
                   "home": true
+                },
+                {
+                  "week": 15,
+                  "result": "W",
+                  "for": 25,
+                  "against": 17,
+                  "opp": "PHI",
+                  "home": false
                 }
               ],
-              "story": "The Seahawks are 8-5 with a +99 point differential and beat NYG 38-10 last week.",
+              "story": "The Seahawks are 9-5 after beating PHI 25-17, their 3rd straight win.",
               "player": {
                 "name": "Jaxon Smith-Njigba",
                 "pos": "WR",
                 "line": "7 REC, 171 yds and 3 TD vs NYG"
               },
               "next": {
-                "opp": "PHI",
-                "home": false,
-                "kickoff": "2026-12-19T22:00Z",
+                "opp": "LAR",
+                "home": true,
+                "kickoff": "2026-12-26T01:15Z",
                 "network": "Fox"
               }
             },

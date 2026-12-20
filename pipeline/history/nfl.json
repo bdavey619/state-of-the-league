@@ -1,15 +1,15 @@
 {
   "snapshot": {
     "BUF": {
-      "w": 11,
+      "w": 12,
       "l": 2,
       "t": 0,
       "rank": 2,
       "heat": "Warm",
       "place": 1,
       "division": "AFC East",
-      "streak": "W1",
-      "pct": 0.8461538461538461,
+      "streak": "W2",
+      "pct": 0.8571428571428571,
       "seed": 1
     },
     "NE": {
@@ -230,26 +230,26 @@
     },
     "PHI": {
       "w": 4,
-      "l": 9,
+      "l": 10,
       "t": 0,
       "rank": 24,
-      "heat": "Cool",
+      "heat": "Cold",
       "place": 4,
       "division": "NFC East",
-      "streak": "L2",
-      "pct": 0.3076923076923077,
-      "seed": 13
+      "streak": "L3",
+      "pct": 0.2857142857142857,
+      "seed": 14
     },
     "CHI": {
       "w": 11,
-      "l": 2,
+      "l": 3,
       "t": 0,
       "rank": 3,
-      "heat": "Hot",
+      "heat": "Steady",
       "place": 1,
       "division": "NFC North",
-      "streak": "W8",
-      "pct": 0.8461538461538461,
+      "streak": "L1",
+      "pct": 0.7857142857142857,
       "seed": 2
     },
     "DET": {
@@ -349,15 +349,15 @@
       "seed": 1
     },
     "SEA": {
-      "w": 8,
+      "w": 9,
       "l": 5,
       "t": 0,
       "rank": 10,
       "heat": "Hot",
       "place": 2,
       "division": "NFC West",
-      "streak": "W2",
-      "pct": 0.6153846153846154,
+      "streak": "W3",
+      "pct": 0.6428571428571429,
       "seed": 5
     },
     "LAR": {
@@ -382,7 +382,7 @@
       "division": "NFC West",
       "streak": "W1",
       "pct": 0.3076923076923077,
-      "seed": 14
+      "seed": 13
     }
   },
   "powerSource": "ESPN NFL Nation (Week 15, Dec 15)",
@@ -673,6 +673,34 @@
       "kind": "streak",
       "weight": 2,
       "text": "The 49ers have won 7 straight."
+    },
+    {
+      "at": "2026-12-20T13:24:58.640Z",
+      "abbr": "PHI",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Eagles have gone cold."
+    },
+    {
+      "at": "2026-12-20T13:24:58.640Z",
+      "abbr": "PHI",
+      "kind": "streak",
+      "weight": 3,
+      "text": "The Eagles have lost 3 straight."
+    },
+    {
+      "at": "2026-12-20T13:24:58.640Z",
+      "abbr": "CHI",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Bears have cooled off."
+    },
+    {
+      "at": "2026-12-20T13:24:58.640Z",
+      "abbr": "SEA",
+      "kind": "streak",
+      "weight": 2,
+      "text": "The Seahawks have won 3 straight."
     }
   ],
   "recap": {

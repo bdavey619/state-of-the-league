@@ -104,14 +104,14 @@
     }
   },
   "CHI": {
-    "key": "401910144|401910147",
+    "key": "401910147|401910163",
     "result": {
       "abbr": "CHI",
-      "story": "The Bulls are 12-15 with a -3.6 point differential but have won 7 of 10, including 111-107 at SA.",
+      "story": "The Bulls are 12-16 with a -117 point differential and just lost 128-107 at DAL.",
       "player": {
         "name": "Norman Powell",
         "pos": "G",
-        "line": "24 pts at SA, including the Bulls' final six"
+        "line": "20.7 pts per game over 18 games"
       },
       "source": "claude"
     }
@@ -130,14 +130,14 @@
     }
   },
   "ATL": {
-    "key": "401910132|401910146",
+    "key": "401910146|401910154",
     "result": {
       "abbr": "ATL",
-      "story": "The Hawks are 16-10 and rallied from a 19-point deficit to beat DEN 122-115 on Thursday.",
+      "story": "The Hawks are 17-10 and have won 2 straight, though their +64 point differential is modest for the record.",
       "player": {
         "name": "Nickeil Alexander-Walker",
         "pos": "G",
-        "line": "32 pts vs DEN; averaging 20.7 pts this season"
+        "line": "24 pts, 7 reb and 6 ast in the win over ORL"
       },
       "source": "claude"
     }
@@ -169,27 +169,27 @@
     }
   },
   "CHA": {
-    "key": "401910133|401910145",
+    "key": "401910145|401910159",
     "result": {
       "abbr": "CHA",
-      "story": "The Hornets are 9-17 but have won 4 straight, including 121-109 over OKC with a season-high 23 threes.",
+      "story": "The Hornets are 9-18 and lost 119-108 to POR in OT, ending a 4-game win streak.",
       "player": {
-        "name": "Grayson Allen",
+        "name": "Coby White",
         "pos": "G",
-        "line": "28 pts vs OKC during the 4-game win streak"
+        "line": "30 pts vs POR; averaging 18.7 pts in 19 games"
       },
       "source": "claude"
     }
   },
   "ORL": {
-    "key": "401910137|401910146",
+    "key": "401910146|401910161",
     "result": {
       "abbr": "ORL",
-      "story": "The Magic are 14-12 with a 0 point differential, and Jalen Suggs scored 45 in a 101-97 win at BKN.",
+      "story": "The Magic are 14-13 and lost 99-91 at ATL on Dec 19, ending a six-game road winning streak.",
       "player": {
-        "name": "Franz Wagner",
-        "pos": "F",
-        "line": "24.7 pts and 7.7 ast per game in 23 games"
+        "name": "Desmond Bane",
+        "pos": "G",
+        "line": "22 pts vs ATL; averaging 18.8 pts this season"
       },
       "source": "claude"
     }
@@ -208,14 +208,14 @@
     }
   },
   "POR": {
-    "key": "401910130|401910145",
+    "key": "401910145|401910162",
     "result": {
       "abbr": "POR",
-      "story": "The Trail Blazers are 16-11 and beat IND 108-100 to end a 4-game losing streak.",
+      "story": "The Trail Blazers are 17-11 and have won two straight, the latest 119-108 over CHA in overtime.",
       "player": {
-        "name": "Deni Avdija",
-        "pos": "F",
-        "line": "24 pts per game; 22 pts and 10 reb vs IND"
+        "name": "Ja Morant",
+        "pos": "G",
+        "line": "Season-high 31 pts vs CHA; 18.8 ppg in 13 games"
       },
       "source": "claude"
     }
@@ -234,14 +234,14 @@
     }
   },
   "DEN": {
-    "key": "401910132|401910148",
+    "key": "401910148|401910168",
     "result": {
       "abbr": "DEN",
-      "story": "The Nuggets are 14-11 despite a -17 point differential, and lost 122-115 to ATL, going 4-6 in their last 10.",
+      "story": "The Nuggets are 14-12 but outscored by 25 overall, and lost 114-106 to LAL in three newcomers' debuts.",
       "player": {
-        "name": "Nikola Jokic",
-        "pos": "C",
-        "line": "24.3 pts, 10.4 reb, 8.8 ast per game"
+        "name": "Jamal Murray",
+        "pos": "G",
+        "line": "29 pts, 7 reb, 10 ast vs LAL; 26 ppg this season"
       },
       "source": "claude"
     }
@@ -260,14 +260,14 @@
     }
   },
   "LAL": {
-    "key": "401910142|401910148",
+    "key": "401910148|401910167",
     "result": {
       "abbr": "LAL",
-      "story": "The Lakers are 21-6 and lead the West, winning three straight after beating MIN 131-116 on Dec 18.",
+      "story": "The Lakers are 22-6 and have won 4 straight, beating DEN 114-106 without Luka Doncic.",
       "player": {
-        "name": "Luka Doncic",
+        "name": "Austin Reaves",
         "pos": "G",
-        "line": "36.4 ppg; 42 pts and 11 ast vs MIN"
+        "line": "Scored 27 vs DEN with Doncic out; 25.9 ppg"
       },
       "source": "claude"
     }
@@ -364,14 +364,14 @@
     }
   },
   "DAL": {
-    "key": "401910131|401910147",
+    "key": "401910147|401910171",
     "result": {
       "abbr": "DAL",
-      "story": "The Mavericks are 15-11 with a thin +1.3 per game margin and lost 111-108 at PHI on Dec 17.",
+      "story": "The Mavericks are 16-11 after beating CHI 128-107 behind Cooper Flagg's 48 points.",
       "player": {
         "name": "Cooper Flagg",
         "pos": "F",
-        "line": "19 pts, 13 reb, 13 ast vs PHI, his first triple-double"
+        "line": "48 pts, 7 reb and 8 ast vs CHI; 26.6 pts per game"
       },
       "source": "claude"
     }
