@@ -4,13 +4,13 @@
   "seasonLabel": "2026-27",
   "week": null,
   "badge": "2026-27",
-  "kicker": "2026-27 · through Sat, Dec 19",
-  "throughLabel": "through Sat, Dec 19",
+  "kicker": "2026-27 · through Sun, Dec 20",
+  "throughLabel": "through Sun, Dec 20",
   "formNote": "Hot/cold reads each team's last 10 games, weighting recent games more and factoring in margin.",
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-20T17:46:17.158Z",
+  "updatedAt": "2026-12-21T00:31:44.252Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -230,10 +230,10 @@
           "color": "#007A33",
           "rec": "21-8"
         },
-        "score": 66,
+        "score": 65,
         "tier": "worth",
         "reasons": [
-          "Top-8 vs top-8",
+          "Two winning teams",
           "Celtics have won 9 straight",
           "Jayson Tatum"
         ],
@@ -245,46 +245,10 @@
             "away",
             "home"
           ],
-          "away": 0.245,
-          "home": 0.755,
-          "volume": 68926,
-          "at": "2026-12-20T17:46:17.158Z"
-        }
-      },
-      {
-        "id": "401910150",
-        "kickoff": "2026-12-20T20:30Z",
-        "network": "NBA League Pass",
-        "away": {
-          "abbr": "HOU",
-          "name": "Rockets",
-          "color": "#CE1141",
-          "rec": "21-7"
-        },
-        "home": {
-          "abbr": "TOR",
-          "name": "Raptors",
-          "color": "#CE1141",
-          "rec": "11-16"
-        },
-        "score": 60,
-        "tier": "other",
-        "reasons": [
-          "Projected coin flip",
-          "Sengun vs Barnes"
-        ],
-        "polymarket": {
-          "url": "https://polymarket.com/event/nba-hou-tor-2026-12-20",
-          "slug": "nba-hou-tor-2026-12-20",
-          "marketSlug": "nba-hou-tor-2026-12-20",
-          "sides": [
-            "away",
-            "home"
-          ],
-          "away": 0.745,
-          "home": 0.255,
-          "volume": 240282,
-          "at": "2026-12-20T17:46:17.158Z"
+          "away": 0.255,
+          "home": 0.745,
+          "volume": 494813,
+          "at": "2026-12-21T00:31:44.252Z"
         }
       },
       {
@@ -316,10 +280,10 @@
             "away",
             "home"
           ],
-          "away": 0.255,
-          "home": 0.745,
-          "volume": 2467,
-          "at": "2026-12-20T17:46:17.158Z"
+          "away": 0.225,
+          "home": 0.775,
+          "volume": 2642,
+          "at": "2026-12-21T00:31:44.252Z"
         }
       },
       {
@@ -369,29 +333,6 @@
         ]
       },
       {
-        "id": "401910160",
-        "kickoff": "2026-12-22T00:00Z",
-        "network": "NBCSN",
-        "away": {
-          "abbr": "NY",
-          "name": "Knicks",
-          "color": "#F58426",
-          "rec": "15-13"
-        },
-        "home": {
-          "abbr": "CLE",
-          "name": "Cavaliers",
-          "color": "#860038",
-          "rec": "11-17"
-        },
-        "score": 47,
-        "tier": "other",
-        "reasons": [
-          "Projected coin flip",
-          "Towns vs Mitchell"
-        ]
-      },
-      {
         "id": "401910159",
         "kickoff": "2026-12-22T00:00Z",
         "network": "NBA League Pass",
@@ -415,6 +356,52 @@
         ]
       },
       {
+        "id": "401910160",
+        "kickoff": "2026-12-22T00:00Z",
+        "network": "NBCSN",
+        "away": {
+          "abbr": "NY",
+          "name": "Knicks",
+          "color": "#F58426",
+          "rec": "15-13"
+        },
+        "home": {
+          "abbr": "CLE",
+          "name": "Cavaliers",
+          "color": "#860038",
+          "rec": "11-17"
+        },
+        "score": 46,
+        "tier": "other",
+        "reasons": [
+          "Projected coin flip",
+          "Towns vs Mitchell"
+        ]
+      },
+      {
+        "id": "401910162",
+        "kickoff": "2026-12-22T00:30Z",
+        "network": "NBA League Pass",
+        "away": {
+          "abbr": "POR",
+          "name": "Trail Blazers",
+          "color": "#E03A3E",
+          "rec": "17-11"
+        },
+        "home": {
+          "abbr": "BKN",
+          "name": "Nets",
+          "color": "#000000",
+          "rec": "10-18"
+        },
+        "score": 46,
+        "tier": "other",
+        "reasons": [
+          "Projected coin flip",
+          "Avdija vs Randle"
+        ]
+      },
+      {
         "id": "401910165",
         "kickoff": "2026-12-22T01:00Z",
         "network": "NBA League Pass",
@@ -422,7 +409,7 @@
           "abbr": "MEM",
           "name": "Grizzlies",
           "color": "#5D76A9",
-          "rec": "19-10"
+          "rec": "19-11"
         },
         "home": {
           "abbr": "NO",
@@ -460,26 +447,26 @@
         ]
       },
       {
-        "id": "401910162",
-        "kickoff": "2026-12-22T00:30Z",
+        "id": "401910169",
+        "kickoff": "2026-12-23T00:00Z",
         "network": "NBA League Pass",
         "away": {
-          "abbr": "POR",
-          "name": "Trail Blazers",
-          "color": "#E03A3E",
-          "rec": "17-11"
+          "abbr": "TOR",
+          "name": "Raptors",
+          "color": "#CE1141",
+          "rec": "12-16"
         },
         "home": {
-          "abbr": "BKN",
-          "name": "Nets",
-          "color": "#000000",
-          "rec": "9-18"
+          "abbr": "WSH",
+          "name": "Wizards",
+          "color": "#002B5C",
+          "rec": "10-19"
         },
-        "score": 44,
+        "score": 45,
         "tier": "other",
         "reasons": [
           "Projected coin flip",
-          "Avdija vs Randle"
+          "Barnes vs Davis"
         ]
       }
     ]
@@ -581,12 +568,12 @@
       "name": "Anthony Davis",
       "pos": "F",
       "team": "WSH",
-      "gp": 24,
-      "ppg": 24.8,
-      "rpg": 11.2,
+      "gp": 25,
+      "ppg": 24.7,
+      "rpg": 11.1,
       "apg": 2.6,
-      "ts": 59.2,
-      "gs": 21.4,
+      "ts": 59.3,
+      "gs": 21.5,
       "trend": "flat"
     },
     {
@@ -607,12 +594,12 @@
       "name": "Alperen Sengun",
       "pos": "C",
       "team": "HOU",
-      "gp": 25,
-      "ppg": 22.2,
+      "gp": 26,
+      "ppg": 22.3,
       "rpg": 8.8,
       "apg": 7.4,
-      "ts": 62.8,
-      "gs": 20.9,
+      "ts": 63.2,
+      "gs": 21.1,
       "trend": "flat"
     },
     {
@@ -866,14 +853,14 @@
               "city": "Toronto",
               "name": "Raptors",
               "color": "#CE1141",
-              "w": 11,
+              "w": 12,
               "l": 16,
               "t": 0,
-              "pf": 3025,
-              "pa": 3016,
+              "pf": 3133,
+              "pa": 3122,
               "rank": 19,
               "heat": "Steady",
-              "seed": 9,
+              "seed": 8,
               "form": "5-5",
               "trend": [
                 1,
@@ -902,18 +889,19 @@
                 -4,
                 -5,
                 -6,
-                -5
+                -5,
+                -4
               ],
-              "story": "The Raptors are 11-16 but have a +9 point differential, and beat GS 115-112 to end a three-game skid.",
+              "story": "The Raptors are 12-16 but have won 2 straight, beating HOU 108-106 after trailing by 16.",
               "player": {
                 "name": "Scottie Barnes",
                 "pos": "F",
-                "line": "28.1 pts, 6.8 reb, 5.6 ast per game in 20 games"
+                "line": "Averaging 28.1 pts and 6.8 reb in 20 games"
               },
               "next": {
-                "opp": "HOU",
-                "home": true,
-                "kickoff": "2026-12-20T20:30Z",
+                "opp": "WSH",
+                "home": false,
+                "kickoff": "2026-12-23T00:00Z",
                 "network": "NBA League Pass"
               }
             },
@@ -922,15 +910,15 @@
               "city": "Brooklyn",
               "name": "Nets",
               "color": "#000000",
-              "w": 9,
+              "w": 10,
               "l": 18,
               "t": 0,
-              "pf": 2988,
-              "pa": 3134,
-              "rank": 24,
+              "pf": 3093,
+              "pa": 3236,
+              "rank": 22,
               "heat": "Steady",
-              "seed": 14,
-              "form": "5-5",
+              "seed": 12,
+              "form": "6-4",
               "trend": [
                 -1,
                 -2,
@@ -958,18 +946,19 @@
                 -8,
                 -7,
                 -8,
-                -9
+                -9,
+                -8
               ],
-              "story": "The Nets are 9-18, 14th in the East, and have lost two straight, most recently 101-97 to ORL.",
+              "story": "The Nets are 10-18 with a -5.1 point differential per game, but beat WSH 105-102 in their latest game.",
               "player": {
-                "name": "Julius Randle",
+                "name": "Trey Murphy III",
                 "pos": "F",
-                "line": "22.9 pts per game; 24 pts and 9 reb vs ORL"
+                "line": "22 pts and the game-clinching steal vs WSH"
               },
               "next": {
-                "opp": "WSH",
+                "opp": "POR",
                 "home": true,
-                "kickoff": "2026-12-20T20:00Z",
+                "kickoff": "2026-12-22T00:30Z",
                 "network": "NBA League Pass"
               }
             }
@@ -988,7 +977,7 @@
               "t": 0,
               "pf": 2994,
               "pa": 2886,
-              "rank": 8,
+              "rank": 9,
               "heat": "Steady",
               "seed": 5,
               "form": "5-5",
@@ -1046,7 +1035,7 @@
               "pa": 3328,
               "rank": 21,
               "heat": "Steady",
-              "seed": 8,
+              "seed": 9,
               "form": "6-4",
               "trend": [
                 -1,
@@ -1157,7 +1146,7 @@
               "t": 0,
               "pf": 3224,
               "pa": 3295,
-              "rank": 23,
+              "rank": 24,
               "heat": "Cool",
               "seed": 11,
               "form": "2-8",
@@ -1277,7 +1266,7 @@
               "t": 0,
               "pf": 3198,
               "pa": 3131,
-              "rank": 7,
+              "rank": 6,
               "heat": "Warm",
               "seed": 3,
               "form": "8-2",
@@ -1333,7 +1322,7 @@
               "t": 0,
               "pf": 3074,
               "pa": 3010,
-              "rank": 9,
+              "rank": 8,
               "heat": "Steady",
               "seed": 4,
               "form": "6-4",
@@ -1441,13 +1430,13 @@
               "name": "Wizards",
               "color": "#002B5C",
               "w": 10,
-              "l": 18,
+              "l": 19,
               "t": 0,
-              "pf": 3053,
-              "pa": 3235,
+              "pf": 3155,
+              "pa": 3340,
               "rank": 25,
               "heat": "Cool",
-              "seed": 12,
+              "seed": 13,
               "form": "3-7",
               "trend": [
                 1,
@@ -1477,18 +1466,19 @@
                 -7,
                 -8,
                 -9,
-                -8
+                -8,
+                -9
               ],
-              "story": "The Wizards are 10-18 with a -6.5 per-game margin, but just beat NY 108-105.",
+              "story": "The Wizards are 10-19 with a -185 point differential and lost 105-102 at BKN, going 3-7 in their last 10.",
               "player": {
                 "name": "Anthony Davis",
                 "pos": "F",
-                "line": "31 pts and 19 reb vs BOS; 24.8 pts per game"
+                "line": "24.7 pts, 11.1 reb per game; 23 pts vs BKN"
               },
               "next": {
-                "opp": "BKN",
-                "home": false,
-                "kickoff": "2026-12-20T20:00Z",
+                "opp": "TOR",
+                "home": true,
+                "kickoff": "2026-12-23T00:00Z",
                 "network": "NBA League Pass"
               }
             },
@@ -1502,9 +1492,9 @@
               "t": 0,
               "pf": 2803,
               "pa": 2941,
-              "rank": 22,
+              "rank": 23,
               "heat": "Steady",
-              "seed": 13,
+              "seed": 14,
               "form": "5-5",
               "trend": [
                 1,
@@ -1684,7 +1674,7 @@
               "t": 0,
               "pf": 2993,
               "pa": 3018,
-              "rank": 18,
+              "rank": 20,
               "heat": "Cool",
               "seed": 8,
               "form": "4-6",
@@ -1915,7 +1905,7 @@
               "t": 0,
               "pf": 3054,
               "pa": 3069,
-              "rank": 17,
+              "rank": 18,
               "heat": "Steady",
               "seed": 10,
               "form": "5-5",
@@ -1966,15 +1956,15 @@
               "city": "Phoenix",
               "name": "Suns",
               "color": "#E56020",
-              "w": 13,
+              "w": 14,
               "l": 14,
               "t": 0,
-              "pf": 3055,
-              "pa": 3088,
-              "rank": 20,
+              "pf": 3160,
+              "pa": 3184,
+              "rank": 17,
               "heat": "Steady",
               "seed": 11,
-              "form": "4-6",
+              "form": "5-5",
               "trend": [
                 -1,
                 0,
@@ -2002,18 +1992,19 @@
                 -4,
                 -3,
                 -2,
-                -1
+                -1,
+                0
               ],
-              "story": "The Suns are 13-14 but have won three straight, the latest 119-113 at MIL on Dec 18.",
+              "story": "The Suns are 14-14 and have won 4 straight, the latest 105-96 at MEM behind Devin Booker's 35 points.",
               "player": {
                 "name": "Devin Booker",
                 "pos": "G",
-                "line": "34 pts, 7 reb and 6 ast vs MIL"
+                "line": "35 pts and 9 reb vs MEM"
               },
               "next": {
-                "opp": "MEM",
+                "opp": "MIN",
                 "home": false,
-                "kickoff": "2026-12-20T21:00Z",
+                "kickoff": "2026-12-22T01:00Z",
                 "network": "NBA League Pass"
               }
             },
@@ -2142,7 +2133,7 @@
               "t": 0,
               "pf": 3461,
               "pa": 3186,
-              "rank": 3,
+              "rank": 2,
               "heat": "Warm",
               "seed": 2,
               "form": "7-3",
@@ -2197,14 +2188,14 @@
               "name": "Rockets",
               "color": "#CE1141",
               "w": 21,
-              "l": 7,
+              "l": 8,
               "t": 0,
-              "pf": 3317,
-              "pa": 3066,
-              "rank": 2,
-              "heat": "Hot",
+              "pf": 3423,
+              "pa": 3174,
+              "rank": 3,
+              "heat": "Warm",
               "seed": 3,
-              "form": "8-2",
+              "form": "7-3",
               "trend": [
                 1,
                 2,
@@ -2233,19 +2224,20 @@
                 13,
                 12,
                 13,
-                14
+                14,
+                13
               ],
-              "story": "The Rockets are 21-7 and have won two straight, most recently 131-104 at MEM.",
+              "story": "Lost to TOR 108-106 last time out; +249 on the season.",
               "player": {
                 "name": "Alperen Sengun",
                 "pos": "C",
-                "line": "25 pts and 7 ast at MEM; 22.2 pts per game"
+                "line": "22.3 pts, 8.8 reb, 7.4 ast per game"
               },
               "next": {
-                "opp": "TOR",
+                "opp": "PHI",
                 "home": false,
-                "kickoff": "2026-12-20T20:30Z",
-                "network": "NBA League Pass"
+                "kickoff": "2026-12-24T00:30Z",
+                "network": "Prime Video"
               }
             },
             {
@@ -2254,14 +2246,14 @@
               "name": "Grizzlies",
               "color": "#5D76A9",
               "w": 19,
-              "l": 10,
+              "l": 11,
               "t": 0,
-              "pf": 3357,
-              "pa": 3181,
-              "rank": 6,
+              "pf": 3453,
+              "pa": 3286,
+              "rank": 7,
               "heat": "Steady",
               "seed": 5,
-              "form": "5-5",
+              "form": "4-6",
               "trend": [
                 1,
                 2,
@@ -2291,18 +2283,19 @@
                 8,
                 9,
                 10,
-                9
+                9,
+                8
               ],
-              "story": "The Grizzlies are 19-10 but only 5-5 in their last 10, after a 131-104 loss to HOU.",
+              "story": "Lost to PHX 105-96 last time out; +167 on the season.",
               "player": {
-                "name": "Cam Spencer",
+                "name": "Ty Jerome",
                 "pos": "G",
-                "line": "25 pts and 5 reb vs HOU; 5.9 ast per game"
+                "line": "21.9 pts, 3.4 reb, 4.8 ast per game"
               },
               "next": {
-                "opp": "PHX",
-                "home": true,
-                "kickoff": "2026-12-20T21:00Z",
+                "opp": "NO",
+                "home": false,
+                "kickoff": "2026-12-22T01:00Z",
                 "network": "NBA League Pass"
               }
             },

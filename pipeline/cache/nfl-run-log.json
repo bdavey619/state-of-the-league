@@ -1,13 +1,38 @@
 {
-  "at": "2026-12-20T17:46:14.817Z",
+  "at": "2026-12-21T00:30:26.793Z",
   "model": "claude-sonnet-5-5",
-  "claudeStories": 32,
+  "claudeStories": 27,
   "recap": "claude",
-  "newChanges": 0,
+  "newChanges": 11,
   "polymarket": [
-    "DET@MIN: 36-65 via slug (0h)",
-    "BUF@DEN: 60-41 via slug (0h)",
-    "LAR@SEA: 33-68 via slug (0h)"
+    "DET@MIN: 37-64 via slug (0h)",
+    "SF@KC: 58-42 via slug (0h)",
+    "BUF@DEN: 64-37 via slug (0h)"
   ],
-  "issues": []
+  "issues": [
+    {
+      "teams": [
+        "BUF",
+        "NE",
+        "NYJ",
+        "MIA"
+      ],
+      "error": "Could not parse JSON (stop_reason end_turn): ```json\n[\n  {\n    \"abbr\": \"BUF\",\n    \"story\": \"The Bills are 12-2 and have won two straight, though their +115 point differential trails what the record suggests.\",\n    \"player\": {\n      \"name\": \"Khal"
+    },
+    {
+      "attempt": 1,
+      "problems": [
+        "TEN: numbers not in facts: 2022"
+      ]
+    },
+    {
+      "teams": [
+        "NYG",
+        "WSH",
+        "DAL",
+        "PHI"
+      ],
+      "error": "Could not parse JSON (stop_reason end_turn): ```json\n[\n  {\n    \"abbr\": \"NYG\",\n    \"story\": \"The Giants are 8-5-1 and lead the NFC East despite a -14 point differential, after beating CLE 21-13 in Week 15.\",\n    \"player\": {\n      \"name\": \"Cam Ska"
+    }
+  ]
 }

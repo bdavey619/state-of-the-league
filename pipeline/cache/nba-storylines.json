@@ -26,14 +26,14 @@
     }
   },
   "TOR": {
-    "key": "401910139|401910150",
+    "key": "401910150|401910169",
     "result": {
       "abbr": "TOR",
-      "story": "The Raptors are 11-16 but have a +9 point differential, and beat GS 115-112 to end a three-game skid.",
+      "story": "The Raptors are 12-16 but have won 2 straight, beating HOU 108-106 after trailing by 16.",
       "player": {
         "name": "Scottie Barnes",
         "pos": "F",
-        "line": "28.1 pts, 6.8 reb, 5.6 ast per game in 20 games"
+        "line": "Averaging 28.1 pts and 6.8 reb in 20 games"
       },
       "source": "claude"
     }
@@ -52,14 +52,14 @@
     }
   },
   "BKN": {
-    "key": "401910137|401910149",
+    "key": "401910149|401910162",
     "result": {
       "abbr": "BKN",
-      "story": "The Nets are 9-18, 14th in the East, and have lost two straight, most recently 101-97 to ORL.",
+      "story": "The Nets are 10-18 with a -5.1 point differential per game, but beat WSH 105-102 in their latest game.",
       "player": {
-        "name": "Julius Randle",
+        "name": "Trey Murphy III",
         "pos": "F",
-        "line": "22.9 pts per game; 24 pts and 9 reb vs ORL"
+        "line": "22 pts and the game-clinching steal vs WSH"
       },
       "source": "claude"
     }
@@ -143,14 +143,14 @@
     }
   },
   "WSH": {
-    "key": "401910135|401910149",
+    "key": "401910149|401910169",
     "result": {
       "abbr": "WSH",
-      "story": "The Wizards are 10-18 with a -6.5 per-game margin, but just beat NY 108-105.",
+      "story": "The Wizards are 10-19 with a -185 point differential and lost 105-102 at BKN, going 3-7 in their last 10.",
       "player": {
         "name": "Anthony Davis",
         "pos": "F",
-        "line": "31 pts and 19 reb vs BOS; 24.8 pts per game"
+        "line": "24.7 pts, 11.1 reb per game; 23 pts vs BKN"
       },
       "source": "claude"
     }
@@ -286,14 +286,14 @@
     }
   },
   "PHX": {
-    "key": "401910141|401910151",
+    "key": "401910151|401910164",
     "result": {
       "abbr": "PHX",
-      "story": "The Suns are 13-14 but have won three straight, the latest 119-113 at MIL on Dec 18.",
+      "story": "The Suns are 14-14 and have won 4 straight, the latest 105-96 at MEM behind Devin Booker's 35 points.",
       "player": {
         "name": "Devin Booker",
         "pos": "G",
-        "line": "34 pts, 7 reb and 6 ast vs MIL"
+        "line": "35 pts and 9 reb vs MEM"
       },
       "source": "claude"
     }
@@ -325,16 +325,16 @@
     }
   },
   "HOU": {
-    "key": "401910140|401910150",
+    "key": "401910150|401910179",
     "result": {
       "abbr": "HOU",
-      "story": "The Rockets are 21-7 and have won two straight, most recently 131-104 at MEM.",
+      "story": "Lost to TOR 108-106 last time out; +249 on the season.",
       "player": {
         "name": "Alperen Sengun",
         "pos": "C",
-        "line": "25 pts and 7 ast at MEM; 22.2 pts per game"
+        "line": "22.3 pts, 8.8 reb, 7.4 ast per game"
       },
-      "source": "claude"
+      "source": "template"
     }
   },
   "SA": {
@@ -351,16 +351,16 @@
     }
   },
   "MEM": {
-    "key": "401910140|401910151",
+    "key": "401910151|401910165",
     "result": {
       "abbr": "MEM",
-      "story": "The Grizzlies are 19-10 but only 5-5 in their last 10, after a 131-104 loss to HOU.",
+      "story": "Lost to PHX 105-96 last time out; +167 on the season.",
       "player": {
-        "name": "Cam Spencer",
+        "name": "Ty Jerome",
         "pos": "G",
-        "line": "25 pts and 5 reb vs HOU; 5.9 ast per game"
+        "line": "21.9 pts, 3.4 reb, 4.8 ast per game"
       },
-      "source": "claude"
+      "source": "template"
     }
   },
   "DAL": {
