@@ -10,10 +10,31 @@
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-12-21T00:30:26.793Z",
+  "updatedAt": "2026-12-21T13:24:43.947Z",
   "powerSource": "ESPN NFL Nation (Week 15, Dec 15)",
   "aiStorylines": true,
   "changes": [
+    {
+      "at": "2026-12-21T13:24:43.947Z",
+      "abbr": "DET",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Lions are now running hot."
+    },
+    {
+      "at": "2026-12-21T13:24:43.947Z",
+      "abbr": "MIN",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Vikings have cooled off."
+    },
+    {
+      "at": "2026-12-21T13:24:43.947Z",
+      "abbr": "DET",
+      "kind": "streak",
+      "weight": 2,
+      "text": "The Lions have won 3 straight."
+    },
     {
       "at": "2026-12-21T00:30:26.793Z",
       "abbr": "CIN",
@@ -335,48 +356,6 @@
       "kind": "streak",
       "weight": 2,
       "text": "The Panthers have won 3 straight."
-    },
-    {
-      "at": "2026-11-30T02:45:36.953Z",
-      "abbr": "NE",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Patriots have warmed up after a rough stretch."
-    },
-    {
-      "at": "2026-11-30T02:45:36.953Z",
-      "abbr": "NYJ",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Jets have warmed up after a rough stretch."
-    },
-    {
-      "at": "2026-11-30T02:45:36.953Z",
-      "abbr": "MIA",
-      "kind": "streak",
-      "weight": 3,
-      "text": "The Dolphins have lost 5 straight."
-    },
-    {
-      "at": "2026-11-30T02:45:36.953Z",
-      "abbr": "BAL",
-      "kind": "streak",
-      "weight": 3,
-      "text": "The Ravens have lost 7 straight."
-    },
-    {
-      "at": "2026-11-30T02:45:36.953Z",
-      "abbr": "WSH",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Commanders are now running hot."
-    },
-    {
-      "at": "2026-11-30T02:45:36.953Z",
-      "abbr": "WSH",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The Commanders have won 3 straight."
     }
   ],
   "recap": {
@@ -411,43 +390,6 @@
     "window": "this week",
     "games": [
       {
-        "id": "401873138",
-        "kickoff": "2026-12-21T01:20Z",
-        "network": "NBC",
-        "away": {
-          "abbr": "DET",
-          "name": "Lions",
-          "color": "#0076B6",
-          "rec": "10-3"
-        },
-        "home": {
-          "abbr": "MIN",
-          "name": "Vikings",
-          "color": "#4F2683",
-          "rec": "10-3"
-        },
-        "score": 83,
-        "tier": "must",
-        "reasons": [
-          "Top-8 vs top-8",
-          "Projected coin flip",
-          "Vikings have won 3 straight"
-        ],
-        "polymarket": {
-          "url": "https://polymarket.com/event/nfl-det-min-2026-12-21",
-          "slug": "nfl-det-min-2026-12-21",
-          "marketSlug": "nfl-det-min-2026-12-21",
-          "sides": [
-            "away",
-            "home"
-          ],
-          "away": 0.365,
-          "home": 0.635,
-          "volume": 2033913,
-          "at": "2026-12-21T00:30:26.793Z"
-        }
-      },
-      {
         "id": "401873153",
         "kickoff": "2026-12-27T21:25Z",
         "network": "CBS",
@@ -478,10 +420,10 @@
             "away",
             "home"
           ],
-          "away": 0.58,
-          "home": 0.42,
-          "volume": 2424,
-          "at": "2026-12-21T00:30:26.793Z"
+          "away": 0.585,
+          "home": 0.415,
+          "volume": 7408,
+          "at": "2026-12-21T13:24:43.947Z"
         }
       },
       {
@@ -515,10 +457,10 @@
             "away",
             "home"
           ],
-          "away": 0.635,
-          "home": 0.365,
-          "volume": 2629,
-          "at": "2026-12-21T00:30:26.793Z"
+          "away": 0.615,
+          "home": 0.385,
+          "volume": 9205,
+          "at": "2026-12-21T13:24:43.947Z"
         }
       },
       {
@@ -543,7 +485,20 @@
           "Two winning teams",
           "Should be close",
           "Seahawks have won 3 straight"
-        ]
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nfl-la-sea-2026-12-26",
+          "slug": "nfl-la-sea-2026-12-26",
+          "marketSlug": "nfl-la-sea-2026-12-26",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.315,
+          "home": 0.685,
+          "volume": 6758,
+          "at": "2026-12-21T13:24:43.947Z"
+        }
       },
       {
         "id": "401873141",
@@ -566,29 +521,6 @@
         "reasons": [
           "Two winning teams",
           "Should be close"
-        ]
-      },
-      {
-        "id": "401873147",
-        "kickoff": "2026-12-27T01:00Z",
-        "network": "NFL Net",
-        "away": {
-          "abbr": "WSH",
-          "name": "Commanders",
-          "color": "#5A1414",
-          "rec": "6-7-1"
-        },
-        "home": {
-          "abbr": "MIN",
-          "name": "Vikings",
-          "color": "#4F2683",
-          "rec": "10-3"
-        },
-        "score": 62,
-        "tier": "other",
-        "reasons": [
-          "Should be close",
-          "Vikings have won 3 straight"
         ]
       },
       {
@@ -676,6 +608,50 @@
         "score": 48,
         "tier": "other",
         "reasons": []
+      },
+      {
+        "id": "401873147",
+        "kickoff": "2026-12-27T01:00Z",
+        "network": "NFL Net",
+        "away": {
+          "abbr": "WSH",
+          "name": "Commanders",
+          "color": "#5A1414",
+          "rec": "6-7-1"
+        },
+        "home": {
+          "abbr": "MIN",
+          "name": "Vikings",
+          "color": "#4F2683",
+          "rec": "10-4"
+        },
+        "score": 48,
+        "tier": "other",
+        "reasons": [
+          "Should be close"
+        ]
+      },
+      {
+        "id": "401873146",
+        "kickoff": "2026-12-27T18:00Z",
+        "network": "CBS",
+        "away": {
+          "abbr": "TB",
+          "name": "Buccaneers",
+          "color": "#D50A0A",
+          "rec": "5-9"
+        },
+        "home": {
+          "abbr": "ATL",
+          "name": "Falcons",
+          "color": "#A71930",
+          "rec": "4-10"
+        },
+        "score": 45,
+        "tier": "other",
+        "reasons": [
+          "Projected coin flip"
+        ]
       }
     ]
   },
@@ -823,11 +799,11 @@
                   "home": false
                 }
               ],
-              "story": "5-9, but only -27 on points; close losses have hurt.",
+              "story": "The Jets are 5-9 but beat ARI 35-14 last week, and their point differential is -27.",
               "player": {
                 "name": "Geno Smith",
                 "pos": "QB",
-                "line": "Team's passing leader: 2474 yds"
+                "line": "18 of 23 for 261 yds and 2 TD vs ARI"
               },
               "next": {
                 "opp": "NE",
@@ -874,11 +850,11 @@
                   "home": false
                 }
               ],
-              "story": "Lost 8 straight; -162 on the season.",
+              "story": "The Dolphins are 1-13 and have lost eight straight, most recently 28-7 at GB.",
               "player": {
-                "name": "Ollie Gordon II",
-                "pos": "RB",
-                "line": "Team's rushing leader: 253 yds"
+                "name": "Kyle McCord",
+                "pos": "QB",
+                "line": "315 yds and a TD vs CHI in Wk 14"
               },
               "next": {
                 "opp": "LAC",
@@ -1551,11 +1527,11 @@
                   "home": true
                 }
               ],
-              "story": "8-5-1, though a -14 point differential says they've been fortunate.",
+              "story": "The Giants lead the NFC East at 8-5-1 despite a -14 point differential, after beating CLE 21-13.",
               "player": {
                 "name": "Cam Skattebo",
                 "pos": "RB",
-                "line": "Team's rushing leader: 434 yds"
+                "line": "117 yds and a TD on 18 carries vs CLE"
               },
               "next": {
                 "opp": "DET",
@@ -1602,11 +1578,11 @@
                   "home": true
                 }
               ],
-              "story": "Lost to ATL 22-21 last time out; -20 on the season.",
+              "story": "The Commanders are 6-7-1 and second in the NFC East after losing 22-21 to ATL in Week 15.",
               "player": {
-                "name": "Jayden Daniels",
-                "pos": "QB",
-                "line": "Team's rushing leader: 1178 yds"
+                "name": "Jacory Croskey-Merritt",
+                "pos": "RB",
+                "line": "130 yds on 17 carries vs HOU in Week 14"
               },
               "next": {
                 "opp": "MIN",
@@ -1649,11 +1625,11 @@
                   "home": false
                 }
               ],
-              "story": "Lost 3 straight; -9 on the season.",
+              "story": "The Cowboys have clinched a losing record at 5-9 after three straight losses, the latest 30-23 at LAR.",
               "player": {
                 "name": "Dak Prescott",
                 "pos": "QB",
-                "line": "Team's passing leader: 2312 yds"
+                "line": "Led the team in passing in 9 games, 2312 yds"
               },
               "next": {
                 "opp": "JAX",
@@ -1774,22 +1750,14 @@
               "city": "Detroit",
               "name": "Lions",
               "color": "#0076B6",
-              "w": 10,
+              "w": 11,
               "l": 3,
               "t": 0,
-              "pf": 374,
-              "pa": 295,
+              "pf": 401,
+              "pa": 319,
               "rank": 4,
-              "heat": "Warm",
+              "heat": "Hot",
               "last3": [
-                {
-                  "week": 12,
-                  "result": "L",
-                  "for": 35,
-                  "against": 39,
-                  "opp": "CHI",
-                  "home": true
-                },
                 {
                   "week": 13,
                   "result": "W",
@@ -1805,19 +1773,27 @@
                   "against": 24,
                   "opp": "TEN",
                   "home": true
+                },
+                {
+                  "week": 15,
+                  "result": "W",
+                  "for": 27,
+                  "against": 24,
+                  "opp": "MIN",
+                  "home": false
                 }
               ],
-              "story": "The Lions beat TEN 31-24 to reach 10-3, tied with MIN for 2nd in the NFC North, and play at MIN next.",
+              "story": "The Lions are 11-3 and have won three straight, the latest a 27-24 win at MIN.",
               "player": {
-                "name": "Jameson Williams",
-                "pos": "WR",
-                "line": "132 yds and a TD vs TEN in Wk 14"
+                "name": "Jahmyr Gibbs",
+                "pos": "RB",
+                "line": "133 rushing yds and 2 TD at MIN"
               },
               "next": {
-                "opp": "MIN",
-                "home": false,
-                "kickoff": "2026-12-21T01:20Z",
-                "network": "NBC"
+                "opp": "NYG",
+                "home": true,
+                "kickoff": "2026-12-29T01:15Z",
+                "network": "ESPN"
               }
             },
             {
@@ -1826,21 +1802,13 @@
               "name": "Vikings",
               "color": "#4F2683",
               "w": 10,
-              "l": 3,
+              "l": 4,
               "t": 0,
-              "pf": 254,
-              "pa": 201,
+              "pf": 278,
+              "pa": 228,
               "rank": 5,
-              "heat": "Hot",
+              "heat": "Steady",
               "last3": [
-                {
-                  "week": 12,
-                  "result": "W",
-                  "for": 28,
-                  "against": 14,
-                  "opp": "ATL",
-                  "home": true
-                },
                 {
                   "week": 13,
                   "result": "W",
@@ -1856,19 +1824,27 @@
                   "against": 9,
                   "opp": "NE",
                   "home": false
+                },
+                {
+                  "week": 15,
+                  "result": "L",
+                  "for": 24,
+                  "against": 27,
+                  "opp": "DET",
+                  "home": true
                 }
               ],
-              "story": "The Vikings are 10-3 and have won 3 straight, most recently beating NE 10-9 on Thursday.",
+              "story": "The Vikings are 10-4 but lost 27-24 to DET in Week 15 after a late Kirk Cousins interception.",
               "player": {
-                "name": "Justin Jefferson",
-                "pos": "WR",
-                "line": "7 catches, 83 yds vs NE"
+                "name": "Kirk Cousins",
+                "pos": "QB",
+                "line": "35/44, 262 yds, 3 TD and 2 INT vs DET"
               },
               "next": {
-                "opp": "DET",
+                "opp": "WSH",
                 "home": true,
-                "kickoff": "2026-12-21T01:20Z",
-                "network": "NBC"
+                "kickoff": "2026-12-27T01:00Z",
+                "network": "NFL Net"
               }
             },
             {

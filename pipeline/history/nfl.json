@@ -253,27 +253,27 @@
       "seed": 2
     },
     "DET": {
-      "w": 10,
+      "w": 11,
       "l": 3,
       "t": 0,
       "rank": 4,
-      "heat": "Warm",
+      "heat": "Hot",
       "place": 2,
       "division": "NFC North",
-      "streak": "W2",
-      "pct": 0.7692307692307693,
+      "streak": "W3",
+      "pct": 0.7857142857142857,
       "seed": 3
     },
     "MIN": {
       "w": 10,
-      "l": 3,
+      "l": 4,
       "t": 0,
       "rank": 5,
-      "heat": "Hot",
+      "heat": "Steady",
       "place": 3,
       "division": "NFC North",
-      "streak": "W3",
-      "pct": 0.7692307692307693,
+      "streak": "L1",
+      "pct": 0.7142857142857143,
       "seed": 4
     },
     "GB": {
@@ -387,48 +387,6 @@
   },
   "powerSource": "ESPN NFL Nation (Week 15, Dec 15)",
   "events": [
-    {
-      "at": "2026-11-30T02:45:36.953Z",
-      "abbr": "NE",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Patriots have warmed up after a rough stretch."
-    },
-    {
-      "at": "2026-11-30T02:45:36.953Z",
-      "abbr": "NYJ",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Jets have warmed up after a rough stretch."
-    },
-    {
-      "at": "2026-11-30T02:45:36.953Z",
-      "abbr": "MIA",
-      "kind": "streak",
-      "weight": 3,
-      "text": "The Dolphins have lost 5 straight."
-    },
-    {
-      "at": "2026-11-30T02:45:36.953Z",
-      "abbr": "BAL",
-      "kind": "streak",
-      "weight": 3,
-      "text": "The Ravens have lost 7 straight."
-    },
-    {
-      "at": "2026-11-30T02:45:36.953Z",
-      "abbr": "WSH",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Commanders are now running hot."
-    },
-    {
-      "at": "2026-11-30T02:45:36.953Z",
-      "abbr": "WSH",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The Commanders have won 3 straight."
-    },
     {
       "at": "2026-12-01T09:58:48.468Z",
       "abbr": "CAR",
@@ -750,6 +708,27 @@
       "kind": "heat",
       "weight": 3,
       "text": "The Saints have warmed up after a rough stretch."
+    },
+    {
+      "at": "2026-12-21T13:24:43.947Z",
+      "abbr": "DET",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Lions are now running hot."
+    },
+    {
+      "at": "2026-12-21T13:24:43.947Z",
+      "abbr": "DET",
+      "kind": "streak",
+      "weight": 2,
+      "text": "The Lions have won 3 straight."
+    },
+    {
+      "at": "2026-12-21T13:24:43.947Z",
+      "abbr": "MIN",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Vikings have cooled off."
     }
   ],
   "recap": {

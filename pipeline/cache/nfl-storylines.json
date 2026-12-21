@@ -29,26 +29,26 @@
     "key": "401873135|401873151",
     "result": {
       "abbr": "NYJ",
-      "story": "5-9, but only -27 on points; close losses have hurt.",
+      "story": "The Jets are 5-9 but beat ARI 35-14 last week, and their point differential is -27.",
       "player": {
         "name": "Geno Smith",
         "pos": "QB",
-        "line": "Team's passing leader: 2474 yds"
+        "line": "18 of 23 for 261 yds and 2 TD vs ARI"
       },
-      "source": "template"
+      "source": "claude"
     }
   },
   "MIA": {
     "key": "401873133|401873150",
     "result": {
       "abbr": "MIA",
-      "story": "Lost 8 straight; -162 on the season.",
+      "story": "The Dolphins are 1-13 and have lost eight straight, most recently 28-7 at GB.",
       "player": {
-        "name": "Ollie Gordon II",
-        "pos": "RB",
-        "line": "Team's rushing leader: 253 yds"
+        "name": "Kyle McCord",
+        "pos": "QB",
+        "line": "315 yds and a TD vs CHI in Wk 14"
       },
-      "source": "template"
+      "source": "claude"
     }
   },
   "PIT": {
@@ -211,39 +211,39 @@
     "key": "401873130|401873155",
     "result": {
       "abbr": "NYG",
-      "story": "8-5-1, though a -14 point differential says they've been fortunate.",
+      "story": "The Giants lead the NFC East at 8-5-1 despite a -14 point differential, after beating CLE 21-13.",
       "player": {
         "name": "Cam Skattebo",
         "pos": "RB",
-        "line": "Team's rushing leader: 434 yds"
+        "line": "117 yds and a TD on 18 carries vs CLE"
       },
-      "source": "template"
+      "source": "claude"
     }
   },
   "DAL": {
     "key": "401873136|401873154",
     "result": {
       "abbr": "DAL",
-      "story": "Lost 3 straight; -9 on the season.",
+      "story": "The Cowboys have clinched a losing record at 5-9 after three straight losses, the latest 30-23 at LAR.",
       "player": {
         "name": "Dak Prescott",
         "pos": "QB",
-        "line": "Team's passing leader: 2312 yds"
+        "line": "Led the team in passing in 9 games, 2312 yds"
       },
-      "source": "template"
+      "source": "claude"
     }
   },
   "WSH": {
     "key": "401873127|401873147",
     "result": {
       "abbr": "WSH",
-      "story": "Lost to ATL 22-21 last time out; -20 on the season.",
+      "story": "The Commanders are 6-7-1 and second in the NFC East after losing 22-21 to ATL in Week 15.",
       "player": {
-        "name": "Jayden Daniels",
-        "pos": "QB",
-        "line": "Team's rushing leader: 1178 yds"
+        "name": "Jacory Croskey-Merritt",
+        "pos": "RB",
+        "line": "130 yds on 17 carries vs HOU in Week 14"
       },
-      "source": "template"
+      "source": "claude"
     }
   },
   "PHI": {
@@ -260,14 +260,14 @@
     }
   },
   "MIN": {
-    "key": "401873109|401873138",
+    "key": "401873138|401873147",
     "result": {
       "abbr": "MIN",
-      "story": "The Vikings are 10-3 and have won 3 straight, most recently beating NE 10-9 on Thursday.",
+      "story": "The Vikings are 10-4 but lost 27-24 to DET in Week 15 after a late Kirk Cousins interception.",
       "player": {
-        "name": "Justin Jefferson",
-        "pos": "WR",
-        "line": "7 catches, 83 yds vs NE"
+        "name": "Kirk Cousins",
+        "pos": "QB",
+        "line": "35/44, 262 yds, 3 TD and 2 INT vs DET"
       },
       "source": "claude"
     }
@@ -286,14 +286,14 @@
     }
   },
   "DET": {
-    "key": "401873117|401873138",
+    "key": "401873138|401873155",
     "result": {
       "abbr": "DET",
-      "story": "The Lions beat TEN 31-24 to reach 10-3, tied with MIN for 2nd in the NFC North, and play at MIN next.",
+      "story": "The Lions are 11-3 and have won three straight, the latest a 27-24 win at MIN.",
       "player": {
-        "name": "Jameson Williams",
-        "pos": "WR",
-        "line": "132 yds and a TD vs TEN in Wk 14"
+        "name": "Jahmyr Gibbs",
+        "pos": "RB",
+        "line": "133 rushing yds and 2 TD at MIN"
       },
       "source": "claude"
     }

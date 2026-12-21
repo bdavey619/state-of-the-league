@@ -1,24 +1,13 @@
 {
-  "at": "2026-12-21T00:31:44.252Z",
+  "at": "2026-12-21T13:25:10.418Z",
   "model": "claude-sonnet-5-5",
-  "claudeStories": 28,
+  "claudeStories": 30,
   "recap": "claude",
-  "newChanges": 0,
+  "newChanges": 5,
   "polymarket": [
-    "DET@BOS: 26-75 via slug (0h)",
-    "IND@LAL: 23-78 via slug (0h)",
-    "OKC@ATL: no market"
+    "IND@LAL: 22-79 via slug (0h)",
+    "DET@OKC: no market",
+    "DAL@GS: 45-56 via slug (0h)"
   ],
-  "issues": [
-    {
-      "teams": [
-        "SA",
-        "HOU",
-        "MEM",
-        "DAL",
-        "NO"
-      ],
-      "error": "Could not parse JSON (stop_reason end_turn): [\n  {\"abbr\":\"SA\",\"story\":\"The Spurs are 23-7 and +9.2 per game, but lost 111-107 to CHI on Dec 18 to end a six-game win streak.\",\"player\":{\"name\":\"Victor Wembanyama\",\"pos\":\"F\",\"line\":\"32 pts and 12.6 "
-    }
-  ]
+  "issues": []
 }
