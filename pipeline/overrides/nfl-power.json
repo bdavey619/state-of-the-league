@@ -1,10 +1,10 @@
 {
-  "week": 15,
-  "source": "ESPN NFL Nation (Week 15, Dec 15)",
+  "week": 16,
+  "source": "ESPN NFL Nation (Week 16, Dec 22)",
   "ranks": {
-    "SF": 1, "BUF": 2, "CHI": 3, "DET": 4, "MIN": 5, "KC": 6, "CIN": 7, "DEN": 8,
-    "JAX": 9, "SEA": 10, "LAR": 11, "GB": 12, "CLE": 13, "PIT": 14, "NYG": 15, "CAR": 16,
-    "NE": 17, "WSH": 18, "HOU": 19, "TB": 20, "DAL": 21, "LV": 22, "NYJ": 23, "PHI": 24,
-    "ATL": 25, "BAL": 26, "ARI": 27, "IND": 28, "NO": 29, "TEN": 30, "LAC": 31, "MIA": 32
+    "SF": 1, "BUF": 2, "CHI": 3, "DET": 4, "DEN": 5, "JAX": 6, "MIN": 7, "KC": 8,
+    "SEA": 9, "CIN": 10, "LAR": 11, "CAR": 12, "GB": 13, "NYG": 14, "NE": 15, "CLE": 16,
+    "PIT": 17, "WSH": 18, "HOU": 19, "NYJ": 20, "DAL": 21, "TB": 22, "LV": 23, "ATL": 24,
+    "BAL": 25, "PHI": 26, "NO": 27, "ARI": 28, "TEN": 29, "IND": 30, "LAC": 31, "MIA": 32
   }
 }
