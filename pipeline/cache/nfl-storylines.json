@@ -13,14 +13,14 @@
     }
   },
   "NE": {
-    "key": "401873109|401873139",
+    "key": "401873139|401873151",
     "result": {
       "abbr": "NE",
-      "story": "The Patriots are 7-6 after losing 10-9 to MIN, a week after beating BUF 26-24.",
+      "story": "The Patriots are 8-6 after a 23-20 comeback win at KC and control their AFC playoff hopes.",
       "player": {
         "name": "Tommy DeVito",
         "pos": "QB",
-        "line": "265 yds and 2 TD vs BUF in Wk 13"
+        "line": "23/36, 255 yds and 2 TD in the win at KC"
       },
       "source": "claude"
     }
@@ -169,14 +169,14 @@
     }
   },
   "KC": {
-    "key": "401873119|401873139",
+    "key": "401873139|401873153",
     "result": {
       "abbr": "KC",
-      "story": "The Chiefs are 9-4 with a +102 differential, but lost 30-20 at CIN and have dropped two of three.",
+      "story": "The Chiefs are 9-5 and have lost two straight, the latest 23-20 to NE, despite a +99 point differential.",
       "player": {
-        "name": "Travis Kelce",
-        "pos": "TE",
-        "line": "7 rec, 100 yds and a TD at CIN"
+        "name": "Kenneth Walker III",
+        "pos": "RB",
+        "line": "113 yds and 2 TD vs NE in Wk 15"
       },
       "source": "claude"
     }

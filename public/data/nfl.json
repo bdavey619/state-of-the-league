@@ -2,16 +2,16 @@
   "league": "NFL",
   "season": 2026,
   "seasonLabel": "2026",
-  "week": 15,
-  "badge": "WK 15",
-  "kicker": "Week 15 · through Sun, Dec 20",
-  "throughLabel": "through Sun, Dec 20",
+  "week": 16,
+  "badge": "WK 16",
+  "kicker": "Week 16 · through Mon, Dec 21",
+  "throughLabel": "through Mon, Dec 21",
   "formNote": "Hot/cold reads each team's last three weeks, weighting the latest game most and factoring in margin.",
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-12-22T02:44:30.130Z",
-  "powerSource": "ESPN NFL Nation (Week 15, Dec 15)",
+  "updatedAt": "2026-12-22T13:26:06.197Z",
+  "powerSource": "ESPN NFL Nation (Week 16, Dec 22)",
   "aiStorylines": true,
   "changes": [
     {
@@ -328,60 +328,30 @@
       "kind": "heat",
       "weight": 3,
       "text": "The Rams have cooled off."
-    },
-    {
-      "at": "2026-12-01T09:58:48.468Z",
-      "abbr": "CAR",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Panthers are now running hot."
-    },
-    {
-      "at": "2026-12-01T09:58:48.468Z",
-      "abbr": "TB",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Buccaneers have gone cold."
-    },
-    {
-      "at": "2026-12-01T09:58:48.468Z",
-      "abbr": "TB",
-      "kind": "streak",
-      "weight": 3,
-      "text": "The Buccaneers have lost 3 straight."
-    },
-    {
-      "at": "2026-12-01T09:58:48.468Z",
-      "abbr": "CAR",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The Panthers have won 3 straight."
     }
   ],
   "recap": {
-    "label": "Week 14 recap",
-    "at": "2026-12-15T10:49:30.012Z",
+    "label": "Week 15 recap",
+    "at": "2026-12-22T13:26:06.197Z",
     "bullets": [
       {
-        "text": "The Bears are 11-2, but the Lions and Vikings are both 10-3 and meet next, which keeps the NFC North race alive.",
+        "text": "The 49ers are 13-1 and have won 7 straight, but Mike Evans and Deebo Samuel were hurt in their latest win.",
+        "teams": [
+          "SF"
+        ]
+      },
+      {
+        "text": "The Texans are 5-9 despite a +28 point differential, while the Broncos are 11-3 with only a +38 point differential.",
+        "teams": [
+          "HOU",
+          "DEN"
+        ]
+      },
+      {
+        "text": "The Bears and Lions are both 11-3, but the Bears lost three defensive backs to injury while the Lions have won three straight.",
         "teams": [
           "CHI",
-          "DET",
-          "MIN"
-        ]
-      },
-      {
-        "text": "The Ravens have lost eight straight to fall to 4-9, and the Dolphins have dropped seven in a row and sit at 1-12.",
-        "teams": [
-          "BAL",
-          "MIA"
-        ]
-      },
-      {
-        "text": "The Giants lead the NFC East at 7-5-1 despite a -22 point differential, while the Rams are 7-6 with a +52 mark.",
-        "teams": [
-          "NYG",
-          "LAR"
+          "DET"
         ]
       }
     ]
@@ -389,43 +359,6 @@
   "mustWatch": {
     "window": "this week",
     "games": [
-      {
-        "id": "401873153",
-        "kickoff": "2026-12-27T21:25Z",
-        "network": "CBS",
-        "away": {
-          "abbr": "SF",
-          "name": "49ers",
-          "color": "#AA0000",
-          "rec": "13-1"
-        },
-        "home": {
-          "abbr": "KC",
-          "name": "Chiefs",
-          "color": "#E31837",
-          "rec": "9-4"
-        },
-        "score": 82,
-        "tier": "must",
-        "reasons": [
-          "Top-8 vs top-8",
-          "Projected coin flip",
-          "49ers have won 7 straight"
-        ],
-        "polymarket": {
-          "url": "https://polymarket.com/event/nfl-sf-kc-2026-12-27",
-          "slug": "nfl-sf-kc-2026-12-27",
-          "marketSlug": "nfl-sf-kc-2026-12-27",
-          "sides": [
-            "away",
-            "home"
-          ],
-          "away": 0.615,
-          "home": 0.385,
-          "volume": 13430,
-          "at": "2026-12-22T02:44:30.130Z"
-        }
-      },
       {
         "id": "401873142",
         "kickoff": "2026-12-25T21:30Z",
@@ -442,7 +375,7 @@
           "color": "#FB4F14",
           "rec": "11-3"
         },
-        "score": 80,
+        "score": 83,
         "tier": "must",
         "reasons": [
           "Top-8 vs top-8",
@@ -459,8 +392,45 @@
           ],
           "away": 0.615,
           "home": 0.385,
-          "volume": 16263,
-          "at": "2026-12-22T02:44:30.130Z"
+          "volume": 19079,
+          "at": "2026-12-22T13:26:06.197Z"
+        }
+      },
+      {
+        "id": "401873153",
+        "kickoff": "2026-12-27T21:25Z",
+        "network": "CBS",
+        "away": {
+          "abbr": "SF",
+          "name": "49ers",
+          "color": "#AA0000",
+          "rec": "13-1"
+        },
+        "home": {
+          "abbr": "KC",
+          "name": "Chiefs",
+          "color": "#E31837",
+          "rec": "9-5"
+        },
+        "score": 80,
+        "tier": "must",
+        "reasons": [
+          "Top-8 vs top-8",
+          "Projected coin flip",
+          "49ers have won 7 straight"
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nfl-sf-kc-2026-12-27",
+          "slug": "nfl-sf-kc-2026-12-27",
+          "marketSlug": "nfl-sf-kc-2026-12-27",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.625,
+          "home": 0.375,
+          "volume": 20178,
+          "at": "2026-12-22T13:26:06.197Z"
         }
       },
       {
@@ -479,7 +449,7 @@
           "color": "#69BE28",
           "rec": "9-5"
         },
-        "score": 68,
+        "score": 69,
         "tier": "worth",
         "reasons": [
           "Two winning teams",
@@ -494,34 +464,11 @@
             "away",
             "home"
           ],
-          "away": 0.355,
-          "home": 0.645,
-          "volume": 16028,
-          "at": "2026-12-22T02:44:30.130Z"
+          "away": 0.345,
+          "home": 0.655,
+          "volume": 16451,
+          "at": "2026-12-22T13:26:06.197Z"
         }
-      },
-      {
-        "id": "401873141",
-        "kickoff": "2026-12-25T18:00Z",
-        "network": "Netflix",
-        "away": {
-          "abbr": "GB",
-          "name": "Packers",
-          "color": "#203731",
-          "rec": "8-6"
-        },
-        "home": {
-          "abbr": "CHI",
-          "name": "Bears",
-          "color": "#0B162A",
-          "rec": "11-3"
-        },
-        "score": 65,
-        "tier": "worth",
-        "reasons": [
-          "Two winning teams",
-          "Should be close"
-        ]
       },
       {
         "id": "401873155",
@@ -539,11 +486,34 @@
           "color": "#0076B6",
           "rec": "11-3"
         },
+        "score": 65,
+        "tier": "worth",
+        "reasons": [
+          "Two winning teams",
+          "Lions have won 3 straight"
+        ]
+      },
+      {
+        "id": "401873141",
+        "kickoff": "2026-12-25T18:00Z",
+        "network": "Netflix",
+        "away": {
+          "abbr": "GB",
+          "name": "Packers",
+          "color": "#203731",
+          "rec": "8-6"
+        },
+        "home": {
+          "abbr": "CHI",
+          "name": "Bears",
+          "color": "#0B162A",
+          "rec": "11-3"
+        },
         "score": 64,
         "tier": "other",
         "reasons": [
           "Two winning teams",
-          "Lions have won 3 straight"
+          "Should be close"
         ]
       },
       {
@@ -554,7 +524,7 @@
           "abbr": "NE",
           "name": "Patriots",
           "color": "#002244",
-          "rec": "7-6"
+          "rec": "8-6"
         },
         "home": {
           "abbr": "NYJ",
@@ -562,7 +532,7 @@
           "color": "#125740",
           "rec": "5-9"
         },
-        "score": 54,
+        "score": 58,
         "tier": "other",
         "reasons": [
           "Projected coin flip"
@@ -613,26 +583,6 @@
         ]
       },
       {
-        "id": "401873139",
-        "kickoff": "2026-12-22T01:15Z",
-        "network": "ESPN",
-        "away": {
-          "abbr": "NE",
-          "name": "Patriots",
-          "color": "#002244",
-          "rec": "7-6"
-        },
-        "home": {
-          "abbr": "KC",
-          "name": "Chiefs",
-          "color": "#E31837",
-          "rec": "9-4"
-        },
-        "score": 48,
-        "tier": "other",
-        "reasons": []
-      },
-      {
         "id": "401873147",
         "kickoff": "2026-12-27T01:00Z",
         "network": "NFL Net",
@@ -648,7 +598,29 @@
           "color": "#4F2683",
           "rec": "10-4"
         },
-        "score": 48,
+        "score": 47,
+        "tier": "other",
+        "reasons": [
+          "Should be close"
+        ]
+      },
+      {
+        "id": "401873154",
+        "kickoff": "2026-12-28T01:20Z",
+        "network": "NBC",
+        "away": {
+          "abbr": "JAX",
+          "name": "Jaguars",
+          "color": "#006778",
+          "rec": "10-4"
+        },
+        "home": {
+          "abbr": "DAL",
+          "name": "Cowboys",
+          "color": "#003594",
+          "rec": "5-9"
+        },
+        "score": 46,
         "tier": "other",
         "reasons": [
           "Should be close"
@@ -720,22 +692,14 @@
               "city": "New England",
               "name": "Patriots",
               "color": "#002244",
-              "w": 7,
+              "w": 8,
               "l": 6,
               "t": 0,
-              "pf": 291,
-              "pa": 286,
-              "rank": 17,
+              "pf": 314,
+              "pa": 306,
+              "rank": 15,
               "heat": "Warm",
               "last3": [
-                {
-                  "week": 12,
-                  "result": "W",
-                  "for": 35,
-                  "against": 10,
-                  "opp": "LAC",
-                  "home": false
-                },
                 {
                   "week": 13,
                   "result": "W",
@@ -751,19 +715,27 @@
                   "against": 10,
                   "opp": "MIN",
                   "home": true
+                },
+                {
+                  "week": 15,
+                  "result": "W",
+                  "for": 23,
+                  "against": 20,
+                  "opp": "KC",
+                  "home": false
                 }
               ],
-              "story": "The Patriots are 7-6 after losing 10-9 to MIN, a week after beating BUF 26-24.",
+              "story": "The Patriots are 8-6 after a 23-20 comeback win at KC and control their AFC playoff hopes.",
               "player": {
                 "name": "Tommy DeVito",
                 "pos": "QB",
-                "line": "265 yds and 2 TD vs BUF in Wk 13"
+                "line": "23/36, 255 yds and 2 TD in the win at KC"
               },
               "next": {
-                "opp": "KC",
+                "opp": "NYJ",
                 "home": false,
-                "kickoff": "2026-12-22T01:15Z",
-                "network": "ESPN"
+                "kickoff": "2026-12-27T18:00Z",
+                "network": "CBS"
               }
             },
             {
@@ -776,7 +748,7 @@
               "t": 0,
               "pf": 301,
               "pa": 328,
-              "rank": 23,
+              "rank": 20,
               "heat": "Warm",
               "last3": [
                 {
@@ -879,7 +851,7 @@
               "t": 0,
               "pf": 377,
               "pa": 316,
-              "rank": 7,
+              "rank": 10,
               "heat": "Cool",
               "last3": [
                 {
@@ -930,7 +902,7 @@
               "t": 1,
               "pf": 276,
               "pa": 256,
-              "rank": 14,
+              "rank": 17,
               "heat": "Steady",
               "last3": [
                 {
@@ -981,7 +953,7 @@
               "t": 0,
               "pf": 268,
               "pa": 280,
-              "rank": 13,
+              "rank": 16,
               "heat": "Warm",
               "last3": [
                 {
@@ -1032,7 +1004,7 @@
               "t": 1,
               "pf": 310,
               "pa": 366,
-              "rank": 26,
+              "rank": 25,
               "heat": "Steady",
               "last3": [
                 {
@@ -1084,7 +1056,7 @@
               "t": 0,
               "pf": 376,
               "pa": 233,
-              "rank": 9,
+              "rank": 6,
               "heat": "Warm",
               "last3": [
                 {
@@ -1186,7 +1158,7 @@
               "t": 0,
               "pf": 282,
               "pa": 351,
-              "rank": 28,
+              "rank": 30,
               "heat": "Steady",
               "last3": [
                 {
@@ -1233,7 +1205,7 @@
               "t": 0,
               "pf": 288,
               "pa": 392,
-              "rank": 30,
+              "rank": 29,
               "heat": "Warm",
               "last3": [
                 {
@@ -1289,7 +1261,7 @@
               "t": 0,
               "pf": 337,
               "pa": 299,
-              "rank": 8,
+              "rank": 5,
               "heat": "Hot",
               "last3": [
                 {
@@ -1336,21 +1308,13 @@
               "name": "Chiefs",
               "color": "#E31837",
               "w": 9,
-              "l": 4,
+              "l": 5,
               "t": 0,
-              "pf": 318,
-              "pa": 216,
-              "rank": 6,
+              "pf": 338,
+              "pa": 239,
+              "rank": 8,
               "heat": "Cool",
               "last3": [
-                {
-                  "week": 12,
-                  "result": "L",
-                  "for": 10,
-                  "against": 13,
-                  "opp": "BUF",
-                  "home": false
-                },
                 {
                   "week": 13,
                   "result": "W",
@@ -1366,19 +1330,27 @@
                   "against": 30,
                   "opp": "CIN",
                   "home": false
+                },
+                {
+                  "week": 15,
+                  "result": "L",
+                  "for": 20,
+                  "against": 23,
+                  "opp": "NE",
+                  "home": true
                 }
               ],
-              "story": "The Chiefs are 9-4 with a +102 differential, but lost 30-20 at CIN and have dropped two of three.",
+              "story": "The Chiefs are 9-5 and have lost two straight, the latest 23-20 to NE, despite a +99 point differential.",
               "player": {
-                "name": "Travis Kelce",
-                "pos": "TE",
-                "line": "7 rec, 100 yds and a TD at CIN"
+                "name": "Kenneth Walker III",
+                "pos": "RB",
+                "line": "113 yds and 2 TD vs NE in Wk 15"
               },
               "next": {
-                "opp": "NE",
+                "opp": "SF",
                 "home": true,
-                "kickoff": "2026-12-22T01:15Z",
-                "network": "ESPN"
+                "kickoff": "2026-12-27T21:25Z",
+                "network": "CBS"
               }
             },
             {
@@ -1391,7 +1363,7 @@
               "t": 0,
               "pf": 339,
               "pa": 412,
-              "rank": 22,
+              "rank": 23,
               "heat": "Cold",
               "last3": [
                 {
@@ -1500,7 +1472,7 @@
               "t": 1,
               "pf": 314,
               "pa": 328,
-              "rank": 15,
+              "rank": 14,
               "heat": "Cool",
               "last3": [
                 {
@@ -1649,7 +1621,7 @@
               "t": 0,
               "pf": 261,
               "pa": 366,
-              "rank": 24,
+              "rank": 26,
               "heat": "Cold",
               "last3": [
                 {
@@ -1807,7 +1779,7 @@
               "t": 0,
               "pf": 278,
               "pa": 228,
-              "rank": 5,
+              "rank": 7,
               "heat": "Steady",
               "last3": [
                 {
@@ -1858,7 +1830,7 @@
               "t": 0,
               "pf": 337,
               "pa": 314,
-              "rank": 12,
+              "rank": 13,
               "heat": "Warm",
               "last3": [
                 {
@@ -1914,7 +1886,7 @@
               "t": 0,
               "pf": 406,
               "pa": 374,
-              "rank": 16,
+              "rank": 12,
               "heat": "Warm",
               "last3": [
                 {
@@ -1965,7 +1937,7 @@
               "t": 0,
               "pf": 316,
               "pa": 323,
-              "rank": 20,
+              "rank": 22,
               "heat": "Steady",
               "last3": [
                 {
@@ -2016,7 +1988,7 @@
               "t": 0,
               "pf": 311,
               "pa": 381,
-              "rank": 29,
+              "rank": 27,
               "heat": "Steady",
               "last3": [
                 {
@@ -2067,7 +2039,7 @@
               "t": 0,
               "pf": 262,
               "pa": 354,
-              "rank": 25,
+              "rank": 24,
               "heat": "Cool",
               "last3": [
                 {
@@ -2174,7 +2146,7 @@
               "t": 0,
               "pf": 339,
               "pa": 232,
-              "rank": 10,
+              "rank": 9,
               "heat": "Hot",
               "last3": [
                 {
@@ -2276,7 +2248,7 @@
               "t": 0,
               "pf": 261,
               "pa": 423,
-              "rank": 27,
+              "rank": 28,
               "heat": "Cool",
               "last3": [
                 {
