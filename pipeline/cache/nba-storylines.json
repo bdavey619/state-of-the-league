@@ -1,13 +1,13 @@
 {
   "PHI": {
-    "key": "401910131|401910159",
+    "key": "401910159|401910179",
     "result": {
       "abbr": "PHI",
-      "story": "The 76ers are 19-9 despite a -25 point differential, and beat DAL 111-108 to end a four-game skid.",
+      "story": "The 76ers are 19-10 with a -36 point differential, and Embiid is out with an ankle sprain/bone bruise.",
       "player": {
         "name": "Tyrese Maxey",
         "pos": "G",
-        "line": "24.5 pts a game; 31 in the win over DAL"
+        "line": "24.3 pts and 5.2 ast per game, with Embiid out"
       },
       "source": "claude"
     }
@@ -39,14 +39,14 @@
     }
   },
   "NY": {
-    "key": "401910135|401910160",
+    "key": "401910160|401910178",
     "result": {
       "abbr": "NY",
-      "story": "The Knicks are 15-13 but 3-7 in their last 10, and Mike Brown called out the starters after losing at WSH.",
+      "story": "The Knicks are 15-14 with a +71 point differential but have lost 7 of 10, the latest 107-100 at CLE.",
       "player": {
         "name": "Karl-Anthony Towns",
         "pos": "C",
-        "line": "21.3 pts, 13.2 reb per game; 15 reb vs WSH"
+        "line": "13.4 reb per game; 22 pts and 19 reb vs CLE"
       },
       "source": "claude"
     }
@@ -78,14 +78,14 @@
     }
   },
   "CLE": {
-    "key": "401910152|401910160",
+    "key": "401910160|401910174",
     "result": {
       "abbr": "CLE",
-      "story": "The Cavaliers are 12-17, 3-7 in the last 10, but beat UTAH 119-115 for a first home win in a month.",
+      "story": "The Cavaliers are 13-17 but on a 2-game win streak, most recently beating NY 107-100.",
       "player": {
-        "name": "Donovan Mitchell",
-        "pos": "G",
-        "line": "25.4 pts per game; 28 pts vs UTAH"
+        "name": "Evan Mobley",
+        "pos": "C",
+        "line": "22 pts and 12 reb vs NY in the latest win"
       },
       "source": "claude"
     }
@@ -169,27 +169,27 @@
     }
   },
   "CHA": {
-    "key": "401910145|401910159",
+    "key": "401910159|401910173",
     "result": {
       "abbr": "CHA",
-      "story": "The Hornets are 9-18 and lost 119-108 to POR in OT, ending a 4-game win streak.",
+      "story": "The Hornets are 10-18 with a -127 point differential, though they have won 6 of their last 10.",
       "player": {
-        "name": "Coby White",
+        "name": "Grayson Allen",
         "pos": "G",
-        "line": "30 pts vs POR; averaging 18.7 pts in 19 games"
+        "line": "22 pts and 6 reb vs PHI"
       },
       "source": "claude"
     }
   },
   "ORL": {
-    "key": "401910146|401910161",
+    "key": "401910161|401910173",
     "result": {
       "abbr": "ORL",
-      "story": "The Magic are 14-13 and lost 99-91 at ATL on Dec 19, ending a six-game road winning streak.",
+      "story": "The Magic are 15-13, and center Goga Bitadze is out for the season with a ruptured pectoral tendon.",
       "player": {
         "name": "Desmond Bane",
         "pos": "G",
-        "line": "22 pts vs ATL; averaging 18.8 pts this season"
+        "line": "30 pts in the 136-103 win vs SAC"
       },
       "source": "claude"
     }
@@ -312,14 +312,14 @@
     }
   },
   "SAC": {
-    "key": "401910153|401910161",
+    "key": "401910161|401910185",
     "result": {
       "abbr": "SAC",
-      "story": "The Kings are 4-23 with the NBA's worst scoring margin, -11.4 per game, after a 119-107 loss at MIA.",
+      "story": "The Kings are 4-24 with the league's worst scoring margin at -12.1 a game, after a 136-103 loss at ORL.",
       "player": {
         "name": "Darius Acuff Jr.",
         "pos": "G",
-        "line": "24.7 pts per game; 25 pts and 13 ast vs MIA"
+        "line": "24.5 pts and 7.2 ast a game; 17 pts vs ORL"
       },
       "source": "claude"
     }

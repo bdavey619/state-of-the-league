@@ -10,7 +10,7 @@
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-12-21T21:40:37.416Z",
+  "updatedAt": "2026-12-22T02:44:30.130Z",
   "powerSource": "ESPN NFL Nation (Week 15, Dec 15)",
   "aiStorylines": true,
   "changes": [
@@ -420,10 +420,10 @@
             "away",
             "home"
           ],
-          "away": 0.59,
-          "home": 0.41,
-          "volume": 12006,
-          "at": "2026-12-21T21:40:37.416Z"
+          "away": 0.615,
+          "home": 0.385,
+          "volume": 13430,
+          "at": "2026-12-22T02:44:30.130Z"
         }
       },
       {
@@ -459,8 +459,8 @@
           ],
           "away": 0.615,
           "home": 0.385,
-          "volume": 16199,
-          "at": "2026-12-21T21:40:37.416Z"
+          "volume": 16263,
+          "at": "2026-12-22T02:44:30.130Z"
         }
       },
       {
@@ -494,10 +494,10 @@
             "away",
             "home"
           ],
-          "away": 0.35,
-          "home": 0.65,
-          "volume": 15586,
-          "at": "2026-12-21T21:40:37.416Z"
+          "away": 0.355,
+          "home": 0.645,
+          "volume": 16028,
+          "at": "2026-12-22T02:44:30.130Z"
         }
       },
       {
@@ -521,6 +521,29 @@
         "reasons": [
           "Two winning teams",
           "Should be close"
+        ]
+      },
+      {
+        "id": "401873155",
+        "kickoff": "2026-12-29T01:15Z",
+        "network": "ESPN",
+        "away": {
+          "abbr": "NYG",
+          "name": "Giants",
+          "color": "#0B2265",
+          "rec": "8-5-1"
+        },
+        "home": {
+          "abbr": "DET",
+          "name": "Lions",
+          "color": "#0076B6",
+          "rec": "11-3"
+        },
+        "score": 64,
+        "tier": "other",
+        "reasons": [
+          "Two winning teams",
+          "Lions have won 3 straight"
         ]
       },
       {
@@ -629,28 +652,6 @@
         "tier": "other",
         "reasons": [
           "Should be close"
-        ]
-      },
-      {
-        "id": "401873146",
-        "kickoff": "2026-12-27T18:00Z",
-        "network": "CBS",
-        "away": {
-          "abbr": "TB",
-          "name": "Buccaneers",
-          "color": "#D50A0A",
-          "rec": "5-9"
-        },
-        "home": {
-          "abbr": "ATL",
-          "name": "Falcons",
-          "color": "#A71930",
-          "rec": "4-10"
-        },
-        "score": 45,
-        "tier": "other",
-        "reasons": [
-          "Projected coin flip"
         ]
       }
     ]
