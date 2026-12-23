@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-23T13:24:56.954Z",
+  "at": "2026-12-23T13:28:38.010Z",
   "model": "claude-sonnet-5-5",
-  "claudeStories": 29,
+  "claudeStories": 30,
   "recap": "claude",
   "newChanges": 0,
   "polymarket": [
@@ -9,16 +9,5 @@
     "DEN@LAL: 38-63 via slug (0h)",
     "POR@BOS: 22-79 via slug (0h)"
   ],
-  "issues": [
-    {
-      "teams": [
-        "MIA",
-        "ATL",
-        "ORL",
-        "WSH",
-        "CHA"
-      ],
-      "error": "Could not parse JSON (stop_reason end_turn): [\n  {\"abbr\": \"MIA\", \"story\": \"The Heat are 20-9 and have won 3 straight, but their +85 point differential is modest for that record.\", \"player\": {\"name\": \"Giannis Antetokounmpo\", \"pos\": \"F\", \"line\": \""
-    }
-  ]
+  "issues": []
 }

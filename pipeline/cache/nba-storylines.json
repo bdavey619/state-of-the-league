@@ -146,13 +146,13 @@
     "key": "401910169|401910174",
     "result": {
       "abbr": "WSH",
-      "story": "Beat TOR 109-102 last time out; -178 on the season.",
+      "story": "The Wizards are 11-19 with a -178 point differential, though they beat TOR 109-102 in their latest game.",
       "player": {
-        "name": "Anthony Davis",
+        "name": "AJ Dybantsa",
         "pos": "F",
-        "line": "24.3 pts, 11.3 reb, 2.5 ast per game"
+        "line": "23 pts, 6 reb and 5 ast vs TOR"
       },
-      "source": "template"
+      "source": "claude"
     }
   },
   "MIA": {

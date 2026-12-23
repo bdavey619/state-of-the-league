@@ -10,7 +10,7 @@
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-23T13:24:56.954Z",
+  "updatedAt": "2026-12-23T13:28:38.010Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -276,8 +276,8 @@
           ],
           "away": 0.445,
           "home": 0.555,
-          "volume": 37614,
-          "at": "2026-12-23T13:24:56.954Z"
+          "volume": 38183,
+          "at": "2026-12-23T13:28:38.010Z"
         }
       },
       {
@@ -312,8 +312,8 @@
           ],
           "away": 0.375,
           "home": 0.625,
-          "volume": 39412,
-          "at": "2026-12-23T13:24:56.954Z"
+          "volume": 39415,
+          "at": "2026-12-23T13:28:38.010Z"
         }
       },
       {
@@ -350,7 +350,7 @@
           "away": 0.215,
           "home": 0.785,
           "volume": 39350,
-          "at": "2026-12-23T13:24:56.954Z"
+          "at": "2026-12-23T13:28:38.010Z"
         }
       },
       {
@@ -1533,11 +1533,11 @@
                 -9,
                 -8
               ],
-              "story": "Beat TOR 109-102 last time out; -178 on the season.",
+              "story": "The Wizards are 11-19 with a -178 point differential, though they beat TOR 109-102 in their latest game.",
               "player": {
-                "name": "Anthony Davis",
+                "name": "AJ Dybantsa",
                 "pos": "F",
-                "line": "24.3 pts, 11.3 reb, 2.5 ast per game"
+                "line": "23 pts, 6 reb and 5 ast vs TOR"
               },
               "next": {
                 "opp": "CLE",
