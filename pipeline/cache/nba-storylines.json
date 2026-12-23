@@ -26,14 +26,14 @@
     }
   },
   "TOR": {
-    "key": "401910150|401910169",
+    "key": "401910169|401910180",
     "result": {
       "abbr": "TOR",
-      "story": "The Raptors are 12-16 but have won 2 straight, beating HOU 108-106 after trailing by 16.",
+      "story": "The Raptors are 12-17 with a +4 point differential, and lost 109-102 at WSH on their latest game.",
       "player": {
-        "name": "Scottie Barnes",
-        "pos": "F",
-        "line": "Averaging 28.1 pts and 6.8 reb in 20 games"
+        "name": "Immanuel Quickley",
+        "pos": "G",
+        "line": "40 pts and 6 ast vs WSH; 7.2 ast per game"
       },
       "source": "claude"
     }
@@ -65,14 +65,14 @@
     }
   },
   "DET": {
-    "key": "401910156|401910170",
+    "key": "401910170|401910172",
     "result": {
       "abbr": "DET",
-      "story": "The Pistons lead the East Central at 16-12 but are 4-6 in the last 10 after losing 118-115 at BOS.",
+      "story": "The Pistons are 17-12 and beat OKC 127-117 on Dec 22, but are only 5-5 in their last 10.",
       "player": {
         "name": "Cade Cunningham",
         "pos": "G",
-        "line": "24.2 pts and 8.3 ast per game in 15 games"
+        "line": "24.2 pts and 8.3 ast per game, in just 15 games"
       },
       "source": "claude"
     }
@@ -143,16 +143,16 @@
     }
   },
   "WSH": {
-    "key": "401910149|401910169",
+    "key": "401910169|401910174",
     "result": {
       "abbr": "WSH",
-      "story": "The Wizards are 10-19 with a -185 point differential and lost 105-102 at BKN, going 3-7 in their last 10.",
+      "story": "Beat TOR 109-102 last time out; -178 on the season.",
       "player": {
         "name": "Anthony Davis",
         "pos": "F",
-        "line": "24.7 pts, 11.1 reb per game; 23 pts vs BKN"
+        "line": "24.3 pts, 11.3 reb, 2.5 ast per game"
       },
-      "source": "claude"
+      "source": "template"
     }
   },
   "MIA": {
@@ -195,14 +195,14 @@
     }
   },
   "OKC": {
-    "key": "401910154|401910170",
+    "key": "401910170|401910182",
     "result": {
       "abbr": "OKC",
-      "story": "The Thunder are 15-13 with a +2.6 per-game margin, and beat ATL 120-110 in their latest game.",
+      "story": "The Thunder are 15-14 with a +62 point differential, after a 127-117 loss to DET.",
       "player": {
         "name": "Shai Gilgeous-Alexander",
         "pos": "G",
-        "line": "34 pts, 6 reb and 6 ast vs ATL"
+        "line": "30.9 pts per game, 31 pts vs DET"
       },
       "source": "claude"
     }
@@ -273,14 +273,14 @@
     }
   },
   "GS": {
-    "key": "401910157|401910171",
+    "key": "401910171|401910186",
     "result": {
       "abbr": "GS",
-      "story": "The Warriors are 15-13 and 10th in the West, with a scoring margin of 0 after beating MIL 116-101.",
+      "story": "The Warriors are 15-14 and lost 128-118 vs DAL with Stephen Curry out.",
       "player": {
         "name": "Stephen Curry",
         "pos": "G",
-        "line": "28.9 pts in 16 games; 31 pts vs MIL"
+        "line": "28.9 ppg in 16 games; scored 31 vs MIL"
       },
       "source": "claude"
     }
@@ -364,14 +364,14 @@
     }
   },
   "DAL": {
-    "key": "401910147|401910171",
+    "key": "401910171|401910185",
     "result": {
       "abbr": "DAL",
-      "story": "The Mavericks are 16-11 after beating CHI 128-107 behind Cooper Flagg's 48 points.",
+      "story": "The Mavericks are 17-11 and have won two straight, though their point margin is a modest +2.4 per game.",
       "player": {
         "name": "Cooper Flagg",
         "pos": "F",
-        "line": "48 pts, 7 reb and 8 ast vs CHI; 26.6 pts per game"
+        "line": "26.7 pts and 7.7 ast per game; 29 pts vs GS"
       },
       "source": "claude"
     }
