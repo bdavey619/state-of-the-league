@@ -10,7 +10,7 @@
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-23T13:28:38.010Z",
+  "updatedAt": "2026-12-23T19:36:14.600Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -244,6 +244,43 @@
     "window": "next 48 hours",
     "games": [
       {
+        "id": "401909098",
+        "kickoff": "2026-12-25T19:30Z",
+        "network": "ABC",
+        "away": {
+          "abbr": "MIA",
+          "name": "Heat",
+          "color": "#98002E",
+          "rec": "20-9"
+        },
+        "home": {
+          "abbr": "BOS",
+          "name": "Celtics",
+          "color": "#007A33",
+          "rec": "22-8"
+        },
+        "score": 78,
+        "tier": "worth",
+        "reasons": [
+          "Top-8 vs top-8",
+          "East seeding battle",
+          "Celtics have won 10 straight"
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nba-mia-bos-2026-12-25",
+          "slug": "nba-mia-bos-2026-12-25",
+          "marketSlug": "nba-mia-bos-2026-12-25",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.335,
+          "home": 0.665,
+          "volume": 4225,
+          "at": "2026-12-23T19:36:14.600Z"
+        }
+      },
+      {
         "id": "401910172",
         "kickoff": "2026-12-24T00:00Z",
         "network": "NBA League Pass",
@@ -274,10 +311,10 @@
             "away",
             "home"
           ],
-          "away": 0.445,
-          "home": 0.555,
-          "volume": 38183,
-          "at": "2026-12-23T13:28:38.010Z"
+          "away": 0.435,
+          "home": 0.565,
+          "volume": 105587,
+          "at": "2026-12-23T19:36:14.600Z"
         }
       },
       {
@@ -310,10 +347,10 @@
             "away",
             "home"
           ],
-          "away": 0.375,
-          "home": 0.625,
-          "volume": 39415,
-          "at": "2026-12-23T13:28:38.010Z"
+          "away": 0.395,
+          "home": 0.605,
+          "volume": 129436,
+          "at": "2026-12-23T19:36:14.600Z"
         }
       },
       {
@@ -338,20 +375,31 @@
           "Two winning teams",
           "Celtics have won 10 straight",
           "Avdija vs Tatum"
-        ],
-        "polymarket": {
-          "url": "https://polymarket.com/event/nba-por-bos-2026-12-23",
-          "slug": "nba-por-bos-2026-12-23",
-          "marketSlug": "nba-por-bos-2026-12-23",
-          "sides": [
-            "away",
-            "home"
-          ],
-          "away": 0.215,
-          "home": 0.785,
-          "volume": 39350,
-          "at": "2026-12-23T13:28:38.010Z"
-        }
+        ]
+      },
+      {
+        "id": "401909097",
+        "kickoff": "2026-12-25T17:00Z",
+        "network": "ABC",
+        "away": {
+          "abbr": "SA",
+          "name": "Spurs",
+          "color": "#8A8D8F",
+          "rec": "25-7"
+        },
+        "home": {
+          "abbr": "NY",
+          "name": "Knicks",
+          "color": "#F58426",
+          "rec": "15-14"
+        },
+        "score": 63,
+        "tier": "other",
+        "reasons": [
+          "Two winning teams",
+          "Projected coin flip",
+          "Wembanyama vs Towns"
+        ]
       },
       {
         "id": "401910183",
@@ -467,51 +515,6 @@
         "reasons": [
           "Projected coin flip",
           "Mitchell vs Davis"
-        ]
-      },
-      {
-        "id": "401910177",
-        "kickoff": "2026-12-24T00:30Z",
-        "network": "NBA League Pass",
-        "away": {
-          "abbr": "CHI",
-          "name": "Bulls",
-          "color": "#CE1141",
-          "rec": "12-17"
-        },
-        "home": {
-          "abbr": "MIA",
-          "name": "Heat",
-          "color": "#98002E",
-          "rec": "20-9"
-        },
-        "score": 43,
-        "tier": "other",
-        "reasons": [
-          "Giannis Antetokounmpo"
-        ]
-      },
-      {
-        "id": "401910182",
-        "kickoff": "2026-12-24T01:00Z",
-        "network": "NBA League Pass",
-        "away": {
-          "abbr": "OKC",
-          "name": "Thunder",
-          "color": "#007AC1",
-          "rec": "15-14"
-        },
-        "home": {
-          "abbr": "NO",
-          "name": "Pelicans",
-          "color": "#0C2340",
-          "rec": "8-23"
-        },
-        "score": 43,
-        "tier": "other",
-        "reasons": [
-          "Projected coin flip",
-          "Gilgeous-Alexander vs Williamson"
         ]
       }
     ]
