@@ -134,7 +134,9 @@ async function callClaudeOnce(packets, feedback, system, opts = {}) {
   try {
     return JSON.parse(body);
   } catch {
-    throw new Error(`Could not parse JSON (stop_reason ${json.stop_reason}): ${text.slice(0, 200)}`);
+    const err = new Error(`Could not parse JSON (stop_reason ${json.stop_reason}): ${text.slice(0, 200)}`);
+    err.retryable = true; // malformed output is usually a one-off; try the call again
+    throw err;
   }
 }
 
