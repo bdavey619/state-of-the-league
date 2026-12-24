@@ -10,7 +10,7 @@
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-23T19:36:14.600Z",
+  "updatedAt": "2026-12-24T01:34:01.656Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -276,8 +276,8 @@
           ],
           "away": 0.335,
           "home": 0.665,
-          "volume": 4225,
-          "at": "2026-12-23T19:36:14.600Z"
+          "volume": 4613,
+          "at": "2026-12-24T01:34:01.656Z"
         }
       },
       {
@@ -311,10 +311,10 @@
             "away",
             "home"
           ],
-          "away": 0.435,
-          "home": 0.565,
-          "volume": 105587,
-          "at": "2026-12-23T19:36:14.600Z"
+          "away": 0.045,
+          "home": 0.955,
+          "volume": 1440638,
+          "at": "2026-12-24T01:34:01.656Z"
         }
       },
       {
@@ -347,10 +347,10 @@
             "away",
             "home"
           ],
-          "away": 0.395,
-          "home": 0.605,
-          "volume": 129436,
-          "at": "2026-12-23T19:36:14.600Z"
+          "away": 0.415,
+          "home": 0.585,
+          "volume": 445552,
+          "at": "2026-12-24T01:34:01.656Z"
         }
       },
       {
@@ -426,6 +426,29 @@
         ]
       },
       {
+        "id": "401909099",
+        "kickoff": "2026-12-25T22:00Z",
+        "network": "ABC",
+        "away": {
+          "abbr": "PHI",
+          "name": "76ers",
+          "color": "#006BB6",
+          "rec": "19-10"
+        },
+        "home": {
+          "abbr": "LAL",
+          "name": "Lakers",
+          "color": "#552583",
+          "rec": "23-6"
+        },
+        "score": 60,
+        "tier": "other",
+        "reasons": [
+          "Lakers have won 5 straight",
+          "Maxey vs Doncic"
+        ]
+      },
+      {
         "id": "401910179",
         "kickoff": "2026-12-24T00:30Z",
         "network": "Prime Video",
@@ -446,6 +469,29 @@
         "reasons": [
           "Should be close",
           "Sengun vs Maxey"
+        ]
+      },
+      {
+        "id": "401909100",
+        "kickoff": "2026-12-26T01:00Z",
+        "network": "ABC",
+        "away": {
+          "abbr": "OKC",
+          "name": "Thunder",
+          "color": "#007AC1",
+          "rec": "15-14"
+        },
+        "home": {
+          "abbr": "MIN",
+          "name": "Timberwolves",
+          "color": "#236192",
+          "rec": "20-10"
+        },
+        "score": 56,
+        "tier": "other",
+        "reasons": [
+          "Two winning teams",
+          "Shai Gilgeous-Alexander"
         ]
       },
       {
@@ -470,51 +516,6 @@
           "Should be close",
           "Both teams hot",
           "Victor Wembanyama"
-        ]
-      },
-      {
-        "id": "401910173",
-        "kickoff": "2026-12-24T00:00Z",
-        "network": "NBA League Pass",
-        "away": {
-          "abbr": "CHA",
-          "name": "Hornets",
-          "color": "#00788C",
-          "rec": "10-18"
-        },
-        "home": {
-          "abbr": "ORL",
-          "name": "Magic",
-          "color": "#0077C0",
-          "rec": "15-13"
-        },
-        "score": 46,
-        "tier": "other",
-        "reasons": [
-          "Franz Wagner"
-        ]
-      },
-      {
-        "id": "401910174",
-        "kickoff": "2026-12-24T00:00Z",
-        "network": "NBA League Pass",
-        "away": {
-          "abbr": "CLE",
-          "name": "Cavaliers",
-          "color": "#860038",
-          "rec": "13-17"
-        },
-        "home": {
-          "abbr": "WSH",
-          "name": "Wizards",
-          "color": "#002B5C",
-          "rec": "11-19"
-        },
-        "score": 43,
-        "tier": "other",
-        "reasons": [
-          "Projected coin flip",
-          "Mitchell vs Davis"
         ]
       }
     ]
