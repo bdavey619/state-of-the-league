@@ -10,7 +10,7 @@
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-24T13:25:10.051Z",
+  "updatedAt": "2026-12-24T19:31:52.069Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -269,8 +269,8 @@
           ],
           "away": 0.325,
           "home": 0.675,
-          "volume": 33324,
-          "at": "2026-12-24T13:25:10.051Z"
+          "volume": 49283,
+          "at": "2026-12-24T19:31:52.069Z"
         }
       },
       {
@@ -305,8 +305,8 @@
           ],
           "away": 0.645,
           "home": 0.355,
-          "volume": 72532,
-          "at": "2026-12-24T13:25:10.051Z"
+          "volume": 118638,
+          "at": "2026-12-24T19:31:52.069Z"
         }
       },
       {
@@ -375,6 +375,29 @@
         "tier": "other",
         "reasons": [
           "Maxey vs Doncic"
+        ]
+      },
+      {
+        "id": "401910187",
+        "kickoff": "2026-12-26T18:00Z",
+        "network": "NBA League Pass",
+        "away": {
+          "abbr": "POR",
+          "name": "Trail Blazers",
+          "color": "#E03A3E",
+          "rec": "17-13"
+        },
+        "home": {
+          "abbr": "WSH",
+          "name": "Wizards",
+          "color": "#002B5C",
+          "rec": "11-20"
+        },
+        "score": 42,
+        "tier": "other",
+        "reasons": [
+          "Projected coin flip",
+          "Avdija vs Davis"
         ]
       }
     ]
