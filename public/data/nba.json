@@ -10,7 +10,7 @@
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-24T19:31:52.069Z",
+  "updatedAt": "2026-12-25T01:26:55.427Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -269,8 +269,8 @@
           ],
           "away": 0.325,
           "home": 0.675,
-          "volume": 49283,
-          "at": "2026-12-24T19:31:52.069Z"
+          "volume": 62462,
+          "at": "2026-12-25T01:26:55.427Z"
         }
       },
       {
@@ -303,10 +303,10 @@
             "away",
             "home"
           ],
-          "away": 0.645,
-          "home": 0.355,
-          "volume": 118638,
-          "at": "2026-12-24T19:31:52.069Z"
+          "away": 0.655,
+          "home": 0.345,
+          "volume": 152807,
+          "at": "2026-12-25T01:26:55.427Z"
         }
       },
       {
@@ -356,6 +356,50 @@
         ]
       },
       {
+        "id": "401910193",
+        "kickoff": "2026-12-27T01:00Z",
+        "network": "NBA TV",
+        "away": {
+          "abbr": "PHX",
+          "name": "Suns",
+          "color": "#E56020",
+          "rec": "15-15"
+        },
+        "home": {
+          "abbr": "DAL",
+          "name": "Mavericks",
+          "color": "#00538C",
+          "rec": "18-11"
+        },
+        "score": 50,
+        "tier": "other",
+        "reasons": [
+          "Booker vs Flagg"
+        ]
+      },
+      {
+        "id": "401910192",
+        "kickoff": "2026-12-27T01:00Z",
+        "network": "NBA League Pass",
+        "away": {
+          "abbr": "DET",
+          "name": "Pistons",
+          "color": "#C8102E",
+          "rec": "17-13"
+        },
+        "home": {
+          "abbr": "CHI",
+          "name": "Bulls",
+          "color": "#CE1141",
+          "rec": "13-17"
+        },
+        "score": 49,
+        "tier": "other",
+        "reasons": [
+          "Projected coin flip"
+        ]
+      },
+      {
         "id": "401909099",
         "kickoff": "2026-12-25T22:00Z",
         "network": "ABC",
@@ -378,6 +422,26 @@
         ]
       },
       {
+        "id": "401910188",
+        "kickoff": "2026-12-26T20:30Z",
+        "network": "NBA League Pass",
+        "away": {
+          "abbr": "CHA",
+          "name": "Hornets",
+          "color": "#00788C",
+          "rec": "11-18"
+        },
+        "home": {
+          "abbr": "ATL",
+          "name": "Hawks",
+          "color": "#E03A3E",
+          "rec": "18-11"
+        },
+        "score": 43,
+        "tier": "other",
+        "reasons": []
+      },
+      {
         "id": "401910187",
         "kickoff": "2026-12-26T18:00Z",
         "network": "NBA League Pass",
@@ -398,6 +462,29 @@
         "reasons": [
           "Projected coin flip",
           "Avdija vs Davis"
+        ]
+      },
+      {
+        "id": "401910191",
+        "kickoff": "2026-12-27T00:00Z",
+        "network": "NBA League Pass",
+        "away": {
+          "abbr": "TOR",
+          "name": "Raptors",
+          "color": "#CE1141",
+          "rec": "12-18"
+        },
+        "home": {
+          "abbr": "ORL",
+          "name": "Magic",
+          "color": "#0077C0",
+          "rec": "15-14"
+        },
+        "score": 42,
+        "tier": "other",
+        "reasons": [
+          "Should be close",
+          "Barnes vs Wagner"
         ]
       }
     ]
