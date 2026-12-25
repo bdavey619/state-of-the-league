@@ -109,15 +109,15 @@
       "seed": 3
     },
     "HOU": {
-      "w": 5,
+      "w": 6,
       "l": 9,
       "t": 0,
       "rank": 19,
-      "heat": "Cold",
+      "heat": "Steady",
       "place": 2,
       "division": "AFC South",
-      "streak": "L3",
-      "pct": 0.35714285714285715,
+      "streak": "W1",
+      "pct": 0.4,
       "seed": 9
     },
     "IND": {
@@ -230,15 +230,15 @@
     },
     "PHI": {
       "w": 4,
-      "l": 10,
+      "l": 11,
       "t": 0,
       "rank": 26,
       "heat": "Cold",
       "place": 4,
       "division": "NFC East",
-      "streak": "L3",
-      "pct": 0.2857142857142857,
-      "seed": 15
+      "streak": "L4",
+      "pct": 0.26666666666666666,
+      "seed": 16
     },
     "CHI": {
       "w": 11,
@@ -382,18 +382,11 @@
       "division": "NFC West",
       "streak": "L1",
       "pct": 0.2857142857142857,
-      "seed": 16
+      "seed": 15
     }
   },
   "powerSource": "ESPN NFL Nation (Week 16, Dec 22)",
   "events": [
-    {
-      "at": "2026-12-04T10:41:32.949Z",
-      "abbr": "LAR",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Rams have cooled off."
-    },
     {
       "at": "2026-12-06T21:17:17.083Z",
       "abbr": "JAX",
@@ -701,6 +694,13 @@
       "kind": "heat",
       "weight": 3,
       "text": "The Vikings have cooled off."
+    },
+    {
+      "at": "2026-12-25T13:24:56.939Z",
+      "abbr": "HOU",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Texans have warmed up after a rough stretch."
     }
   ],
   "recap": {

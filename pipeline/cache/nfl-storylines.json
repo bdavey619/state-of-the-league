@@ -117,14 +117,14 @@
     }
   },
   "HOU": {
-    "key": "401873132|401873140",
+    "key": "401873140|401873171",
     "result": {
       "abbr": "HOU",
-      "story": "The Texans are 5-9 and have lost three straight, though their +28 point differential is better than the record.",
+      "story": "The Texans are 6-9 but beat PHI 17-13 to snap a three-game losing streak, and their point differential is +32.",
       "player": {
         "name": "C.J. Stroud",
         "pos": "QB",
-        "line": "Threw 2 INT in the 16-10 loss to JAX"
+        "line": "Connected with Harrison in the comeback win at PHI"
       },
       "source": "claude"
     }
@@ -247,14 +247,14 @@
     }
   },
   "PHI": {
-    "key": "401873125|401873140",
+    "key": "401873140|401873170",
     "result": {
       "abbr": "PHI",
-      "story": "The Eagles are 4-10 with a -105 point differential and have lost three straight, the latest 25-17 to SEA.",
+      "story": "The Eagles are 4-11 on a four-game skid, and Zach Ertz was blanked one catch shy of the franchise record.",
       "player": {
-        "name": "Joe Milton III",
-        "pos": "QB",
-        "line": "235 yds, 1 TD vs SEA before an ankle injury exit"
+        "name": "DeVonta Smith",
+        "pos": "WR",
+        "line": "99 yds and a TD vs SEA in Wk 15"
       },
       "source": "claude"
     }

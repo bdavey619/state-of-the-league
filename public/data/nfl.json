@@ -4,16 +4,23 @@
   "seasonLabel": "2026",
   "week": 16,
   "badge": "WK 16",
-  "kicker": "Week 16 · through Mon, Dec 21",
-  "throughLabel": "through Mon, Dec 21",
+  "kicker": "Week 16 · through Thu, Dec 24",
+  "throughLabel": "through Thu, Dec 24",
   "formNote": "Hot/cold reads each team's last three weeks, weighting the latest game most and factoring in margin.",
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-12-25T01:26:52.225Z",
+  "updatedAt": "2026-12-25T13:24:56.939Z",
   "powerSource": "ESPN NFL Nation (Week 16, Dec 22)",
   "aiStorylines": true,
   "changes": [
+    {
+      "at": "2026-12-25T13:24:56.939Z",
+      "abbr": "HOU",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Texans have warmed up after a rough stretch."
+    },
     {
       "at": "2026-12-21T13:24:43.947Z",
       "abbr": "DET",
@@ -321,13 +328,6 @@
       "kind": "streak",
       "weight": 2,
       "text": "The 49ers have won 5 straight."
-    },
-    {
-      "at": "2026-12-04T10:41:32.949Z",
-      "abbr": "LAR",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Rams have cooled off."
     }
   ],
   "recap": {
@@ -392,8 +392,8 @@
           ],
           "away": 0.625,
           "home": 0.375,
-          "volume": 151440,
-          "at": "2026-12-25T01:26:52.225Z"
+          "volume": 241899,
+          "at": "2026-12-25T13:24:56.939Z"
         }
       },
       {
@@ -429,8 +429,8 @@
           ],
           "away": 0.615,
           "home": 0.385,
-          "volume": 47549,
-          "at": "2026-12-25T01:26:52.225Z"
+          "volume": 48061,
+          "at": "2026-12-25T13:24:56.939Z"
         }
       },
       {
@@ -466,8 +466,8 @@
           ],
           "away": 0.355,
           "home": 0.645,
-          "volume": 45185,
-          "at": "2026-12-25T01:26:52.225Z"
+          "volume": 51604,
+          "at": "2026-12-25T13:24:56.939Z"
         }
       },
       {
@@ -1102,22 +1102,14 @@
               "city": "Houston",
               "name": "Texans",
               "color": "#03202F",
-              "w": 5,
+              "w": 6,
               "l": 9,
               "t": 0,
-              "pf": 324,
-              "pa": 296,
+              "pf": 341,
+              "pa": 309,
               "rank": 19,
-              "heat": "Cold",
+              "heat": "Steady",
               "last3": [
-                {
-                  "week": 13,
-                  "result": "L",
-                  "for": 10,
-                  "against": 13,
-                  "opp": "PIT",
-                  "home": false
-                },
                 {
                   "week": 14,
                   "result": "L",
@@ -1133,19 +1125,27 @@
                   "against": 16,
                   "opp": "JAX",
                   "home": true
+                },
+                {
+                  "week": 16,
+                  "result": "W",
+                  "for": 17,
+                  "against": 13,
+                  "opp": "PHI",
+                  "home": false
                 }
               ],
-              "story": "The Texans are 5-9 and have lost three straight, though their +28 point differential is better than the record.",
+              "story": "The Texans are 6-9 but beat PHI 17-13 to snap a three-game losing streak, and their point differential is +32.",
               "player": {
                 "name": "C.J. Stroud",
                 "pos": "QB",
-                "line": "Threw 2 INT in the 16-10 loss to JAX"
+                "line": "Connected with Harrison in the comeback win at PHI"
               },
               "next": {
-                "opp": "PHI",
+                "opp": "GB",
                 "home": false,
-                "kickoff": "2026-12-25T01:15Z",
-                "network": "Prime Video"
+                "kickoff": "2027-01-05T01:15Z",
+                "network": "ESPN"
               }
             },
             {
@@ -1617,21 +1617,13 @@
               "name": "Eagles",
               "color": "#004C54",
               "w": 4,
-              "l": 10,
+              "l": 11,
               "t": 0,
-              "pf": 261,
-              "pa": 366,
+              "pf": 274,
+              "pa": 383,
               "rank": 26,
               "heat": "Cold",
               "last3": [
-                {
-                  "week": 13,
-                  "result": "L",
-                  "for": 38,
-                  "against": 39,
-                  "opp": "ARI",
-                  "home": false
-                },
                 {
                   "week": 14,
                   "result": "L",
@@ -1647,19 +1639,27 @@
                   "against": 25,
                   "opp": "SEA",
                   "home": true
+                },
+                {
+                  "week": 16,
+                  "result": "L",
+                  "for": 13,
+                  "against": 17,
+                  "opp": "HOU",
+                  "home": true
                 }
               ],
-              "story": "The Eagles are 4-10 with a -105 point differential and have lost three straight, the latest 25-17 to SEA.",
+              "story": "The Eagles are 4-11 on a four-game skid, and Zach Ertz was blanked one catch shy of the franchise record.",
               "player": {
-                "name": "Joe Milton III",
-                "pos": "QB",
-                "line": "235 yds, 1 TD vs SEA before an ankle injury exit"
+                "name": "DeVonta Smith",
+                "pos": "WR",
+                "line": "99 yds and a TD vs SEA in Wk 15"
               },
               "next": {
-                "opp": "HOU",
-                "home": true,
-                "kickoff": "2026-12-25T01:15Z",
-                "network": "Prime Video"
+                "opp": "SF",
+                "home": false,
+                "kickoff": "2027-01-03T21:25Z",
+                "network": "Fox"
               }
             }
           ]
