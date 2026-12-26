@@ -1,26 +1,26 @@
 {
   "PHI": {
-    "key": "401910179|401909099",
+    "key": "401909099|401910205",
     "result": {
       "abbr": "PHI",
-      "story": "The 76ers are 19-11 but 3-7 in their last 10, and a -63 point differential says the record flatters them.",
+      "story": "The 76ers are 20-11 but have been outscored by 41 points, and they are 4-6 in their last 10.",
       "player": {
         "name": "Tyrese Maxey",
         "pos": "G",
-        "line": "24 pts per game; 17 pts and 6 reb vs HOU"
+        "line": "24.2 pts per game, 29 pts in the win at LAL"
       },
       "source": "claude"
     }
   },
   "BOS": {
-    "key": "401910175|401909098",
+    "key": "401909098|401910208",
     "result": {
       "abbr": "BOS",
-      "story": "The Celtics are 23-8 and have won 11 straight, top of the East with a +283 point differential.",
+      "story": "The Celtics are 10-0 in their last 10 and lead the NBA at +10.3 points per game.",
       "player": {
         "name": "Jayson Tatum",
         "pos": "F",
-        "line": "26 pts, five in OT, in the 107-104 win over POR"
+        "line": "30 pts and 9 ast vs MIA, 27.3 pts per game"
       },
       "source": "claude"
     }
@@ -39,14 +39,14 @@
     }
   },
   "NY": {
-    "key": "401910178|401909097",
+    "key": "401909097|401910198",
     "result": {
       "abbr": "NY",
-      "story": "The Knicks are 15-15 after three straight losses, but their +58 point differential is better than that.",
+      "story": "The Knicks are 15-16 and have lost four straight, though they have outscored opponents by 56 points.",
       "player": {
         "name": "Jalen Brunson",
         "pos": "G",
-        "line": "25.5 pts per game; 29 pts and 7 ast vs UTAH"
+        "line": "32 pts vs SA, 25.7 pts per game"
       },
       "source": "claude"
     }
@@ -156,14 +156,14 @@
     }
   },
   "MIA": {
-    "key": "401910177|401909098",
+    "key": "401909098|401910197",
     "result": {
       "abbr": "MIA",
-      "story": "The Heat are 20-10, but their +52 point differential is modest and they lost 143-110 to CHI on Dec 23.",
+      "story": "The Heat are 20-11 but only +6 in point differential, and they lost 131-85 at BOS on Dec 25.",
       "player": {
         "name": "Giannis Antetokounmpo",
         "pos": "F",
-        "line": "27.4 pts, 12.6 reb a game; 28 pts vs CHI"
+        "line": "27.2 pts and 12.4 reb a game; 21 pts vs BOS"
       },
       "source": "claude"
     }
@@ -260,14 +260,14 @@
     }
   },
   "LAL": {
-    "key": "401910184|401909099",
+    "key": "401909099|401910206",
     "result": {
       "abbr": "LAL",
-      "story": "The Lakers are 23-7, second in the West, but lost 132-110 to DEN on Dec 23 after four straight wins.",
+      "story": "The Lakers are 23-8 but have lost two straight, the latest 126-104 to PHI on Christmas.",
       "player": {
         "name": "Luka Doncic",
         "pos": "G",
-        "line": "36 pts per game; 24 pts and 8 ast vs DEN"
+        "line": "Averages 36 pts and 7.8 ast in 25 games"
       },
       "source": "claude"
     }
@@ -338,14 +338,14 @@
     }
   },
   "SA": {
-    "key": "401910176|401909097",
+    "key": "401909097|401910202",
     "result": {
       "abbr": "SA",
-      "story": "The Spurs are 26-7 with the league's best point differential (+9.3 per game) and have won three straight.",
+      "story": "The Spurs are 27-7 and top the West, winners of four straight after beating NY 93-91 on Christmas.",
       "player": {
         "name": "Victor Wembanyama",
         "pos": "F",
-        "line": "31.6 pts, 12.7 reb per game; 25 and 16 vs BKN"
+        "line": "41 pts and 13 reb vs NY"
       },
       "source": "claude"
     }

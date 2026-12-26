@@ -4,16 +4,37 @@
   "seasonLabel": "2026",
   "week": 16,
   "badge": "WK 16",
-  "kicker": "Week 16 · through Thu, Dec 24",
-  "throughLabel": "through Thu, Dec 24",
+  "kicker": "Week 16 · through Fri, Dec 25",
+  "throughLabel": "through Fri, Dec 25",
   "formNote": "Hot/cold reads each team's last three weeks, weighting the latest game most and factoring in margin.",
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-12-25T19:19:27.421Z",
+  "updatedAt": "2026-12-26T01:19:52.797Z",
   "powerSource": "ESPN NFL Nation (Week 16, Dec 22)",
   "aiStorylines": true,
   "changes": [
+    {
+      "at": "2026-12-26T01:19:52.797Z",
+      "abbr": "BUF",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Bills are now running hot."
+    },
+    {
+      "at": "2026-12-26T01:19:52.797Z",
+      "abbr": "DEN",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Broncos have cooled off."
+    },
+    {
+      "at": "2026-12-26T01:19:52.797Z",
+      "abbr": "BUF",
+      "kind": "streak",
+      "weight": 2,
+      "text": "The Bills have won 3 straight."
+    },
     {
       "at": "2026-12-25T13:24:56.939Z",
       "abbr": "HOU",
@@ -360,43 +381,6 @@
     "window": "this week",
     "games": [
       {
-        "id": "401873142",
-        "kickoff": "2026-12-25T21:30Z",
-        "network": "Netflix",
-        "away": {
-          "abbr": "BUF",
-          "name": "Bills",
-          "color": "#00338D",
-          "rec": "12-2"
-        },
-        "home": {
-          "abbr": "DEN",
-          "name": "Broncos",
-          "color": "#FB4F14",
-          "rec": "11-3"
-        },
-        "score": 83,
-        "tier": "must",
-        "reasons": [
-          "Top-8 vs top-8",
-          "Projected coin flip",
-          "Broncos have won 3 straight"
-        ],
-        "polymarket": {
-          "url": "https://polymarket.com/event/nfl-buf-den-2026-12-25",
-          "slug": "nfl-buf-den-2026-12-25",
-          "marketSlug": "nfl-buf-den-2026-12-25",
-          "sides": [
-            "away",
-            "home"
-          ],
-          "away": 0.615,
-          "home": 0.385,
-          "volume": 710496,
-          "at": "2026-12-25T19:19:27.421Z"
-        }
-      },
-      {
         "id": "401873153",
         "kickoff": "2026-12-27T21:25Z",
         "network": "CBS",
@@ -427,10 +411,10 @@
             "away",
             "home"
           ],
-          "away": 0.615,
-          "home": 0.385,
-          "volume": 55046,
-          "at": "2026-12-25T19:19:27.421Z"
+          "away": 0.605,
+          "home": 0.395,
+          "volume": 93524,
+          "at": "2026-12-26T01:19:52.797Z"
         }
       },
       {
@@ -464,10 +448,10 @@
             "away",
             "home"
           ],
-          "away": 0.355,
-          "home": 0.645,
-          "volume": 94656,
-          "at": "2026-12-25T19:19:27.421Z"
+          "away": 0.345,
+          "home": 0.655,
+          "volume": 2996721,
+          "at": "2026-12-26T01:19:52.797Z"
         }
       },
       {
@@ -491,30 +475,20 @@
         "reasons": [
           "Two winning teams",
           "Lions have won 3 straight"
-        ]
-      },
-      {
-        "id": "401873141",
-        "kickoff": "2026-12-25T18:00Z",
-        "network": "Netflix",
-        "away": {
-          "abbr": "GB",
-          "name": "Packers",
-          "color": "#203731",
-          "rec": "8-6"
-        },
-        "home": {
-          "abbr": "CHI",
-          "name": "Bears",
-          "color": "#0B162A",
-          "rec": "11-3"
-        },
-        "score": 64,
-        "tier": "other",
-        "reasons": [
-          "Two winning teams",
-          "Should be close"
-        ]
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nfl-nyg-det-2026-12-29",
+          "slug": "nfl-nyg-det-2026-12-29",
+          "marketSlug": "nfl-nyg-det-2026-12-29",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.285,
+          "home": 0.715,
+          "volume": 13556,
+          "at": "2026-12-26T01:19:52.797Z"
+        }
       },
       {
         "id": "401873151",
@@ -625,6 +599,48 @@
         "reasons": [
           "Should be close"
         ]
+      },
+      {
+        "id": "401873146",
+        "kickoff": "2026-12-27T18:00Z",
+        "network": "CBS",
+        "away": {
+          "abbr": "TB",
+          "name": "Buccaneers",
+          "color": "#D50A0A",
+          "rec": "5-9"
+        },
+        "home": {
+          "abbr": "ATL",
+          "name": "Falcons",
+          "color": "#A71930",
+          "rec": "4-10"
+        },
+        "score": 45,
+        "tier": "other",
+        "reasons": [
+          "Projected coin flip"
+        ]
+      },
+      {
+        "id": "401873156",
+        "kickoff": "2027-01-01T01:15Z",
+        "network": "Prime Video",
+        "away": {
+          "abbr": "BAL",
+          "name": "Ravens",
+          "color": "#241773",
+          "rec": "4-9-1"
+        },
+        "home": {
+          "abbr": "CIN",
+          "name": "Bengals",
+          "color": "#FB4F14",
+          "rec": "9-5"
+        },
+        "score": 43,
+        "tier": "other",
+        "reasons": []
       }
     ]
   },
@@ -641,22 +657,14 @@
               "city": "Buffalo",
               "name": "Bills",
               "color": "#00338D",
-              "w": 12,
+              "w": 13,
               "l": 2,
               "t": 0,
-              "pf": 424,
-              "pa": 309,
+              "pf": 448,
+              "pa": 329,
               "rank": 2,
-              "heat": "Warm",
+              "heat": "Hot",
               "last3": [
-                {
-                  "week": 13,
-                  "result": "L",
-                  "for": 24,
-                  "against": 26,
-                  "opp": "NE",
-                  "home": false
-                },
                 {
                   "week": 14,
                   "result": "W",
@@ -672,19 +680,27 @@
                   "against": 28,
                   "opp": "CHI",
                   "home": true
+                },
+                {
+                  "week": 16,
+                  "result": "W",
+                  "for": 24,
+                  "against": 20,
+                  "opp": "DEN",
+                  "home": false
                 }
               ],
-              "story": "The Bills clinched the AFC East by beating CHI 34-28 and are 12-2.",
+              "story": "The Bills are 13-2 and need one win or a Denver loss in the last two games for the No. 1 seed.",
               "player": {
-                "name": "Khalil Shakir",
-                "pos": "WR",
-                "line": "5 catches, 130 yds and a TD vs CHI"
+                "name": "Josh Allen",
+                "pos": "QB",
+                "line": "Late 46-yard TD pass beat DEN 24-20"
               },
               "next": {
-                "opp": "DEN",
+                "opp": "MIA",
                 "home": false,
-                "kickoff": "2026-12-25T21:30Z",
-                "network": "Netflix"
+                "kickoff": "2027-01-03T18:00Z",
+                "network": "CBS"
               }
             },
             {
@@ -1257,21 +1273,13 @@
               "name": "Broncos",
               "color": "#FB4F14",
               "w": 11,
-              "l": 3,
+              "l": 4,
               "t": 0,
-              "pf": 337,
-              "pa": 299,
+              "pf": 357,
+              "pa": 323,
               "rank": 5,
-              "heat": "Hot",
+              "heat": "Steady",
               "last3": [
-                {
-                  "week": 13,
-                  "result": "W",
-                  "for": 41,
-                  "against": 10,
-                  "opp": "MIA",
-                  "home": true
-                },
                 {
                   "week": 14,
                   "result": "W",
@@ -1287,19 +1295,27 @@
                   "against": 30,
                   "opp": "LV",
                   "home": false
+                },
+                {
+                  "week": 16,
+                  "result": "L",
+                  "for": 20,
+                  "against": 24,
+                  "opp": "BUF",
+                  "home": true
                 }
               ],
-              "story": "The Broncos are 11-3 with only a +38 point differential, after beating LV 31-30 on the road.",
+              "story": "The Broncos are 11-4 and lead the AFC West, but they just lost 24-20 to BUF and their point differential is only +34.",
               "player": {
-                "name": "Bo Nix",
-                "pos": "QB",
-                "line": "326 yds, 3 TD and 2 INT in the win at LV"
+                "name": "Pat Bryant",
+                "pos": "WR",
+                "line": "10 catches, 131 yds and a TD vs BUF"
               },
               "next": {
-                "opp": "BUF",
-                "home": true,
-                "kickoff": "2026-12-25T21:30Z",
-                "network": "Netflix"
+                "opp": "NE",
+                "home": false,
+                "kickoff": "2027-01-04T01:20Z",
+                "network": "NBC"
               }
             },
             {
@@ -1672,22 +1688,14 @@
               "city": "Chicago",
               "name": "Bears",
               "color": "#0B162A",
-              "w": 11,
+              "w": 12,
               "l": 3,
               "t": 0,
-              "pf": 385,
-              "pa": 298,
+              "pf": 406,
+              "pa": 317,
               "rank": 3,
               "heat": "Steady",
               "last3": [
-                {
-                  "week": 13,
-                  "result": "W",
-                  "for": 27,
-                  "against": 9,
-                  "opp": "JAX",
-                  "home": true
-                },
                 {
                   "week": 14,
                   "result": "W",
@@ -1703,19 +1711,27 @@
                   "against": 34,
                   "opp": "BUF",
                   "home": false
+                },
+                {
+                  "week": 16,
+                  "result": "W",
+                  "for": 21,
+                  "against": 19,
+                  "opp": "GB",
+                  "home": true
                 }
               ],
-              "story": "The Bears lost 34-28 at BUF, ending an eight-game win streak, and lost three defensive backs to injury.",
+              "story": "The Bears beat GB 21-19 to go 12-3, and RB Kyle Monangai suffered a knee injury in the game.",
               "player": {
-                "name": "Caleb Williams",
-                "pos": "QB",
-                "line": "26/36, 391 yds and a TD at BUF"
+                "name": "D'Andre Swift",
+                "pos": "RB",
+                "line": "19 carries, 63 yds and 2 TDs vs GB"
               },
               "next": {
-                "opp": "GB",
+                "opp": "DET",
                 "home": true,
-                "kickoff": "2026-12-25T18:00Z",
-                "network": "Netflix"
+                "kickoff": "2027-01-03T21:25Z",
+                "network": "Fox"
               }
             },
             {
@@ -1826,21 +1842,13 @@
               "name": "Packers",
               "color": "#203731",
               "w": 8,
-              "l": 6,
+              "l": 7,
               "t": 0,
-              "pf": 337,
-              "pa": 314,
+              "pf": 356,
+              "pa": 335,
               "rank": 13,
-              "heat": "Warm",
+              "heat": "Steady",
               "last3": [
-                {
-                  "week": 13,
-                  "result": "W",
-                  "for": 33,
-                  "against": 20,
-                  "opp": "NO",
-                  "home": false
-                },
                 {
                   "week": 14,
                   "result": "L",
@@ -1856,19 +1864,27 @@
                   "against": 7,
                   "opp": "MIA",
                   "home": true
+                },
+                {
+                  "week": 16,
+                  "result": "L",
+                  "for": 19,
+                  "against": 21,
+                  "opp": "CHI",
+                  "home": false
                 }
               ],
-              "story": "The Packers are 8-6 after beating MIA 28-7 and visit CHI next.",
+              "story": "The Packers are 8-7 and on the brink of playoff elimination after they lost 21-19 at CHI.",
               "player": {
-                "name": "Josh Jacobs",
-                "pos": "RB",
-                "line": "22 carries, 82 yds and a TD vs MIA"
+                "name": "Jordan Love",
+                "pos": "QB",
+                "line": "270 yds, 2 TD and 2 INT vs CHI"
               },
               "next": {
-                "opp": "CHI",
-                "home": false,
-                "kickoff": "2026-12-25T18:00Z",
-                "network": "Netflix"
+                "opp": "HOU",
+                "home": true,
+                "kickoff": "2027-01-05T01:15Z",
+                "network": "ESPN"
               }
             }
           ]

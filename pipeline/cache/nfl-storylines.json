@@ -1,13 +1,13 @@
 {
   "BUF": {
-    "key": "401873126|401873142",
+    "key": "401873142|401873161",
     "result": {
       "abbr": "BUF",
-      "story": "The Bills clinched the AFC East by beating CHI 34-28 and are 12-2.",
+      "story": "The Bills are 13-2 and need one win or a Denver loss in the last two games for the No. 1 seed.",
       "player": {
-        "name": "Khalil Shakir",
-        "pos": "WR",
-        "line": "5 catches, 130 yds and a TD vs CHI"
+        "name": "Josh Allen",
+        "pos": "QB",
+        "line": "Late 46-yard TD pass beat DEN 24-20"
       },
       "source": "claude"
     }
@@ -156,14 +156,14 @@
     }
   },
   "DEN": {
-    "key": "401873137|401873142",
+    "key": "401873142|401873157",
     "result": {
       "abbr": "DEN",
-      "story": "The Broncos are 11-3 with only a +38 point differential, after beating LV 31-30 on the road.",
+      "story": "The Broncos are 11-4 and lead the AFC West, but they just lost 24-20 to BUF and their point differential is only +34.",
       "player": {
-        "name": "Bo Nix",
-        "pos": "QB",
-        "line": "326 yds, 3 TD and 2 INT in the win at LV"
+        "name": "Pat Bryant",
+        "pos": "WR",
+        "line": "10 catches, 131 yds and a TD vs BUF"
       },
       "source": "claude"
     }
@@ -273,14 +273,14 @@
     }
   },
   "CHI": {
-    "key": "401873126|401873141",
+    "key": "401873141|401873169",
     "result": {
       "abbr": "CHI",
-      "story": "The Bears lost 34-28 at BUF, ending an eight-game win streak, and lost three defensive backs to injury.",
+      "story": "The Bears beat GB 21-19 to go 12-3, and RB Kyle Monangai suffered a knee injury in the game.",
       "player": {
-        "name": "Caleb Williams",
-        "pos": "QB",
-        "line": "26/36, 391 yds and a TD at BUF"
+        "name": "D'Andre Swift",
+        "pos": "RB",
+        "line": "19 carries, 63 yds and 2 TDs vs GB"
       },
       "source": "claude"
     }
@@ -299,14 +299,14 @@
     }
   },
   "GB": {
-    "key": "401873133|401873141",
+    "key": "401873141|401873171",
     "result": {
       "abbr": "GB",
-      "story": "The Packers are 8-6 after beating MIA 28-7 and visit CHI next.",
+      "story": "The Packers are 8-7 and on the brink of playoff elimination after they lost 21-19 at CHI.",
       "player": {
-        "name": "Josh Jacobs",
-        "pos": "RB",
-        "line": "22 carries, 82 yds and a TD vs MIA"
+        "name": "Jordan Love",
+        "pos": "QB",
+        "line": "270 yds, 2 TD and 2 INT vs CHI"
       },
       "source": "claude"
     }
