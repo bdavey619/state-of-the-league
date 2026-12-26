@@ -10,7 +10,7 @@
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-12-26T01:19:52.797Z",
+  "updatedAt": "2026-12-26T13:25:00.906Z",
   "powerSource": "ESPN NFL Nation (Week 16, Dec 22)",
   "aiStorylines": true,
   "changes": [
@@ -411,47 +411,10 @@
             "away",
             "home"
           ],
-          "away": 0.605,
-          "home": 0.395,
-          "volume": 93524,
-          "at": "2026-12-26T01:19:52.797Z"
-        }
-      },
-      {
-        "id": "401873143",
-        "kickoff": "2026-12-26T01:15Z",
-        "network": "Fox",
-        "away": {
-          "abbr": "LAR",
-          "name": "Rams",
-          "color": "#003594",
-          "rec": "8-6"
-        },
-        "home": {
-          "abbr": "SEA",
-          "name": "Seahawks",
-          "color": "#69BE28",
-          "rec": "9-5"
-        },
-        "score": 69,
-        "tier": "worth",
-        "reasons": [
-          "Two winning teams",
-          "Should be close",
-          "Seahawks have won 3 straight"
-        ],
-        "polymarket": {
-          "url": "https://polymarket.com/event/nfl-la-sea-2026-12-26",
-          "slug": "nfl-la-sea-2026-12-26",
-          "marketSlug": "nfl-la-sea-2026-12-26",
-          "sides": [
-            "away",
-            "home"
-          ],
-          "away": 0.345,
-          "home": 0.655,
-          "volume": 2996721,
-          "at": "2026-12-26T01:19:52.797Z"
+          "away": 0.595,
+          "home": 0.405,
+          "volume": 100391,
+          "at": "2026-12-26T13:25:00.906Z"
         }
       },
       {
@@ -486,8 +449,8 @@
           ],
           "away": 0.285,
           "home": 0.715,
-          "volume": 13556,
-          "at": "2026-12-26T01:19:52.797Z"
+          "volume": 13781,
+          "at": "2026-12-26T13:25:00.906Z"
         }
       },
       {
@@ -510,7 +473,20 @@
         "tier": "other",
         "reasons": [
           "Projected coin flip"
-        ]
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nfl-ne-nyj-2026-12-27",
+          "slug": "nfl-ne-nyj-2026-12-27",
+          "marketSlug": "nfl-ne-nyj-2026-12-27",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.425,
+          "home": 0.575,
+          "volume": 73620,
+          "at": "2026-12-26T13:25:00.906Z"
+        }
       },
       {
         "id": "401873144",
@@ -641,6 +617,28 @@
         "score": 43,
         "tier": "other",
         "reasons": []
+      },
+      {
+        "id": "401873145",
+        "kickoff": "2026-12-26T21:30Z",
+        "network": "NFL Net",
+        "away": {
+          "abbr": "CIN",
+          "name": "Bengals",
+          "color": "#FB4F14",
+          "rec": "9-5"
+        },
+        "home": {
+          "abbr": "IND",
+          "name": "Colts",
+          "color": "#002C5F",
+          "rec": "4-10"
+        },
+        "score": 37,
+        "tier": "other",
+        "reasons": [
+          "Should be close"
+        ]
       }
     ]
   },
@@ -2157,22 +2155,14 @@
               "city": "Seattle",
               "name": "Seahawks",
               "color": "#69BE28",
-              "w": 9,
+              "w": 10,
               "l": 5,
               "t": 0,
-              "pf": 339,
-              "pa": 232,
+              "pf": 359,
+              "pa": 245,
               "rank": 9,
               "heat": "Hot",
               "last3": [
-                {
-                  "week": 13,
-                  "result": "W",
-                  "for": 36,
-                  "against": 10,
-                  "opp": "DAL",
-                  "home": true
-                },
                 {
                   "week": 14,
                   "result": "W",
@@ -2188,19 +2178,27 @@
                   "against": 17,
                   "opp": "PHI",
                   "home": false
+                },
+                {
+                  "week": 16,
+                  "result": "W",
+                  "for": 20,
+                  "against": 13,
+                  "opp": "LAR",
+                  "home": true
                 }
               ],
-              "story": "The Seahawks are 9-5 after beating PHI 25-17, their 3rd straight win.",
+              "story": "The Seahawks are 10-5 and have won 4 straight, the latest a 20-13 win over LAR.",
               "player": {
                 "name": "Jaxon Smith-Njigba",
                 "pos": "WR",
-                "line": "7 REC, 171 yds and 3 TD vs NYG"
+                "line": "121 yds and a TD vs LAR"
               },
               "next": {
-                "opp": "LAR",
-                "home": true,
-                "kickoff": "2026-12-26T01:15Z",
-                "network": "Fox"
+                "opp": "CAR",
+                "home": false,
+                "kickoff": "2027-01-03T18:00Z",
+                "network": "CBS"
               }
             },
             {
@@ -2209,21 +2207,13 @@
               "name": "Rams",
               "color": "#003594",
               "w": 8,
-              "l": 6,
+              "l": 7,
               "t": 0,
-              "pf": 326,
-              "pa": 267,
+              "pf": 339,
+              "pa": 287,
               "rank": 11,
-              "heat": "Steady",
+              "heat": "Cool",
               "last3": [
-                {
-                  "week": 13,
-                  "result": "L",
-                  "for": 10,
-                  "against": 17,
-                  "opp": "KC",
-                  "home": true
-                },
                 {
                   "week": 14,
                   "result": "L",
@@ -2239,18 +2229,26 @@
                   "against": 23,
                   "opp": "DAL",
                   "home": true
+                },
+                {
+                  "week": 16,
+                  "result": "L",
+                  "for": 13,
+                  "against": 20,
+                  "opp": "SEA",
+                  "home": false
                 }
               ],
-              "story": "The Rams are 8-6 and beat DAL 30-23 in Wk 15 after losses to KC and SF.",
+              "story": "The Rams are 8-7 after losing 20-13 at SEA, and McVay took the blame for a fourth-down sneak.",
               "player": {
                 "name": "Blake Corum",
                 "pos": "RB",
-                "line": "149 yds and a TD vs DAL in Wk 15"
+                "line": "149 rush yds and a TD vs DAL in Wk 15"
               },
               "next": {
-                "opp": "SEA",
+                "opp": "TB",
                 "home": false,
-                "kickoff": "2026-12-26T01:15Z",
+                "kickoff": "2027-01-03T18:00Z",
                 "network": "Fox"
               }
             },

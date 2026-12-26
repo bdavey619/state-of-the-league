@@ -298,7 +298,7 @@
       "division": "NFC South",
       "streak": "W2",
       "pct": 0.5714285714285714,
-      "seed": 8
+      "seed": 7
     },
     "TB": {
       "w": 5,
@@ -349,28 +349,28 @@
       "seed": 1
     },
     "SEA": {
-      "w": 9,
+      "w": 10,
       "l": 5,
       "t": 0,
       "rank": 9,
       "heat": "Hot",
       "place": 2,
       "division": "NFC West",
-      "streak": "W3",
-      "pct": 0.6428571428571429,
+      "streak": "W4",
+      "pct": 0.6666666666666666,
       "seed": 5
     },
     "LAR": {
       "w": 8,
-      "l": 6,
+      "l": 7,
       "t": 0,
       "rank": 11,
-      "heat": "Steady",
+      "heat": "Cool",
       "place": 3,
       "division": "NFC West",
-      "streak": "W1",
-      "pct": 0.5714285714285714,
-      "seed": 7
+      "streak": "L1",
+      "pct": 0.5333333333333333,
+      "seed": 8
     },
     "ARI": {
       "w": 4,

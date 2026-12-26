@@ -10,7 +10,7 @@
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-26T01:20:26.082Z",
+  "updatedAt": "2026-12-26T13:25:12.552Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -237,27 +237,41 @@
     "window": "next 48 hours",
     "games": [
       {
-        "id": "401909100",
-        "kickoff": "2026-12-26T01:00Z",
-        "network": "ABC",
+        "id": "401910206",
+        "kickoff": "2026-12-28T02:00Z",
+        "network": "NBA TV",
         "away": {
-          "abbr": "OKC",
-          "name": "Thunder",
-          "color": "#007AC1",
-          "rec": "16-14"
+          "abbr": "MEM",
+          "name": "Grizzlies",
+          "color": "#5D76A9",
+          "rec": "21-11"
         },
         "home": {
-          "abbr": "MIN",
-          "name": "Timberwolves",
-          "color": "#236192",
-          "rec": "21-10"
+          "abbr": "LAL",
+          "name": "Lakers",
+          "color": "#552583",
+          "rec": "23-8"
         },
-        "score": 61,
-        "tier": "other",
+        "score": 81,
+        "tier": "must",
         "reasons": [
-          "Two winning teams",
-          "Shai Gilgeous-Alexander"
-        ]
+          "Top-8 vs top-8",
+          "Projected coin flip",
+          "West seeding battle"
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nba-mem-lal-2026-12-27",
+          "slug": "nba-mem-lal-2026-12-27",
+          "marketSlug": "nba-mem-lal-2026-12-27",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.375,
+          "home": 0.625,
+          "volume": 2789,
+          "at": "2026-12-26T13:25:12.552Z"
+        }
       },
       {
         "id": "401910195",
@@ -267,7 +281,7 @@
           "abbr": "OKC",
           "name": "Thunder",
           "color": "#007AC1",
-          "rec": "16-14"
+          "rec": "17-14"
         },
         "home": {
           "abbr": "HOU",
@@ -296,9 +310,9 @@
           "abbr": "DEN",
           "name": "Nuggets",
           "color": "#0E2240",
-          "rec": "16-12"
+          "rec": "17-12"
         },
-        "score": 57,
+        "score": 59,
         "tier": "other",
         "reasons": [
           "Should be close",
@@ -312,10 +326,10 @@
             "away",
             "home"
           ],
-          "away": 0.345,
-          "home": 0.655,
-          "volume": 11392,
-          "at": "2026-12-26T01:20:26.082Z"
+          "away": 0.315,
+          "home": 0.685,
+          "volume": 18963,
+          "at": "2026-12-26T13:25:12.552Z"
         }
       },
       {
@@ -339,29 +353,6 @@
         "reasons": [
           "Top-8 vs top-8",
           "Victor Wembanyama"
-        ]
-      },
-      {
-        "id": "401909101",
-        "kickoff": "2026-12-26T03:30Z",
-        "network": "ABC",
-        "away": {
-          "abbr": "DEN",
-          "name": "Nuggets",
-          "color": "#0E2240",
-          "rec": "16-12"
-        },
-        "home": {
-          "abbr": "GS",
-          "name": "Warriors",
-          "color": "#1D428A",
-          "rec": "15-15"
-        },
-        "score": 53,
-        "tier": "other",
-        "reasons": [
-          "Projected coin flip",
-          "Nikola Jokic"
         ]
       },
       {
@@ -454,6 +445,28 @@
         ]
       },
       {
+        "id": "401910204",
+        "kickoff": "2026-12-28T01:30Z",
+        "network": "NBA League Pass",
+        "away": {
+          "abbr": "MIN",
+          "name": "Timberwolves",
+          "color": "#236192",
+          "rec": "21-11"
+        },
+        "home": {
+          "abbr": "GS",
+          "name": "Warriors",
+          "color": "#1D428A",
+          "rec": "15-16"
+        },
+        "score": 44,
+        "tier": "other",
+        "reasons": [
+          "Projected coin flip"
+        ]
+      },
+      {
         "id": "401910188",
         "kickoff": "2026-12-26T20:30Z",
         "network": "NBA League Pass",
@@ -533,25 +546,25 @@
       "name": "Nikola Jokic",
       "pos": "C",
       "team": "DEN",
-      "gp": 28,
-      "ppg": 23.3,
-      "rpg": 10,
-      "apg": 8.9,
-      "ts": 61.4,
-      "gs": 22,
-      "trend": "down"
+      "gp": 29,
+      "ppg": 23.2,
+      "rpg": 10.1,
+      "apg": 9.1,
+      "ts": 61.5,
+      "gs": 22.3,
+      "trend": "flat"
     },
     {
       "rank": 6,
       "name": "Shai Gilgeous-Alexander",
       "pos": "G",
       "team": "OKC",
-      "gp": 29,
-      "ppg": 30.5,
+      "gp": 30,
+      "ppg": 30.7,
       "rpg": 4.2,
-      "apg": 5.1,
-      "ts": 56.6,
-      "gs": 21.8,
+      "apg": 5.2,
+      "ts": 57.1,
+      "gs": 22.2,
       "trend": "flat"
     },
     {
@@ -572,11 +585,11 @@
       "name": "Jamal Murray",
       "pos": "G",
       "team": "DEN",
-      "gp": 27,
+      "gp": 28,
       "ppg": 26.1,
       "rpg": 4.5,
       "apg": 5.6,
-      "ts": 65.6,
+      "ts": 65,
       "gs": 21.4,
       "trend": "flat"
     },
@@ -1053,7 +1066,7 @@
               "t": 0,
               "pf": 3575,
               "pa": 3622,
-              "rank": 20,
+              "rank": 19,
               "heat": "Steady",
               "seed": 8,
               "form": "5-5",
@@ -1297,7 +1310,7 @@
               "t": 0,
               "pf": 3640,
               "pa": 3634,
-              "rank": 10,
+              "rank": 11,
               "heat": "Steady",
               "seed": 2,
               "form": "6-4",
@@ -1598,14 +1611,14 @@
               "name": "Timberwolves",
               "color": "#236192",
               "w": 21,
-              "l": 10,
+              "l": 11,
               "t": 0,
-              "pf": 3582,
-              "pa": 3362,
-              "rank": 5,
+              "pf": 3689,
+              "pa": 3476,
+              "rank": 6,
               "heat": "Steady",
-              "seed": 4,
-              "form": "6-4",
+              "seed": 5,
+              "form": "5-5",
               "trend": [
                 1,
                 2,
@@ -1637,19 +1650,20 @@
                 12,
                 11,
                 10,
-                11
+                11,
+                10
               ],
-              "story": "The Timberwolves are 21-10, and Donte DiVincenzo is reportedly set to return from a torn Achilles vs OKC.",
+              "story": "The Timberwolves are 21-11 with a +6.7 margin per game but 5-5 in the last 10, after losing 114-107 to OKC.",
               "player": {
                 "name": "Anthony Edwards",
                 "pos": "G",
-                "line": "47 pts vs CLE last time out; 33.3 ppg in just 4 games"
+                "line": "33.3 ppg in only 4 games, including 47 vs CLE"
               },
               "next": {
-                "opp": "OKC",
-                "home": true,
-                "kickoff": "2026-12-26T01:00Z",
-                "network": "ABC"
+                "opp": "GS",
+                "home": false,
+                "kickoff": "2026-12-28T01:30Z",
+                "network": "NBA League Pass"
               }
             },
             {
@@ -1657,15 +1671,15 @@
               "city": "Denver",
               "name": "Nuggets",
               "color": "#0E2240",
-              "w": 16,
+              "w": 17,
               "l": 12,
               "t": 0,
-              "pf": 3251,
-              "pa": 3216,
-              "rank": 11,
-              "heat": "Steady",
+              "pf": 3367,
+              "pa": 3324,
+              "rank": 10,
+              "heat": "Warm",
               "seed": 7,
-              "form": "5-5",
+              "form": "6-4",
               "trend": [
                 -1,
                 0,
@@ -1694,19 +1708,20 @@
                 3,
                 2,
                 3,
-                4
+                4,
+                5
               ],
-              "story": "The Nuggets are 16-12 after winning two straight on the road, including 132-110 at LAL.",
+              "story": "The Nuggets have won 3 straight, the latest 116-108 at GS, though their point differential is a modest +1.5 per game.",
               "player": {
-                "name": "Jamal Murray",
-                "pos": "G",
-                "line": "39 pts, 7 reb and 7 ast vs LAL"
+                "name": "Nikola Jokic",
+                "pos": "C",
+                "line": "Triple-double vs GS: 22 pts, 14 reb and 14 ast"
               },
               "next": {
-                "opp": "GS",
-                "home": false,
-                "kickoff": "2026-12-26T03:30Z",
-                "network": "ABC"
+                "opp": "IND",
+                "home": true,
+                "kickoff": "2026-12-28T01:00Z",
+                "network": "NBA League Pass"
               }
             },
             {
@@ -1773,11 +1788,11 @@
               "city": "Oklahoma City",
               "name": "Thunder",
               "color": "#007AC1",
-              "w": 16,
+              "w": 17,
               "l": 14,
               "t": 0,
-              "pf": 3397,
-              "pa": 3325,
+              "pf": 3511,
+              "pa": 3432,
               "rank": 9,
               "heat": "Warm",
               "seed": 9,
@@ -1812,19 +1827,20 @@
                 1,
                 2,
                 1,
-                2
+                2,
+                3
               ],
-              "story": "The Thunder are 16-14 and 9th in the West, coming off a 108-98 win at NO before visiting MIN.",
+              "story": "The Thunder are 17-14 and have won 2 straight, most recently beating MIN 114-107 on the road.",
               "player": {
-                "name": "Aday Mara",
-                "pos": "C",
-                "line": "Career-high 25 pts with 7 reb and 7 ast vs NO"
+                "name": "Shai Gilgeous-Alexander",
+                "pos": "G",
+                "line": "38 pts and 7 ast vs MIN, 30.7 ppg on the season"
               },
               "next": {
-                "opp": "MIN",
+                "opp": "HOU",
                 "home": false,
-                "kickoff": "2026-12-26T01:00Z",
-                "network": "ABC"
+                "kickoff": "2026-12-27T20:30Z",
+                "network": "NBA League Pass"
               }
             },
             {
@@ -1902,7 +1918,7 @@
               "t": 0,
               "pf": 3618,
               "pa": 3498,
-              "rank": 6,
+              "rank": 5,
               "heat": "Steady",
               "seed": 2,
               "form": "7-3",
@@ -1953,65 +1969,6 @@
               }
             },
             {
-              "abbr": "GS",
-              "city": "Golden State",
-              "name": "Warriors",
-              "color": "#1D428A",
-              "w": 15,
-              "l": 15,
-              "t": 0,
-              "pf": 3397,
-              "pa": 3412,
-              "rank": 19,
-              "heat": "Steady",
-              "seed": 10,
-              "form": "4-6",
-              "trend": [
-                -1,
-                -2,
-                -3,
-                -2,
-                -1,
-                0,
-                1,
-                2,
-                3,
-                4,
-                5,
-                4,
-                3,
-                2,
-                1,
-                0,
-                1,
-                2,
-                1,
-                2,
-                1,
-                2,
-                3,
-                4,
-                3,
-                2,
-                1,
-                2,
-                1,
-                0
-              ],
-              "story": "The Warriors are 15-15 and have lost two straight, with Stephen Curry playing through an elbow injury.",
-              "player": {
-                "name": "Stephen Curry",
-                "pos": "G",
-                "line": "29.1 pts in 17 games; 32 pts and 10 reb vs LAC"
-              },
-              "next": {
-                "opp": "DEN",
-                "home": true,
-                "kickoff": "2026-12-26T03:30Z",
-                "network": "ABC"
-              }
-            },
-            {
               "abbr": "PHX",
               "city": "Phoenix",
               "name": "Suns",
@@ -2023,7 +1980,7 @@
               "pa": 3408,
               "rank": 18,
               "heat": "Steady",
-              "seed": 11,
+              "seed": 10,
               "form": "6-4",
               "trend": [
                 -1,
@@ -2068,6 +2025,66 @@
                 "home": false,
                 "kickoff": "2026-12-27T01:00Z",
                 "network": "NBA TV"
+              }
+            },
+            {
+              "abbr": "GS",
+              "city": "Golden State",
+              "name": "Warriors",
+              "color": "#1D428A",
+              "w": 15,
+              "l": 16,
+              "t": 0,
+              "pf": 3505,
+              "pa": 3528,
+              "rank": 20,
+              "heat": "Cool",
+              "seed": 11,
+              "form": "4-6",
+              "trend": [
+                -1,
+                -2,
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                4,
+                3,
+                2,
+                1,
+                0,
+                1,
+                2,
+                1,
+                2,
+                1,
+                2,
+                3,
+                4,
+                3,
+                2,
+                1,
+                2,
+                1,
+                0,
+                -1
+              ],
+              "story": "The Warriors are 15-16 and have lost three straight, most recently 116-108 to DEN on Christmas.",
+              "player": {
+                "name": "Stephen Curry",
+                "pos": "G",
+                "line": "28.7 ppg in 18 games, played through an elbow injury"
+              },
+              "next": {
+                "opp": "MIN",
+                "home": true,
+                "kickoff": "2026-12-28T01:30Z",
+                "network": "NBA League Pass"
               }
             },
             {
@@ -2325,7 +2342,7 @@
               "pa": 3480,
               "rank": 4,
               "heat": "Warm",
-              "seed": 5,
+              "seed": 4,
               "form": "6-4",
               "trend": [
                 1,

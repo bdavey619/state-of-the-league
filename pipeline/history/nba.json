@@ -76,7 +76,7 @@
       "w": 14,
       "l": 17,
       "t": 0,
-      "rank": 20,
+      "rank": 19,
       "heat": "Steady",
       "place": 2,
       "division": "East Central",
@@ -124,7 +124,7 @@
       "w": 20,
       "l": 11,
       "t": 0,
-      "rank": 10,
+      "rank": 11,
       "heat": "Steady",
       "place": 1,
       "division": "East Southeast",
@@ -182,26 +182,26 @@
     },
     "MIN": {
       "w": 21,
-      "l": 10,
+      "l": 11,
       "t": 0,
-      "rank": 5,
+      "rank": 6,
       "heat": "Steady",
       "place": 1,
       "division": "West Northwest",
-      "streak": "W1",
-      "pct": 0.6774193548387096,
-      "seed": 4
+      "streak": "L1",
+      "pct": 0.65625,
+      "seed": 5
     },
     "DEN": {
-      "w": 16,
+      "w": 17,
       "l": 12,
       "t": 0,
-      "rank": 11,
-      "heat": "Steady",
+      "rank": 10,
+      "heat": "Warm",
       "place": 2,
       "division": "West Northwest",
-      "streak": "W2",
-      "pct": 0.5714285714285714,
+      "streak": "W3",
+      "pct": 0.5862068965517241,
       "seed": 7
     },
     "POR": {
@@ -217,15 +217,15 @@
       "seed": 8
     },
     "OKC": {
-      "w": 16,
+      "w": 17,
       "l": 14,
       "t": 0,
       "rank": 9,
       "heat": "Warm",
       "place": 4,
       "division": "West Northwest",
-      "streak": "W1",
-      "pct": 0.5333333333333333,
+      "streak": "W2",
+      "pct": 0.5483870967741935,
       "seed": 9
     },
     "UTAH": {
@@ -244,7 +244,7 @@
       "w": 23,
       "l": 8,
       "t": 0,
-      "rank": 6,
+      "rank": 5,
       "heat": "Steady",
       "place": 1,
       "division": "West Pacific",
@@ -252,28 +252,28 @@
       "pct": 0.7419354838709677,
       "seed": 2
     },
-    "GS": {
-      "w": 15,
-      "l": 15,
-      "t": 0,
-      "rank": 19,
-      "heat": "Steady",
-      "place": 2,
-      "division": "West Pacific",
-      "streak": "L2",
-      "pct": 0.5,
-      "seed": 10
-    },
     "PHX": {
       "w": 15,
       "l": 15,
       "t": 0,
       "rank": 18,
       "heat": "Steady",
-      "place": 3,
+      "place": 2,
       "division": "West Pacific",
       "streak": "L1",
       "pct": 0.5,
+      "seed": 10
+    },
+    "GS": {
+      "w": 15,
+      "l": 16,
+      "t": 0,
+      "rank": 20,
+      "heat": "Cool",
+      "place": 3,
+      "division": "West Pacific",
+      "streak": "L3",
+      "pct": 0.4838709677419355,
       "seed": 11
     },
     "LAC": {
@@ -334,7 +334,7 @@
       "division": "West Southwest",
       "streak": "W2",
       "pct": 0.65625,
-      "seed": 5
+      "seed": 4
     },
     "DAL": {
       "w": 18,

@@ -195,14 +195,14 @@
     }
   },
   "OKC": {
-    "key": "401910182|401909100",
+    "key": "401909100|401910195",
     "result": {
       "abbr": "OKC",
-      "story": "The Thunder are 16-14 and 9th in the West, coming off a 108-98 win at NO before visiting MIN.",
+      "story": "The Thunder are 17-14 and have won 2 straight, most recently beating MIN 114-107 on the road.",
       "player": {
-        "name": "Aday Mara",
-        "pos": "C",
-        "line": "Career-high 25 pts with 7 reb and 7 ast vs NO"
+        "name": "Shai Gilgeous-Alexander",
+        "pos": "G",
+        "line": "38 pts and 7 ast vs MIN, 30.7 ppg on the season"
       },
       "source": "claude"
     }
@@ -221,27 +221,27 @@
     }
   },
   "MIN": {
-    "key": "401910181|401909100",
+    "key": "401909100|401910204",
     "result": {
       "abbr": "MIN",
-      "story": "The Timberwolves are 21-10, and Donte DiVincenzo is reportedly set to return from a torn Achilles vs OKC.",
+      "story": "The Timberwolves are 21-11 with a +6.7 margin per game but 5-5 in the last 10, after losing 114-107 to OKC.",
       "player": {
         "name": "Anthony Edwards",
         "pos": "G",
-        "line": "47 pts vs CLE last time out; 33.3 ppg in just 4 games"
+        "line": "33.3 ppg in only 4 games, including 47 vs CLE"
       },
       "source": "claude"
     }
   },
   "DEN": {
-    "key": "401910184|401909101",
+    "key": "401909101|401910203",
     "result": {
       "abbr": "DEN",
-      "story": "The Nuggets are 16-12 after winning two straight on the road, including 132-110 at LAL.",
+      "story": "The Nuggets have won 3 straight, the latest 116-108 at GS, though their point differential is a modest +1.5 per game.",
       "player": {
-        "name": "Jamal Murray",
-        "pos": "G",
-        "line": "39 pts, 7 reb and 7 ast vs LAL"
+        "name": "Nikola Jokic",
+        "pos": "C",
+        "line": "Triple-double vs GS: 22 pts, 14 reb and 14 ast"
       },
       "source": "claude"
     }
@@ -273,14 +273,14 @@
     }
   },
   "GS": {
-    "key": "401910186|401909101",
+    "key": "401909101|401910204",
     "result": {
       "abbr": "GS",
-      "story": "The Warriors are 15-15 and have lost two straight, with Stephen Curry playing through an elbow injury.",
+      "story": "The Warriors are 15-16 and have lost three straight, most recently 116-108 to DEN on Christmas.",
       "player": {
         "name": "Stephen Curry",
         "pos": "G",
-        "line": "29.1 pts in 17 games; 32 pts and 10 reb vs LAC"
+        "line": "28.7 ppg in 18 games, played through an elbow injury"
       },
       "source": "claude"
     }

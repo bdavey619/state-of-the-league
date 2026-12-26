@@ -377,27 +377,27 @@
     }
   },
   "LAR": {
-    "key": "401873136|401873143",
+    "key": "401873143|401873159",
     "result": {
       "abbr": "LAR",
-      "story": "The Rams are 8-6 and beat DAL 30-23 in Wk 15 after losses to KC and SF.",
+      "story": "The Rams are 8-7 after losing 20-13 at SEA, and McVay took the blame for a fourth-down sneak.",
       "player": {
         "name": "Blake Corum",
         "pos": "RB",
-        "line": "149 yds and a TD vs DAL in Wk 15"
+        "line": "149 rush yds and a TD vs DAL in Wk 15"
       },
       "source": "claude"
     }
   },
   "SEA": {
-    "key": "401873125|401873143",
+    "key": "401873143|401873167",
     "result": {
       "abbr": "SEA",
-      "story": "The Seahawks are 9-5 after beating PHI 25-17, their 3rd straight win.",
+      "story": "The Seahawks are 10-5 and have won 4 straight, the latest a 20-13 win over LAR.",
       "player": {
         "name": "Jaxon Smith-Njigba",
         "pos": "WR",
-        "line": "7 REC, 171 yds and 3 TD vs NYG"
+        "line": "121 yds and a TD vs LAR"
       },
       "source": "claude"
     }
