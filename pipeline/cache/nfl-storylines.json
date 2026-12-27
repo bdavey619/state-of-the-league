@@ -234,14 +234,14 @@
     }
   },
   "WSH": {
-    "key": "401873127|401873147",
+    "key": "401873147|401873160",
     "result": {
       "abbr": "WSH",
-      "story": "The Commanders are 6-7-1 and second in the NFC East after losing 22-21 to ATL in Week 15.",
+      "story": "The Commanders beat MIN 17-10 to reach 7-7-1 and keep their NFC East playoff hopes alive.",
       "player": {
         "name": "Jacory Croskey-Merritt",
         "pos": "RB",
-        "line": "130 yds on 17 carries vs HOU in Week 14"
+        "line": "128 yds and a TD on 23 carries vs MIN"
       },
       "source": "claude"
     }
@@ -260,14 +260,14 @@
     }
   },
   "MIN": {
-    "key": "401873138|401873147",
+    "key": "401873147|401873163",
     "result": {
       "abbr": "MIN",
-      "story": "The Vikings are 10-4 but lost 27-24 to DET in Week 15 after a late Kirk Cousins interception.",
+      "story": "The Vikings are 10-5 but lost 17-10 to WSH, their second straight loss, and missed a chance to clinch.",
       "player": {
         "name": "Kirk Cousins",
         "pos": "QB",
-        "line": "35/44, 262 yds, 3 TD and 2 INT vs DET"
+        "line": "27/36, 231 yds and 1 INT vs WSH in Wk 16"
       },
       "source": "claude"
     }

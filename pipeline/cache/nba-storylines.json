@@ -26,14 +26,14 @@
     }
   },
   "TOR": {
-    "key": "401910180|401910191",
+    "key": "401910191|401910207",
     "result": {
       "abbr": "TOR",
-      "story": "The Raptors are 12-18 after a 141-104 loss at MEM, though their -33 point differential beats the record.",
+      "story": "The Raptors are 12-19 and have lost 3 straight, most recently 94-84 at ORL.",
       "player": {
         "name": "Scottie Barnes",
         "pos": "F",
-        "line": "28.1 pts, 6.8 reb, 5.6 ast per game in 20 games"
+        "line": "28.1 pts per game across 20 games"
       },
       "source": "claude"
     }
@@ -52,27 +52,27 @@
     }
   },
   "BKN": {
-    "key": "401910176|401910190",
+    "key": "401910190|401910198",
     "result": {
       "abbr": "BKN",
-      "story": "The Nets are 11-19 with a -130 point differential and are 6-4 in their last 10 after a 94-90 loss to SA.",
+      "story": "The Nets are 12-19 with a -127 point differential, but they are 6-4 in their last 10.",
       "player": {
         "name": "Julius Randle",
         "pos": "F",
-        "line": "22.1 pts per game; 19 pts and 14 reb vs SA"
+        "line": "33 pts and 9 reb in the 113-110 win over NO"
       },
       "source": "claude"
     }
   },
   "DET": {
-    "key": "401910172|401910192",
+    "key": "401910192|401910201",
     "result": {
       "abbr": "DET",
-      "story": "The Pistons lead the East Central at 17-13 but lost 129-102 at ATL and are 4-6 in their last 10.",
+      "story": "The Pistons are 18-13 but 4-6 in their last 10, and beat CHI 115-106 without Cunningham and Duren.",
       "player": {
-        "name": "Cade Cunningham",
+        "name": "Daniss Jenkins",
         "pos": "G",
-        "line": "24.2 pts a game; dished 15 ast vs ATL"
+        "line": "13 ast vs CHI with the team short-handed"
       },
       "source": "claude"
     }
@@ -104,14 +104,14 @@
     }
   },
   "CHI": {
-    "key": "401910177|401910192",
+    "key": "401910192|401910211",
     "result": {
       "abbr": "CHI",
-      "story": "The Bulls are 13-17 with a -90 differential, but beat MIA 143-110 to end its 13-game home win streak.",
+      "story": "The Bulls are 13-18 with a -99 point differential after they lost 115-106 to DET.",
       "player": {
         "name": "Caleb Wilson",
         "pos": "F",
-        "line": "18.9 pts and 6.2 reb in just 10 games"
+        "line": "Rookie back from a broken hand, 17.9 pts in 11 games"
       },
       "source": "claude"
     }
@@ -182,14 +182,14 @@
     }
   },
   "ORL": {
-    "key": "401910173|401910191",
+    "key": "401910191|401910199",
     "result": {
       "abbr": "ORL",
-      "story": "The Magic are 15-14 with a +10 point differential and just lost 129-114 to CHA on Dec 23.",
+      "story": "The Magic are 16-14 with a +20 point differential and beat TOR 94-84 in their latest game.",
       "player": {
-        "name": "Franz Wagner",
-        "pos": "F",
-        "line": "24.7 pts, 7.7 ast a game across 23 games"
+        "name": "Desmond Bane",
+        "pos": "G",
+        "line": "29 pts vs TOR in the latest win"
       },
       "source": "claude"
     }
@@ -286,27 +286,27 @@
     }
   },
   "PHX": {
-    "key": "401910183|401910193",
+    "key": "401910193|401910209",
     "result": {
       "abbr": "PHX",
-      "story": "The Suns are 15-15 and lost 111-82 to IND, which ended their five-game winning streak.",
+      "story": "The Suns are 15-16 and have lost two straight, most recently 117-109 at DAL.",
       "player": {
         "name": "Devin Booker",
         "pos": "G",
-        "line": "26.5 pts per game; scored 26 vs IND"
+        "line": "31 pts vs DAL; 26.6 pts per game this season"
       },
       "source": "claude"
     }
   },
   "LAC": {
-    "key": "401910186|401910194",
+    "key": "401910194|401910205",
     "result": {
       "abbr": "LAC",
-      "story": "The Clippers are 6-23 but beat GS 114-109 on Dec 23 for their sixth win of the season.",
+      "story": "The Clippers are 6-24 and 1-9 in their last 10, most recently losing 122-100 to MEM.",
       "player": {
-        "name": "Aaron Gordon",
-        "pos": "F",
-        "line": "19 pts and 5 ast vs GS in his second game for LA"
+        "name": "Darius Garland",
+        "pos": "G",
+        "line": "18.9 pts and 6.8 ast per game"
       },
       "source": "claude"
     }
@@ -351,40 +351,40 @@
     }
   },
   "MEM": {
-    "key": "401910180|401910194",
+    "key": "401910194|401910206",
     "result": {
       "abbr": "MEM",
-      "story": "The Grizzlies are 21-11 and beat TOR 141-104 on Wednesday, their second straight win.",
+      "story": "The Grizzlies are 22-11 with a +7.2 per-game margin and have won three straight, the latest 122-100 at LAC.",
       "player": {
         "name": "Cam Spencer",
         "pos": "G",
-        "line": "21 pts and 11 ast vs TOR"
+        "line": "20 pts and 11 ast at LAC"
       },
       "source": "claude"
     }
   },
   "DAL": {
-    "key": "401910185|401910193",
+    "key": "401910193|401910214",
     "result": {
       "abbr": "DAL",
-      "story": "The Mavericks are 18-11 and have won three straight, beating SAC 117-111 in their latest game.",
+      "story": "The Mavericks have won four straight but are 19-11 on only a +2.7 per-game scoring margin.",
       "player": {
         "name": "Cooper Flagg",
         "pos": "F",
-        "line": "39 pts and 15 ast vs SAC; 27.1 pts per game"
+        "line": "41 pts, 15 ast vs PHX; 27.6 pts per game"
       },
       "source": "claude"
     }
   },
   "NO": {
-    "key": "401910182|401910190",
+    "key": "401910190|401910207",
     "result": {
       "abbr": "NO",
-      "story": "The Pelicans have lost six straight and are 8-24, the latest a 108-98 loss to OKC.",
+      "story": "The Pelicans are 8-25 and have lost seven straight, the latest 113-110 at BKN.",
       "player": {
-        "name": "Jeremiah Fears",
-        "pos": "G",
-        "line": "24 pts, 5 reb and 6 ast vs OKC"
+        "name": "Zion Williamson",
+        "pos": "F",
+        "line": "29 pts at BKN; 22.7 pts per game this season"
       },
       "source": "claude"
     }

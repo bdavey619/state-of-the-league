@@ -10,10 +10,17 @@
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-12-27T00:56:14.763Z",
+  "updatedAt": "2026-12-27T13:25:21.796Z",
   "powerSource": "ESPN NFL Nation (Week 16, Dec 22)",
   "aiStorylines": true,
   "changes": [
+    {
+      "at": "2026-12-27T13:25:21.796Z",
+      "abbr": "WSH",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Commanders have warmed up after a rough stretch."
+    },
     {
       "at": "2026-12-27T00:56:14.763Z",
       "abbr": "CIN",
@@ -418,10 +425,10 @@
             "away",
             "home"
           ],
-          "away": 0.595,
-          "home": 0.405,
-          "volume": 105113,
-          "at": "2026-12-27T00:56:14.763Z"
+          "away": 0.585,
+          "home": 0.415,
+          "volume": 219964,
+          "at": "2026-12-27T13:25:21.796Z"
         }
       },
       {
@@ -456,8 +463,8 @@
           ],
           "away": 0.285,
           "home": 0.715,
-          "volume": 15412,
-          "at": "2026-12-27T00:56:14.763Z"
+          "volume": 17549,
+          "at": "2026-12-27T13:25:21.796Z"
         }
       },
       {
@@ -491,8 +498,8 @@
           ],
           "away": 0.435,
           "home": 0.565,
-          "volume": 137857,
-          "at": "2026-12-27T00:56:14.763Z"
+          "volume": 440287,
+          "at": "2026-12-27T13:25:21.796Z"
         }
       },
       {
@@ -540,28 +547,6 @@
         ]
       },
       {
-        "id": "401873147",
-        "kickoff": "2026-12-27T01:00Z",
-        "network": "NFL Net",
-        "away": {
-          "abbr": "WSH",
-          "name": "Commanders",
-          "color": "#5A1414",
-          "rec": "6-7-1"
-        },
-        "home": {
-          "abbr": "MIN",
-          "name": "Vikings",
-          "color": "#4F2683",
-          "rec": "10-4"
-        },
-        "score": 47,
-        "tier": "other",
-        "reasons": [
-          "Should be close"
-        ]
-      },
-      {
         "id": "401873154",
         "kickoff": "2026-12-28T01:20Z",
         "network": "NBC",
@@ -582,6 +567,26 @@
         "reasons": [
           "Should be close"
         ]
+      },
+      {
+        "id": "401873160",
+        "kickoff": "2027-01-02T21:30Z",
+        "network": "NBC",
+        "away": {
+          "abbr": "WSH",
+          "name": "Commanders",
+          "color": "#5A1414",
+          "rec": "7-7-1"
+        },
+        "home": {
+          "abbr": "JAX",
+          "name": "Jaguars",
+          "color": "#006778",
+          "rec": "10-4"
+        },
+        "score": 46,
+        "tier": "other",
+        "reasons": []
       },
       {
         "id": "401873146",
@@ -626,22 +631,22 @@
         "reasons": []
       },
       {
-        "id": "401873160",
-        "kickoff": "2027-01-02T21:30Z",
-        "network": "NBC",
+        "id": "401873158",
+        "kickoff": "2027-01-03T01:00Z",
+        "network": "Peacock",
         "away": {
-          "abbr": "WSH",
-          "name": "Commanders",
-          "color": "#5A1414",
-          "rec": "6-7-1"
+          "abbr": "KC",
+          "name": "Chiefs",
+          "color": "#E31837",
+          "rec": "9-5"
         },
         "home": {
-          "abbr": "JAX",
-          "name": "Jaguars",
-          "color": "#006778",
-          "rec": "10-4"
+          "abbr": "LAC",
+          "name": "Chargers",
+          "color": "#0080C6",
+          "rec": "2-12"
         },
-        "score": 43,
+        "score": 38,
         "tier": "other",
         "reasons": []
       }
@@ -1541,22 +1546,14 @@
               "city": "Washington",
               "name": "Commanders",
               "color": "#5A1414",
-              "w": 6,
+              "w": 7,
               "l": 7,
               "t": 1,
-              "pf": 308,
-              "pa": 328,
+              "pf": 325,
+              "pa": 338,
               "rank": 18,
-              "heat": "Cool",
+              "heat": "Warm",
               "last3": [
-                {
-                  "week": 13,
-                  "result": "L",
-                  "for": 20,
-                  "against": 27,
-                  "opp": "TEN",
-                  "home": false
-                },
                 {
                   "week": 14,
                   "result": "W",
@@ -1572,19 +1569,27 @@
                   "against": 22,
                   "opp": "ATL",
                   "home": true
+                },
+                {
+                  "week": 16,
+                  "result": "W",
+                  "for": 17,
+                  "against": 10,
+                  "opp": "MIN",
+                  "home": false
                 }
               ],
-              "story": "The Commanders are 6-7-1 and second in the NFC East after losing 22-21 to ATL in Week 15.",
+              "story": "The Commanders beat MIN 17-10 to reach 7-7-1 and keep their NFC East playoff hopes alive.",
               "player": {
                 "name": "Jacory Croskey-Merritt",
                 "pos": "RB",
-                "line": "130 yds on 17 carries vs HOU in Week 14"
+                "line": "128 yds and a TD on 23 carries vs MIN"
               },
               "next": {
-                "opp": "MIN",
+                "opp": "JAX",
                 "home": false,
-                "kickoff": "2026-12-27T01:00Z",
-                "network": "NFL Net"
+                "kickoff": "2027-01-02T21:30Z",
+                "network": "NBC"
               }
             },
             {
@@ -1798,21 +1803,13 @@
               "name": "Vikings",
               "color": "#4F2683",
               "w": 10,
-              "l": 4,
+              "l": 5,
               "t": 0,
-              "pf": 278,
-              "pa": 228,
+              "pf": 288,
+              "pa": 245,
               "rank": 7,
-              "heat": "Steady",
+              "heat": "Cool",
               "last3": [
-                {
-                  "week": 13,
-                  "result": "W",
-                  "for": 30,
-                  "against": 17,
-                  "opp": "CAR",
-                  "home": true
-                },
                 {
                   "week": 14,
                   "result": "W",
@@ -1828,19 +1825,27 @@
                   "against": 27,
                   "opp": "DET",
                   "home": true
+                },
+                {
+                  "week": 16,
+                  "result": "L",
+                  "for": 10,
+                  "against": 17,
+                  "opp": "WSH",
+                  "home": true
                 }
               ],
-              "story": "The Vikings are 10-4 but lost 27-24 to DET in Week 15 after a late Kirk Cousins interception.",
+              "story": "The Vikings are 10-5 but lost 17-10 to WSH, their second straight loss, and missed a chance to clinch.",
               "player": {
                 "name": "Kirk Cousins",
                 "pos": "QB",
-                "line": "35/44, 262 yds, 3 TD and 2 INT vs DET"
+                "line": "27/36, 231 yds and 1 INT vs WSH in Wk 16"
               },
               "next": {
-                "opp": "WSH",
-                "home": true,
-                "kickoff": "2026-12-27T01:00Z",
-                "network": "NFL Net"
+                "opp": "NYJ",
+                "home": false,
+                "kickoff": "2027-01-03T18:00Z",
+                "network": "CBS"
               }
             },
             {

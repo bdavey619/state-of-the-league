@@ -205,15 +205,15 @@
       "seed": 6
     },
     "WSH": {
-      "w": 6,
+      "w": 7,
       "l": 7,
       "t": 1,
       "rank": 18,
-      "heat": "Cool",
+      "heat": "Warm",
       "place": 2,
       "division": "NFC East",
-      "streak": "L1",
-      "pct": 0.4642857142857143,
+      "streak": "W1",
+      "pct": 0.5,
       "seed": 10
     },
     "DAL": {
@@ -266,15 +266,15 @@
     },
     "MIN": {
       "w": 10,
-      "l": 4,
+      "l": 5,
       "t": 0,
       "rank": 7,
-      "heat": "Steady",
+      "heat": "Cool",
       "place": 3,
       "division": "NFC North",
-      "streak": "L1",
-      "pct": 0.7142857142857143,
-      "seed": 4
+      "streak": "L2",
+      "pct": 0.6666666666666666,
+      "seed": 5
     },
     "GB": {
       "w": 8,
@@ -358,7 +358,7 @@
       "division": "NFC West",
       "streak": "W4",
       "pct": 0.6666666666666666,
-      "seed": 5
+      "seed": 4
     },
     "LAR": {
       "w": 8,
@@ -729,6 +729,13 @@
       "kind": "heat",
       "weight": 3,
       "text": "The Bengals have warmed up after a rough stretch."
+    },
+    {
+      "at": "2026-12-27T13:25:21.796Z",
+      "abbr": "WSH",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Commanders have warmed up after a rough stretch."
     }
   ],
   "recap": {
