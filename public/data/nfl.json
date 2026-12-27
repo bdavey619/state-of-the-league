@@ -4,16 +4,23 @@
   "seasonLabel": "2026",
   "week": 16,
   "badge": "WK 16",
-  "kicker": "Week 16 · through Fri, Dec 25",
-  "throughLabel": "through Fri, Dec 25",
+  "kicker": "Week 16 · through Sat, Dec 26",
+  "throughLabel": "through Sat, Dec 26",
   "formNote": "Hot/cold reads each team's last three weeks, weighting the latest game most and factoring in margin.",
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-12-26T18:05:11.770Z",
+  "updatedAt": "2026-12-27T00:56:14.763Z",
   "powerSource": "ESPN NFL Nation (Week 16, Dec 22)",
   "aiStorylines": true,
   "changes": [
+    {
+      "at": "2026-12-27T00:56:14.763Z",
+      "abbr": "CIN",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Bengals have warmed up after a rough stretch."
+    },
     {
       "at": "2026-12-26T01:19:52.797Z",
       "abbr": "BUF",
@@ -413,8 +420,8 @@
           ],
           "away": 0.595,
           "home": 0.405,
-          "volume": 103477,
-          "at": "2026-12-26T18:05:11.770Z"
+          "volume": 105113,
+          "at": "2026-12-27T00:56:14.763Z"
         }
       },
       {
@@ -449,8 +456,8 @@
           ],
           "away": 0.285,
           "home": 0.715,
-          "volume": 14040,
-          "at": "2026-12-26T18:05:11.770Z"
+          "volume": 15412,
+          "at": "2026-12-27T00:56:14.763Z"
         }
       },
       {
@@ -482,10 +489,10 @@
             "away",
             "home"
           ],
-          "away": 0.425,
-          "home": 0.575,
-          "volume": 107811,
-          "at": "2026-12-26T18:05:11.770Z"
+          "away": 0.435,
+          "home": 0.565,
+          "volume": 137857,
+          "at": "2026-12-27T00:56:14.763Z"
         }
       },
       {
@@ -612,33 +619,31 @@
           "abbr": "CIN",
           "name": "Bengals",
           "color": "#FB4F14",
-          "rec": "9-5"
+          "rec": "10-5"
         },
-        "score": 43,
+        "score": 45,
         "tier": "other",
         "reasons": []
       },
       {
-        "id": "401873145",
-        "kickoff": "2026-12-26T21:30Z",
-        "network": "NFL Net",
+        "id": "401873160",
+        "kickoff": "2027-01-02T21:30Z",
+        "network": "NBC",
         "away": {
-          "abbr": "CIN",
-          "name": "Bengals",
-          "color": "#FB4F14",
-          "rec": "9-5"
+          "abbr": "WSH",
+          "name": "Commanders",
+          "color": "#5A1414",
+          "rec": "6-7-1"
         },
         "home": {
-          "abbr": "IND",
-          "name": "Colts",
-          "color": "#002C5F",
-          "rec": "4-10"
+          "abbr": "JAX",
+          "name": "Jaguars",
+          "color": "#006778",
+          "rec": "10-4"
         },
-        "score": 37,
+        "score": 43,
         "tier": "other",
-        "reasons": [
-          "Should be close"
-        ]
+        "reasons": []
       }
     ]
   },
@@ -860,22 +865,14 @@
               "city": "Cincinnati",
               "name": "Bengals",
               "color": "#FB4F14",
-              "w": 9,
+              "w": 10,
               "l": 5,
               "t": 0,
-              "pf": 377,
-              "pa": 316,
+              "pf": 418,
+              "pa": 339,
               "rank": 10,
-              "heat": "Cool",
+              "heat": "Warm",
               "last3": [
-                {
-                  "week": 13,
-                  "result": "L",
-                  "for": 10,
-                  "against": 27,
-                  "opp": "CLE",
-                  "home": false
-                },
                 {
                   "week": 14,
                   "result": "W",
@@ -891,19 +888,27 @@
                   "against": 45,
                   "opp": "CAR",
                   "home": false
+                },
+                {
+                  "week": 16,
+                  "result": "W",
+                  "for": 41,
+                  "against": 23,
+                  "opp": "IND",
+                  "home": false
                 }
               ],
-              "story": "The Bengals lead the AFC North at 9-5 but were beaten 45-20 at CAR on Sunday.",
+              "story": "The Bengals beat IND 41-23 to go 10-5 but lost Shemar Stewart (knee) and Dax Hill (concussion).",
               "player": {
-                "name": "Ja'Marr Chase",
-                "pos": "WR",
-                "line": "12 catches, 172 yds vs CLE in Wk 13"
+                "name": "Samaje Perine",
+                "pos": "RB",
+                "line": "137 yds and a TD on 20 carries vs IND"
               },
               "next": {
-                "opp": "IND",
-                "home": false,
-                "kickoff": "2026-12-26T21:30Z",
-                "network": "NFL Net"
+                "opp": "BAL",
+                "home": true,
+                "kickoff": "2027-01-01T01:15Z",
+                "network": "Prime Video"
               }
             },
             {
@@ -1168,17 +1173,13 @@
               "name": "Colts",
               "color": "#002C5F",
               "w": 4,
-              "l": 10,
+              "l": 11,
               "t": 0,
-              "pf": 282,
-              "pa": 351,
+              "pf": 305,
+              "pa": 392,
               "rank": 30,
-              "heat": "Steady",
+              "heat": "Cool",
               "last3": [
-                {
-                  "week": 13,
-                  "result": "BYE"
-                },
                 {
                   "week": 14,
                   "result": "W",
@@ -1194,19 +1195,27 @@
                   "against": 20,
                   "opp": "TEN",
                   "home": false
+                },
+                {
+                  "week": 16,
+                  "result": "L",
+                  "for": 23,
+                  "against": 41,
+                  "opp": "CIN",
+                  "home": true
                 }
               ],
-              "story": "The Colts are 4-10 and lost 20-14 at TEN, one week after a 27-0 win at PHI.",
+              "story": "The Colts are 4-11 and have lost two straight, the latest a 41-23 defeat to CIN.",
               "player": {
-                "name": "Jonathan Taylor",
-                "pos": "RB",
-                "line": "31 carries, 107 yds vs PHI in Week 14"
+                "name": "Tyler Warren",
+                "pos": "TE",
+                "line": "7 catches, 83 yds and a TD vs CIN"
               },
               "next": {
-                "opp": "CIN",
-                "home": true,
-                "kickoff": "2026-12-26T21:30Z",
-                "network": "NFL Net"
+                "opp": "CLE",
+                "home": false,
+                "kickoff": "2027-01-03T18:00Z",
+                "network": "Fox"
               }
             },
             {

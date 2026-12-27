@@ -49,16 +49,16 @@
       "seed": 16
     },
     "CIN": {
-      "w": 9,
+      "w": 10,
       "l": 5,
       "t": 0,
       "rank": 10,
-      "heat": "Cool",
+      "heat": "Warm",
       "place": 1,
       "division": "AFC North",
-      "streak": "L1",
-      "pct": 0.6428571428571429,
-      "seed": 5
+      "streak": "W1",
+      "pct": 0.6666666666666666,
+      "seed": 4
     },
     "PIT": {
       "w": 8,
@@ -122,14 +122,14 @@
     },
     "IND": {
       "w": 4,
-      "l": 10,
+      "l": 11,
       "t": 0,
       "rank": 30,
-      "heat": "Steady",
+      "heat": "Cool",
       "place": 3,
       "division": "AFC South",
-      "streak": "L1",
-      "pct": 0.2857142857142857,
+      "streak": "L2",
+      "pct": 0.26666666666666666,
       "seed": 13
     },
     "TEN": {
@@ -166,7 +166,7 @@
       "division": "AFC West",
       "streak": "L2",
       "pct": 0.6428571428571429,
-      "seed": 4
+      "seed": 5
     },
     "LV": {
       "w": 5,
@@ -722,6 +722,13 @@
       "kind": "heat",
       "weight": 3,
       "text": "The Broncos have cooled off."
+    },
+    {
+      "at": "2026-12-27T00:56:14.763Z",
+      "abbr": "CIN",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Bengals have warmed up after a rough stretch."
     }
   ],
   "recap": {

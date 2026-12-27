@@ -91,14 +91,14 @@
     }
   },
   "IND": {
-    "key": "401910183|401910189",
+    "key": "401910189|401910203",
     "result": {
       "abbr": "IND",
-      "story": "The Pacers are 13-17 but have a +32 point differential and are 7-3 in their last 10.",
+      "story": "The Pacers are 14-17 but have won 7 of their last 10 and sit at +36 in point differential.",
       "player": {
         "name": "Pascal Siakam",
         "pos": "F",
-        "line": "21.9 pts a game; 20 pts and 8 reb vs PHX"
+        "line": "20 pts, 5 reb and 8 ast in the win at UTAH"
       },
       "source": "claude"
     }
@@ -130,27 +130,27 @@
     }
   },
   "ATL": {
-    "key": "401910172|401910188",
+    "key": "401910188|401910202",
     "result": {
       "abbr": "ATL",
-      "story": "The Hawks are 18-11 and beat DET 129-102 on Dec 23, shooting a season-high 59.5% from the floor.",
+      "story": "The Hawks are 18-12 with a +77 point differential, but are 5-5 in the last 10 after losing 111-107 to CHA.",
       "player": {
-        "name": "Nickeil Alexander-Walker",
+        "name": "Dyson Daniels",
         "pos": "G",
-        "line": "20.8 pts a game; 19 pts vs DET"
+        "line": "22 pts and 14 reb vs CHA"
       },
       "source": "claude"
     }
   },
   "WSH": {
-    "key": "401910174|401910187",
+    "key": "401910187|401910196",
     "result": {
       "abbr": "WSH",
-      "story": "The Wizards are 11-20 with a -191 point differential and lost 125-112 to CLE without Anthony Davis.",
+      "story": "The Wizards are 12-20 with a -181 point differential, though they beat POR 123-113 on Dec 26.",
       "player": {
-        "name": "Anthony Davis",
+        "name": "AJ Dybantsa",
         "pos": "F",
-        "line": "24.3 pts, 11.3 reb a game; out vs CLE, back soreness"
+        "line": "25 pts vs POR; 17.4 pts and 7.1 reb per game"
       },
       "source": "claude"
     }
@@ -169,14 +169,14 @@
     }
   },
   "CHA": {
-    "key": "401910173|401910188",
+    "key": "401910188|401910197",
     "result": {
       "abbr": "CHA",
-      "story": "The Hornets are 11-18 with a -112 point differential, but they have won two straight, latest 129-114 at ORL.",
+      "story": "The Hornets are 12-18 with a -108 point differential, but have won three straight and seven of the last 10.",
       "player": {
-        "name": "Brandon Miller",
-        "pos": "F",
-        "line": "35 pts vs ORL; 19.5 pts a game on the season"
+        "name": "Naz Reid",
+        "pos": "C",
+        "line": "31 pts and 10 reb in the win at ATL"
       },
       "source": "claude"
     }
@@ -208,14 +208,14 @@
     }
   },
   "POR": {
-    "key": "401910175|401910187",
+    "key": "401910187|401910201",
     "result": {
       "abbr": "POR",
-      "story": "The Trail Blazers are 17-13 but just 3-7 in their last 10, after a 107-104 OT loss at BOS.",
+      "story": "The Trail Blazers have lost 3 straight and are 3-7 in their last 10, most recently 123-113 at WSH.",
       "player": {
-        "name": "Deni Avdija",
-        "pos": "F",
-        "line": "27 pts, 12 reb and 9 ast vs BOS"
+        "name": "Ja Morant",
+        "pos": "G",
+        "line": "35 pts, 8 reb and 9 ast vs WSH"
       },
       "source": "claude"
     }
@@ -247,14 +247,14 @@
     }
   },
   "UTAH": {
-    "key": "401910178|401910189",
+    "key": "401910189|401910200",
     "result": {
       "abbr": "UTAH",
-      "story": "The Jazz are 8-23 but snapped a five-game losing streak with a 127-114 win at NY.",
+      "story": "The Jazz are 8-24 with a -5.9 per-game margin and lost 118-114 to IND on Dec 26.",
       "player": {
         "name": "Keyonte George",
         "pos": "G",
-        "line": "17 pts, 6 reb and 17 ast vs NY"
+        "line": "20.2 pts and 7.1 ast per game; 8 ast vs IND"
       },
       "source": "claude"
     }

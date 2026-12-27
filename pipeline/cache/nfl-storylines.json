@@ -65,14 +65,14 @@
     }
   },
   "CIN": {
-    "key": "401873129|401873145",
+    "key": "401873145|401873156",
     "result": {
       "abbr": "CIN",
-      "story": "The Bengals lead the AFC North at 9-5 but were beaten 45-20 at CAR on Sunday.",
+      "story": "The Bengals beat IND 41-23 to go 10-5 but lost Shemar Stewart (knee) and Dax Hill (concussion).",
       "player": {
-        "name": "Ja'Marr Chase",
-        "pos": "WR",
-        "line": "12 catches, 172 yds vs CLE in Wk 13"
+        "name": "Samaje Perine",
+        "pos": "RB",
+        "line": "137 yds and a TD on 20 carries vs IND"
       },
       "source": "claude"
     }
@@ -130,14 +130,14 @@
     }
   },
   "IND": {
-    "key": "401873131|401873145",
+    "key": "401873145|401873162",
     "result": {
       "abbr": "IND",
-      "story": "The Colts are 4-10 and lost 20-14 at TEN, one week after a 27-0 win at PHI.",
+      "story": "The Colts are 4-11 and have lost two straight, the latest a 41-23 defeat to CIN.",
       "player": {
-        "name": "Jonathan Taylor",
-        "pos": "RB",
-        "line": "31 carries, 107 yds vs PHI in Week 14"
+        "name": "Tyler Warren",
+        "pos": "TE",
+        "line": "7 catches, 83 yds and a TD vs CIN"
       },
       "source": "claude"
     }
