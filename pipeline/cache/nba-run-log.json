@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-27T13:25:46.073Z",
+  "at": "2026-12-27T18:28:53.713Z",
   "model": "claude-sonnet-5-5",
   "claudeStories": 30,
   "recap": "claude",
-  "newChanges": 1,
+  "newChanges": 0,
   "polymarket": [
-    "MEM@LAL: 45-56 via slug (0h)",
+    "MEM@LAL: 46-55 via slug (0h)",
     "MIN@DEN: 42-59 via slug (0h)",
     "OKC@HOU: no market"
   ],
