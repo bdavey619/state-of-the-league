@@ -104,14 +104,14 @@
     }
   },
   "JAX": {
-    "key": "401873132|401873154",
+    "key": "401873154|401873160",
     "result": {
       "abbr": "JAX",
-      "story": "The Jaguars are 10-4 and clinched the AFC South for a second straight year after beating HOU 16-10.",
+      "story": "The Jaguars are 11-4 and beat DAL 30-24 in Trevor Lawrence's return, their third straight win.",
       "player": {
-        "name": "Bhayshul Tuten",
-        "pos": "RB",
-        "line": "21 carries, 70 yds and a TD vs HOU"
+        "name": "Trevor Lawrence",
+        "pos": "QB",
+        "line": "Threw 2 TDs in return from concussion protocol"
       },
       "source": "claude"
     }
@@ -221,14 +221,14 @@
     }
   },
   "DAL": {
-    "key": "401873136|401873154",
+    "key": "401873154|401873165",
     "result": {
       "abbr": "DAL",
-      "story": "The Cowboys have clinched a losing record at 5-9 after three straight losses, the latest 30-23 at LAR.",
+      "story": "The Cowboys have lost four straight, and Jerry Jones says changes are coming in 2027.",
       "player": {
-        "name": "Dak Prescott",
-        "pos": "QB",
-        "line": "Led the team in passing in 9 games, 2312 yds"
+        "name": "George Pickens",
+        "pos": "WR",
+        "line": "10 catches, 93 yds and 2 TDs vs JAX"
       },
       "source": "claude"
     }

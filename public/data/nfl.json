@@ -10,10 +10,24 @@
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-12-28T01:21:34.731Z",
+  "updatedAt": "2026-12-28T13:25:07.931Z",
   "powerSource": "ESPN NFL Nation (Week 16, Dec 22)",
   "aiStorylines": true,
   "changes": [
+    {
+      "at": "2026-12-28T13:25:07.931Z",
+      "abbr": "JAX",
+      "kind": "heat",
+      "weight": 3,
+      "text": "The Jaguars are now running hot."
+    },
+    {
+      "at": "2026-12-28T13:25:07.931Z",
+      "abbr": "JAX",
+      "kind": "streak",
+      "weight": 2,
+      "text": "The Jaguars have won 3 straight."
+    },
     {
       "at": "2026-12-28T01:21:34.731Z",
       "abbr": "NE",
@@ -349,27 +363,6 @@
       "kind": "streak",
       "weight": 2,
       "text": "The Vikings have won 3 straight."
-    },
-    {
-      "at": "2026-12-07T02:40:07.858Z",
-      "abbr": "NE",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Patriots are now running hot."
-    },
-    {
-      "at": "2026-12-07T02:40:07.858Z",
-      "abbr": "CIN",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Bengals have cooled off."
-    },
-    {
-      "at": "2026-12-07T02:40:07.858Z",
-      "abbr": "CAR",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Panthers have cooled off."
     }
   ],
   "recap": {
@@ -432,10 +425,10 @@
             "away",
             "home"
           ],
-          "away": 0.37,
-          "home": 0.63,
-          "volume": 607,
-          "at": "2026-12-28T01:21:34.731Z"
+          "away": 0.375,
+          "home": 0.625,
+          "volume": 631,
+          "at": "2026-12-28T13:25:07.931Z"
         }
       },
       {
@@ -469,10 +462,10 @@
             "away",
             "home"
           ],
-          "away": 0.65,
-          "home": 0.35,
-          "volume": 4564,
-          "at": "2026-12-28T01:21:34.731Z"
+          "away": 0.625,
+          "home": 0.375,
+          "volume": 4583,
+          "at": "2026-12-28T13:25:07.931Z"
         }
       },
       {
@@ -505,11 +498,34 @@
             "away",
             "home"
           ],
-          "away": 0.275,
-          "home": 0.725,
-          "volume": 21753,
-          "at": "2026-12-28T01:21:34.731Z"
+          "away": 0.265,
+          "home": 0.735,
+          "volume": 157595,
+          "at": "2026-12-28T13:25:07.931Z"
         }
+      },
+      {
+        "id": "401873160",
+        "kickoff": "2027-01-02T21:30Z",
+        "network": "NBC",
+        "away": {
+          "abbr": "WSH",
+          "name": "Commanders",
+          "color": "#5A1414",
+          "rec": "7-7-1"
+        },
+        "home": {
+          "abbr": "JAX",
+          "name": "Jaguars",
+          "color": "#006778",
+          "rec": "11-4"
+        },
+        "score": 59,
+        "tier": "other",
+        "reasons": [
+          "Jaguars have won 3 straight",
+          "Both teams hot"
+        ]
       },
       {
         "id": "401873157",
@@ -570,9 +586,9 @@
           "abbr": "DAL",
           "name": "Cowboys",
           "color": "#003594",
-          "rec": "5-9"
+          "rec": "5-10"
         },
-        "score": 50,
+        "score": 51,
         "tier": "other",
         "reasons": [
           "Projected coin flip"
@@ -601,28 +617,6 @@
         ]
       },
       {
-        "id": "401873154",
-        "kickoff": "2026-12-28T01:20Z",
-        "network": "NBC",
-        "away": {
-          "abbr": "JAX",
-          "name": "Jaguars",
-          "color": "#006778",
-          "rec": "10-4"
-        },
-        "home": {
-          "abbr": "DAL",
-          "name": "Cowboys",
-          "color": "#003594",
-          "rec": "5-9"
-        },
-        "score": 46,
-        "tier": "other",
-        "reasons": [
-          "Should be close"
-        ]
-      },
-      {
         "id": "401873156",
         "kickoff": "2027-01-01T01:15Z",
         "network": "Prime Video",
@@ -643,24 +637,26 @@
         "reasons": []
       },
       {
-        "id": "401873160",
-        "kickoff": "2027-01-02T21:30Z",
-        "network": "NBC",
+        "id": "401873164",
+        "kickoff": "2027-01-03T18:00Z",
+        "network": "Fox",
         "away": {
-          "abbr": "WSH",
-          "name": "Commanders",
-          "color": "#5A1414",
-          "rec": "7-7-1"
+          "abbr": "NO",
+          "name": "Saints",
+          "color": "#D3BC8D",
+          "rec": "5-10"
         },
         "home": {
-          "abbr": "JAX",
-          "name": "Jaguars",
-          "color": "#006778",
-          "rec": "10-4"
+          "abbr": "ATL",
+          "name": "Falcons",
+          "color": "#A71930",
+          "rec": "4-11"
         },
-        "score": 46,
+        "score": 44,
         "tier": "other",
-        "reasons": []
+        "reasons": [
+          "Projected coin flip"
+        ]
       }
     ]
   },
@@ -1095,22 +1091,14 @@
               "city": "Jacksonville",
               "name": "Jaguars",
               "color": "#006778",
-              "w": 10,
+              "w": 11,
               "l": 4,
               "t": 0,
-              "pf": 376,
-              "pa": 233,
+              "pf": 406,
+              "pa": 257,
               "rank": 6,
-              "heat": "Warm",
+              "heat": "Hot",
               "last3": [
-                {
-                  "week": 13,
-                  "result": "L",
-                  "for": 9,
-                  "against": 27,
-                  "opp": "CHI",
-                  "home": false
-                },
                 {
                   "week": 14,
                   "result": "W",
@@ -1126,18 +1114,26 @@
                   "against": 10,
                   "opp": "HOU",
                   "home": false
+                },
+                {
+                  "week": 16,
+                  "result": "W",
+                  "for": 30,
+                  "against": 24,
+                  "opp": "DAL",
+                  "home": false
                 }
               ],
-              "story": "The Jaguars are 10-4 and clinched the AFC South for a second straight year after beating HOU 16-10.",
+              "story": "The Jaguars are 11-4 and beat DAL 30-24 in Trevor Lawrence's return, their third straight win.",
               "player": {
-                "name": "Bhayshul Tuten",
-                "pos": "RB",
-                "line": "21 carries, 70 yds and a TD vs HOU"
+                "name": "Trevor Lawrence",
+                "pos": "QB",
+                "line": "Threw 2 TDs in return from concussion protocol"
               },
               "next": {
-                "opp": "DAL",
-                "home": false,
-                "kickoff": "2026-12-28T01:20Z",
+                "opp": "WSH",
+                "home": true,
+                "kickoff": "2027-01-02T21:30Z",
                 "network": "NBC"
               }
             },
@@ -1622,21 +1618,13 @@
               "name": "Cowboys",
               "color": "#003594",
               "w": 5,
-              "l": 9,
+              "l": 10,
               "t": 0,
-              "pf": 408,
-              "pa": 417,
+              "pf": 432,
+              "pa": 447,
               "rank": 21,
-              "heat": "Cold",
+              "heat": "Cool",
               "last3": [
-                {
-                  "week": 13,
-                  "result": "L",
-                  "for": 10,
-                  "against": 36,
-                  "opp": "SEA",
-                  "home": false
-                },
                 {
                   "week": 14,
                   "result": "BYE"
@@ -1648,19 +1636,27 @@
                   "against": 30,
                   "opp": "LAR",
                   "home": false
+                },
+                {
+                  "week": 16,
+                  "result": "L",
+                  "for": 24,
+                  "against": 30,
+                  "opp": "JAX",
+                  "home": true
                 }
               ],
-              "story": "The Cowboys have clinched a losing record at 5-9 after three straight losses, the latest 30-23 at LAR.",
+              "story": "The Cowboys have lost four straight, and Jerry Jones says changes are coming in 2027.",
               "player": {
-                "name": "Dak Prescott",
-                "pos": "QB",
-                "line": "Led the team in passing in 9 games, 2312 yds"
+                "name": "George Pickens",
+                "pos": "WR",
+                "line": "10 catches, 93 yds and 2 TDs vs JAX"
               },
               "next": {
-                "opp": "JAX",
+                "opp": "NYG",
                 "home": true,
-                "kickoff": "2026-12-28T01:20Z",
-                "network": "NBC"
+                "kickoff": "2027-01-03T18:00Z",
+                "network": "Fox"
               }
             },
             {
