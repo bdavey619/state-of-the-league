@@ -195,14 +195,14 @@
     }
   },
   "OKC": {
-    "key": "401909100|401910195",
+    "key": "401910195|401910216",
     "result": {
       "abbr": "OKC",
-      "story": "The Thunder are 17-14 and have won 2 straight, most recently beating MIN 114-107 on the road.",
+      "story": "The Thunder have won three straight, the latest 119-102 at HOU, and are 18-14 and 8th in the West.",
       "player": {
         "name": "Shai Gilgeous-Alexander",
         "pos": "G",
-        "line": "38 pts and 7 ast vs MIN, 30.7 ppg on the season"
+        "line": "30.7 ppg; 38 pts and 7 ast vs MIN"
       },
       "source": "claude"
     }
@@ -325,14 +325,14 @@
     }
   },
   "HOU": {
-    "key": "401910179|401910195",
+    "key": "401910195|401910219",
     "result": {
       "abbr": "HOU",
-      "story": "The Rockets are 22-8 with a +9.2 point differential and beat PHI 124-97 in their latest game.",
+      "story": "The Rockets are 22-9 with a +259 point differential, but lost 119-102 vs OKC on Dec 27.",
       "player": {
         "name": "Alperen Sengun",
         "pos": "C",
-        "line": "22.5 pts, 8.9 reb, 7.4 ast per game; 27 pts vs PHI"
+        "line": "36 pts and 18 reb vs OKC in the loss"
       },
       "source": "claude"
     }

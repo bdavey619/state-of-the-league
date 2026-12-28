@@ -4,13 +4,13 @@
   "seasonLabel": "2026-27",
   "week": null,
   "badge": "2026-27",
-  "kicker": "2026-27 · through Sat, Dec 26",
-  "throughLabel": "through Sat, Dec 26",
+  "kicker": "2026-27 · through Sun, Dec 27",
+  "throughLabel": "through Sun, Dec 27",
   "formNote": "Hot/cold reads each team's last 10 games, weighting recent games more and factoring in margin.",
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-27T18:28:53.713Z",
+  "updatedAt": "2026-12-28T01:22:35.343Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -244,6 +244,43 @@
     "window": "next 48 hours",
     "games": [
       {
+        "id": "401910215",
+        "kickoff": "2026-12-30T01:00Z",
+        "network": "NBA League Pass",
+        "away": {
+          "abbr": "SA",
+          "name": "Spurs",
+          "color": "#8A8D8F",
+          "rec": "27-7"
+        },
+        "home": {
+          "abbr": "MEM",
+          "name": "Grizzlies",
+          "color": "#5D76A9",
+          "rec": "22-11"
+        },
+        "score": 82,
+        "tier": "must",
+        "reasons": [
+          "Top-8 vs top-8",
+          "Projected coin flip",
+          "West seeding battle"
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nba-sas-mem-2026-12-29",
+          "slug": "nba-sas-mem-2026-12-29",
+          "marketSlug": "nba-sas-mem-2026-12-29",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.57,
+          "home": 0.43,
+          "volume": 2548,
+          "at": "2026-12-28T01:22:35.343Z"
+        }
+      },
+      {
         "id": "401910206",
         "kickoff": "2026-12-28T02:00Z",
         "network": "NBA TV",
@@ -274,10 +311,10 @@
             "away",
             "home"
           ],
-          "away": 0.455,
-          "home": 0.545,
-          "volume": 37883,
-          "at": "2026-12-27T18:28:53.713Z"
+          "away": 0.465,
+          "home": 0.535,
+          "volume": 1094848,
+          "at": "2026-12-28T01:22:35.343Z"
         }
       },
       {
@@ -313,32 +350,9 @@
           ],
           "away": 0.415,
           "home": 0.585,
-          "volume": 1360,
-          "at": "2026-12-27T18:28:53.713Z"
+          "volume": 3850,
+          "at": "2026-12-28T01:22:35.343Z"
         }
-      },
-      {
-        "id": "401910195",
-        "kickoff": "2026-12-27T20:30Z",
-        "network": "NBA League Pass",
-        "away": {
-          "abbr": "OKC",
-          "name": "Thunder",
-          "color": "#007AC1",
-          "rec": "17-14"
-        },
-        "home": {
-          "abbr": "HOU",
-          "name": "Rockets",
-          "color": "#CE1141",
-          "rec": "22-8"
-        },
-        "score": 60,
-        "tier": "other",
-        "reasons": [
-          "Top-8 vs top-8",
-          "Gilgeous-Alexander vs Sengun"
-        ]
       },
       {
         "id": "401910203",
@@ -361,6 +375,30 @@
         "reasons": [
           "Should be close",
           "Siakam vs Jokic"
+        ]
+      },
+      {
+        "id": "401910214",
+        "kickoff": "2026-12-30T01:00Z",
+        "network": "NBC",
+        "away": {
+          "abbr": "MIA",
+          "name": "Heat",
+          "color": "#98002E",
+          "rec": "20-11"
+        },
+        "home": {
+          "abbr": "DAL",
+          "name": "Mavericks",
+          "color": "#00538C",
+          "rec": "19-11"
+        },
+        "score": 58,
+        "tier": "other",
+        "reasons": [
+          "Two winning teams",
+          "Should be close",
+          "Antetokounmpo vs Flagg"
         ]
       },
       {
@@ -410,6 +448,29 @@
         ]
       },
       {
+        "id": "401910212",
+        "kickoff": "2026-12-30T00:00Z",
+        "network": "NBA League Pass",
+        "away": {
+          "abbr": "ORL",
+          "name": "Magic",
+          "color": "#0077C0",
+          "rec": "16-14"
+        },
+        "home": {
+          "abbr": "CHA",
+          "name": "Hornets",
+          "color": "#00788C",
+          "rec": "12-18"
+        },
+        "score": 53,
+        "tier": "other",
+        "reasons": [
+          "Projected coin flip",
+          "Franz Wagner"
+        ]
+      },
+      {
         "id": "401910197",
         "kickoff": "2026-12-27T23:00Z",
         "network": "NBA League Pass",
@@ -453,51 +514,6 @@
         "reasons": [
           "Projected coin flip",
           "Devin Booker"
-        ]
-      },
-      {
-        "id": "401910201",
-        "kickoff": "2026-12-28T00:00Z",
-        "network": "NBA League Pass",
-        "away": {
-          "abbr": "POR",
-          "name": "Trail Blazers",
-          "color": "#E03A3E",
-          "rec": "17-14"
-        },
-        "home": {
-          "abbr": "DET",
-          "name": "Pistons",
-          "color": "#C8102E",
-          "rec": "18-13"
-        },
-        "score": 45,
-        "tier": "other",
-        "reasons": [
-          "Should be close",
-          "Deni Avdija"
-        ]
-      },
-      {
-        "id": "401910204",
-        "kickoff": "2026-12-28T01:30Z",
-        "network": "NBA League Pass",
-        "away": {
-          "abbr": "MIN",
-          "name": "Timberwolves",
-          "color": "#236192",
-          "rec": "21-11"
-        },
-        "home": {
-          "abbr": "GS",
-          "name": "Warriors",
-          "color": "#1D428A",
-          "rec": "15-16"
-        },
-        "score": 44,
-        "tier": "other",
-        "reasons": [
-          "Projected coin flip"
         ]
       }
     ]
@@ -625,12 +641,12 @@
       "name": "Alperen Sengun",
       "pos": "C",
       "team": "HOU",
-      "gp": 27,
-      "ppg": 22.5,
-      "rpg": 8.9,
-      "apg": 7.4,
-      "ts": 62.9,
-      "gs": 21.1,
+      "gp": 28,
+      "ppg": 23,
+      "rpg": 9.3,
+      "apg": 7.3,
+      "ts": 62.6,
+      "gs": 21.4,
       "trend": "flat"
     },
     {
@@ -1752,15 +1768,15 @@
               "city": "Oklahoma City",
               "name": "Thunder",
               "color": "#007AC1",
-              "w": 17,
+              "w": 18,
               "l": 14,
               "t": 0,
-              "pf": 3511,
-              "pa": 3432,
+              "pf": 3630,
+              "pa": 3534,
               "rank": 8,
               "heat": "Warm",
               "seed": 8,
-              "form": "6-4",
+              "form": "7-3",
               "trend": [
                 1,
                 2,
@@ -1792,18 +1808,19 @@
                 2,
                 1,
                 2,
-                3
+                3,
+                4
               ],
-              "story": "The Thunder are 17-14 and have won 2 straight, most recently beating MIN 114-107 on the road.",
+              "story": "The Thunder have won three straight, the latest 119-102 at HOU, and are 18-14 and 8th in the West.",
               "player": {
                 "name": "Shai Gilgeous-Alexander",
                 "pos": "G",
-                "line": "38 pts and 7 ast vs MIN, 30.7 ppg on the season"
+                "line": "30.7 ppg; 38 pts and 7 ast vs MIN"
               },
               "next": {
-                "opp": "HOU",
-                "home": false,
-                "kickoff": "2026-12-27T20:30Z",
+                "opp": "MIL",
+                "home": true,
+                "kickoff": "2026-12-30T01:00Z",
                 "network": "NBA League Pass"
               }
             },
@@ -2304,14 +2321,14 @@
               "name": "Rockets",
               "color": "#CE1141",
               "w": 22,
-              "l": 8,
+              "l": 9,
               "t": 0,
-              "pf": 3547,
-              "pa": 3271,
+              "pf": 3649,
+              "pa": 3390,
               "rank": 3,
               "heat": "Warm",
               "seed": 3,
-              "form": "7-3",
+              "form": "6-4",
               "trend": [
                 1,
                 2,
@@ -2342,19 +2359,20 @@
                 13,
                 14,
                 13,
-                14
+                14,
+                13
               ],
-              "story": "The Rockets are 22-8 with a +9.2 point differential and beat PHI 124-97 in their latest game.",
+              "story": "The Rockets are 22-9 with a +259 point differential, but lost 119-102 vs OKC on Dec 27.",
               "player": {
                 "name": "Alperen Sengun",
                 "pos": "C",
-                "line": "22.5 pts, 8.9 reb, 7.4 ast per game; 27 pts vs PHI"
+                "line": "36 pts and 18 reb vs OKC in the loss"
               },
               "next": {
-                "opp": "OKC",
-                "home": true,
-                "kickoff": "2026-12-27T20:30Z",
-                "network": "NBA League Pass"
+                "opp": "LAL",
+                "home": false,
+                "kickoff": "2026-12-30T03:30Z",
+                "network": "NBC"
               }
             },
             {

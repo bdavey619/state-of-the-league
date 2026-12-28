@@ -205,15 +205,15 @@
       "seed": 7
     },
     "OKC": {
-      "w": 17,
+      "w": 18,
       "l": 14,
       "t": 0,
       "rank": 8,
       "heat": "Warm",
       "place": 3,
       "division": "West Northwest",
-      "streak": "W2",
-      "pct": 0.5483870967741935,
+      "streak": "W3",
+      "pct": 0.5625,
       "seed": 8
     },
     "POR": {
@@ -314,14 +314,14 @@
     },
     "HOU": {
       "w": 22,
-      "l": 8,
+      "l": 9,
       "t": 0,
       "rank": 3,
       "heat": "Warm",
       "place": 2,
       "division": "West Southwest",
-      "streak": "W1",
-      "pct": 0.7333333333333333,
+      "streak": "L1",
+      "pct": 0.7096774193548387,
       "seed": 3
     },
     "MEM": {
