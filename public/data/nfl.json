@@ -10,7 +10,7 @@
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-12-28T23:23:00.680Z",
+  "updatedAt": "2026-12-29T03:46:23.366Z",
   "powerSource": "ESPN NFL Nation (Week 16, Dec 22)",
   "aiStorylines": true,
   "changes": [
@@ -427,8 +427,8 @@
           ],
           "away": 0.355,
           "home": 0.645,
-          "volume": 745,
-          "at": "2026-12-28T23:23:00.680Z"
+          "volume": 754,
+          "at": "2026-12-29T03:46:23.366Z"
         }
       },
       {
@@ -465,7 +465,7 @@
           "away": 0.625,
           "home": 0.375,
           "volume": 4662,
-          "at": "2026-12-28T23:23:00.680Z"
+          "at": "2026-12-29T03:46:23.366Z"
         }
       },
       {
@@ -498,10 +498,10 @@
             "away",
             "home"
           ],
-          "away": 0.265,
-          "home": 0.735,
-          "volume": 582560,
-          "at": "2026-12-28T23:23:00.680Z"
+          "away": 0.084,
+          "home": 0.917,
+          "volume": 6313542,
+          "at": "2026-12-29T03:46:23.366Z"
         }
       },
       {
@@ -617,6 +617,28 @@
         ]
       },
       {
+        "id": "401873171",
+        "kickoff": "2027-01-05T01:15Z",
+        "network": "ESPN",
+        "away": {
+          "abbr": "HOU",
+          "name": "Texans",
+          "color": "#03202F",
+          "rec": "6-9"
+        },
+        "home": {
+          "abbr": "GB",
+          "name": "Packers",
+          "color": "#203731",
+          "rec": "8-7"
+        },
+        "score": 49,
+        "tier": "other",
+        "reasons": [
+          "Projected coin flip"
+        ]
+      },
+      {
         "id": "401873156",
         "kickoff": "2027-01-01T01:15Z",
         "network": "Prime Video",
@@ -635,28 +657,6 @@
         "score": 46,
         "tier": "other",
         "reasons": []
-      },
-      {
-        "id": "401873164",
-        "kickoff": "2027-01-03T18:00Z",
-        "network": "Fox",
-        "away": {
-          "abbr": "NO",
-          "name": "Saints",
-          "color": "#D3BC8D",
-          "rec": "5-10"
-        },
-        "home": {
-          "abbr": "ATL",
-          "name": "Falcons",
-          "color": "#A71930",
-          "rec": "4-11"
-        },
-        "score": 44,
-        "tier": "other",
-        "reasons": [
-          "Projected coin flip"
-        ]
       }
     ]
   },

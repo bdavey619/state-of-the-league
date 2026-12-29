@@ -13,27 +13,27 @@
     }
   },
   "BOS": {
-    "key": "401909098|401910208",
+    "key": "401910208|401910222",
     "result": {
       "abbr": "BOS",
-      "story": "The Celtics are 10-0 in their last 10 and lead the NBA at +10.3 points per game.",
+      "story": "The Celtics have won 13 straight and are 25-8, with the NBA's best point differential at +10.4 per game.",
       "player": {
         "name": "Jayson Tatum",
         "pos": "F",
-        "line": "30 pts and 9 ast vs MIA, 27.3 pts per game"
+        "line": "27.1 pts per game; 22 pts and 7 ast vs CLE"
       },
       "source": "claude"
     }
   },
   "TOR": {
-    "key": "401910191|401910207",
+    "key": "401910207|401910221",
     "result": {
       "abbr": "TOR",
-      "story": "The Raptors are 12-19 and have lost 3 straight, most recently 94-84 at ORL.",
+      "story": "The Raptors are 13-19, but their -30 point differential is closer to even than the record suggests.",
       "player": {
         "name": "Scottie Barnes",
         "pos": "F",
-        "line": "28.1 pts per game across 20 games"
+        "line": "28.1 pts per game in 20 games"
       },
       "source": "claude"
     }
@@ -78,14 +78,14 @@
     }
   },
   "CLE": {
-    "key": "401910196|401910208",
+    "key": "401910208|401910228",
     "result": {
       "abbr": "CLE",
-      "story": "The Cavaliers are 15-17 but have won a season-high four straight, beating WSH 123-104 last time out.",
+      "story": "The Cavaliers are 15-18 after a season-high four-game win streak ended with a 134-120 loss at BOS.",
       "player": {
         "name": "Donovan Mitchell",
         "pos": "G",
-        "line": "34 pts, 4 reb and 5 ast vs WSH"
+        "line": "25.2 pts per game; 24 pts and 5 ast vs BOS"
       },
       "source": "claude"
     }
@@ -377,14 +377,14 @@
     }
   },
   "NO": {
-    "key": "401910190|401910207",
+    "key": "401910207|401910220",
     "result": {
       "abbr": "NO",
-      "story": "The Pelicans are 8-25 and have lost seven straight, the latest 113-110 at BKN.",
+      "story": "The Pelicans have lost 8 straight and are 8-26, most recently 108-95 at TOR.",
       "player": {
         "name": "Zion Williamson",
         "pos": "F",
-        "line": "29 pts at BKN; 22.7 pts per game this season"
+        "line": "22.3 pts per game; scored 12 vs TOR in the latest loss"
       },
       "source": "claude"
     }

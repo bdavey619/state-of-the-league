@@ -1,15 +1,15 @@
 {
   "snapshot": {
     "BOS": {
-      "w": 24,
+      "w": 25,
       "l": 8,
       "t": 0,
       "rank": 1,
       "heat": "Hot",
       "place": 1,
       "division": "East Atlantic",
-      "streak": "W12",
-      "pct": 0.75,
+      "streak": "W13",
+      "pct": 0.7575757575757576,
       "seed": 1
     },
     "PHI": {
@@ -37,15 +37,15 @@
       "seed": 7
     },
     "TOR": {
-      "w": 12,
+      "w": 13,
       "l": 19,
       "t": 0,
-      "rank": 23,
+      "rank": 22,
       "heat": "Cool",
       "place": 4,
       "division": "East Atlantic",
-      "streak": "L3",
-      "pct": 0.3870967741935484,
+      "streak": "W1",
+      "pct": 0.40625,
       "seed": 12
     },
     "BKN": {
@@ -74,14 +74,14 @@
     },
     "CLE": {
       "w": 15,
-      "l": 17,
+      "l": 18,
       "t": 0,
-      "rank": 18,
+      "rank": 19,
       "heat": "Steady",
       "place": 2,
       "division": "East Central",
-      "streak": "W4",
-      "pct": 0.46875,
+      "streak": "L1",
+      "pct": 0.45454545454545453,
       "seed": 8
     },
     "IND": {
@@ -100,7 +100,7 @@
       "w": 13,
       "l": 18,
       "t": 0,
-      "rank": 22,
+      "rank": 23,
       "heat": "Steady",
       "place": 4,
       "division": "East Central",
@@ -256,7 +256,7 @@
       "w": 16,
       "l": 16,
       "t": 0,
-      "rank": 19,
+      "rank": 18,
       "heat": "Steady",
       "place": 2,
       "division": "West Pacific",
@@ -350,14 +350,14 @@
     },
     "NO": {
       "w": 8,
-      "l": 25,
+      "l": 26,
       "t": 0,
       "rank": 27,
       "heat": "Cold",
       "place": 5,
       "division": "West Southwest",
-      "streak": "L7",
-      "pct": 0.24242424242424243,
+      "streak": "L8",
+      "pct": 0.23529411764705882,
       "seed": 13
     }
   },
@@ -565,6 +565,13 @@
       "kind": "streak",
       "weight": 2,
       "text": "The Spurs have won 5 straight."
+    },
+    {
+      "at": "2026-12-29T03:46:25.373Z",
+      "abbr": "BOS",
+      "kind": "streak",
+      "weight": 2,
+      "text": "The Celtics have won 13 straight."
     }
   ],
   "recap": {
