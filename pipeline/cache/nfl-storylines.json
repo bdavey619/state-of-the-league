@@ -208,14 +208,14 @@
     }
   },
   "NYG": {
-    "key": "401873130|401873155",
+    "key": "401873155|401873165",
     "result": {
       "abbr": "NYG",
-      "story": "The Giants lead the NFC East at 8-5-1 despite a -14 point differential, after beating CLE 21-13.",
+      "story": "The Giants are 8-6-1 and lead the NFC East despite a -21 point differential.",
       "player": {
         "name": "Cam Skattebo",
         "pos": "RB",
-        "line": "117 yds and a TD on 18 carries vs CLE"
+        "line": "117 yds and a TD vs CLE in Wk 15"
       },
       "source": "claude"
     }
@@ -286,14 +286,14 @@
     }
   },
   "DET": {
-    "key": "401873138|401873155",
+    "key": "401873155|401873169",
     "result": {
       "abbr": "DET",
-      "story": "The Lions are 11-3 and have won three straight, the latest a 27-24 win at MIN.",
+      "story": "The Lions have won four straight to reach 12-3 and visit first-place CHI next.",
       "player": {
         "name": "Jahmyr Gibbs",
         "pos": "RB",
-        "line": "133 rushing yds and 2 TD at MIN"
+        "line": "94 yds and a TD vs NYG in Wk 16"
       },
       "source": "claude"
     }

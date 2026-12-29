@@ -2,16 +2,16 @@
   "league": "NFL",
   "season": 2026,
   "seasonLabel": "2026",
-  "week": 16,
-  "badge": "WK 16",
-  "kicker": "Week 16 · through Sun, Dec 27",
-  "throughLabel": "through Sun, Dec 27",
+  "week": 17,
+  "badge": "WK 17",
+  "kicker": "Week 17 · through Mon, Dec 28",
+  "throughLabel": "through Mon, Dec 28",
   "formNote": "Hot/cold reads each team's last three weeks, weighting the latest game most and factoring in margin.",
   "features": {
     "trends": false
   },
-  "updatedAt": "2026-12-29T03:46:23.366Z",
-  "powerSource": "ESPN NFL Nation (Week 16, Dec 22)",
+  "updatedAt": "2026-12-29T13:26:20.917Z",
+  "powerSource": "ESPN NFL Nation (Week 17, Dec 29)",
   "aiStorylines": true,
   "changes": [
     {
@@ -366,27 +366,27 @@
     }
   ],
   "recap": {
-    "label": "Week 15 recap",
-    "at": "2026-12-22T13:26:06.197Z",
+    "label": "Week 16 recap",
+    "at": "2026-12-29T13:26:20.917Z",
     "bullets": [
       {
-        "text": "The 49ers are 13-1 and have won 7 straight, but Mike Evans and Deebo Samuel were hurt in their latest win.",
+        "text": "The Bills are 13-2 and need one win or a Broncos loss for the AFC's No. 1 seed, while Denver has cooled off at 11-4.",
         "teams": [
-          "SF"
-        ]
-      },
-      {
-        "text": "The Texans are 5-9 despite a +28 point differential, while the Broncos are 11-3 with only a +38 point differential.",
-        "teams": [
-          "HOU",
+          "BUF",
           "DEN"
         ]
       },
       {
-        "text": "The Bears and Lions are both 11-3, but the Bears lost three defensive backs to injury while the Lions have won three straight.",
+        "text": "The Texans are 6-9 but carry a +32 point differential, a record that undersells how they have played.",
         "teams": [
-          "CHI",
-          "DET"
+          "HOU"
+        ]
+      },
+      {
+        "text": "The Lions have won four straight to reach 12-3 and visit the first-place Bears, also 12-3, next in the NFC North.",
+        "teams": [
+          "DET",
+          "CHI"
         ]
       }
     ]
@@ -402,7 +402,7 @@
           "abbr": "DET",
           "name": "Lions",
           "color": "#0076B6",
-          "rec": "11-3"
+          "rec": "12-3"
         },
         "home": {
           "abbr": "CHI",
@@ -425,10 +425,10 @@
             "away",
             "home"
           ],
-          "away": 0.355,
-          "home": 0.645,
-          "volume": 754,
-          "at": "2026-12-29T03:46:23.366Z"
+          "away": 0.35,
+          "home": 0.65,
+          "volume": 967,
+          "at": "2026-12-29T13:26:20.917Z"
         }
       },
       {
@@ -447,7 +447,7 @@
           "color": "#0085CA",
           "rec": "9-6"
         },
-        "score": 75,
+        "score": 77,
         "tier": "worth",
         "reasons": [
           "Two winning teams",
@@ -464,44 +464,8 @@
           ],
           "away": 0.625,
           "home": 0.375,
-          "volume": 4662,
-          "at": "2026-12-29T03:46:23.366Z"
-        }
-      },
-      {
-        "id": "401873155",
-        "kickoff": "2026-12-29T01:15Z",
-        "network": "ESPN",
-        "away": {
-          "abbr": "NYG",
-          "name": "Giants",
-          "color": "#0B2265",
-          "rec": "8-5-1"
-        },
-        "home": {
-          "abbr": "DET",
-          "name": "Lions",
-          "color": "#0076B6",
-          "rec": "11-3"
-        },
-        "score": 65,
-        "tier": "worth",
-        "reasons": [
-          "Two winning teams",
-          "Lions have won 3 straight"
-        ],
-        "polymarket": {
-          "url": "https://polymarket.com/event/nfl-nyg-det-2026-12-29",
-          "slug": "nfl-nyg-det-2026-12-29",
-          "marketSlug": "nfl-nyg-det-2026-12-29",
-          "sides": [
-            "away",
-            "home"
-          ],
-          "away": 0.084,
-          "home": 0.917,
-          "volume": 6313542,
-          "at": "2026-12-29T03:46:23.366Z"
+          "volume": 4773,
+          "at": "2026-12-29T13:26:20.917Z"
         }
       },
       {
@@ -520,12 +484,25 @@
           "color": "#006778",
           "rec": "11-4"
         },
-        "score": 59,
+        "score": 60,
         "tier": "other",
         "reasons": [
           "Jaguars have won 3 straight",
           "Both teams hot"
-        ]
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nfl-was-jax-2027-01-03",
+          "slug": "nfl-was-jax-2027-01-03",
+          "marketSlug": "nfl-was-jax-2027-01-03",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.265,
+          "home": 0.735,
+          "volume": 7883,
+          "at": "2026-12-29T13:26:20.917Z"
+        }
       },
       {
         "id": "401873157",
@@ -566,7 +543,7 @@
           "color": "#125740",
           "rec": "6-9"
         },
-        "score": 55,
+        "score": 54,
         "tier": "other",
         "reasons": [
           "Projected coin flip"
@@ -580,7 +557,7 @@
           "abbr": "NYG",
           "name": "Giants",
           "color": "#0B2265",
-          "rec": "8-5-1"
+          "rec": "8-6-1"
         },
         "home": {
           "abbr": "DAL",
@@ -588,7 +565,7 @@
           "color": "#003594",
           "rec": "5-10"
         },
-        "score": 51,
+        "score": 50,
         "tier": "other",
         "reasons": [
           "Projected coin flip"
@@ -610,7 +587,7 @@
           "color": "#D50A0A",
           "rec": "6-9"
         },
-        "score": 50,
+        "score": 49,
         "tier": "other",
         "reasons": [
           "Projected coin flip"
@@ -632,7 +609,7 @@
           "color": "#203731",
           "rec": "8-7"
         },
-        "score": 49,
+        "score": 48,
         "tier": "other",
         "reasons": [
           "Projected coin flip"
@@ -654,9 +631,31 @@
           "color": "#FB4F14",
           "rec": "10-5"
         },
-        "score": 46,
+        "score": 47,
         "tier": "other",
         "reasons": []
+      },
+      {
+        "id": "401873164",
+        "kickoff": "2027-01-03T18:00Z",
+        "network": "Fox",
+        "away": {
+          "abbr": "NO",
+          "name": "Saints",
+          "color": "#D3BC8D",
+          "rec": "5-10"
+        },
+        "home": {
+          "abbr": "ATL",
+          "name": "Falcons",
+          "color": "#A71930",
+          "rec": "4-11"
+        },
+        "score": 44,
+        "tier": "other",
+        "reasons": [
+          "Projected coin flip"
+        ]
       }
     ]
   },
@@ -780,7 +779,7 @@
               "t": 0,
               "pf": 335,
               "pa": 328,
-              "rank": 20,
+              "rank": 19,
               "heat": "Hot",
               "last3": [
                 {
@@ -887,7 +886,7 @@
               "t": 0,
               "pf": 418,
               "pa": 339,
-              "rank": 10,
+              "rank": 9,
               "heat": "Warm",
               "last3": [
                 {
@@ -938,7 +937,7 @@
               "t": 1,
               "pf": 282,
               "pa": 272,
-              "rank": 17,
+              "rank": 18,
               "heat": "Cold",
               "last3": [
                 {
@@ -1040,7 +1039,7 @@
               "t": 1,
               "pf": 333,
               "pa": 386,
-              "rank": 25,
+              "rank": 24,
               "heat": "Steady",
               "last3": [
                 {
@@ -1096,7 +1095,7 @@
               "t": 0,
               "pf": 406,
               "pa": 257,
-              "rank": 6,
+              "rank": 7,
               "heat": "Hot",
               "last3": [
                 {
@@ -1147,7 +1146,7 @@
               "t": 0,
               "pf": 341,
               "pa": 309,
-              "rank": 19,
+              "rank": 20,
               "heat": "Steady",
               "last3": [
                 {
@@ -1249,7 +1248,7 @@
               "t": 0,
               "pf": 298,
               "pa": 408,
-              "rank": 29,
+              "rank": 28,
               "heat": "Cool",
               "last3": [
                 {
@@ -1356,7 +1355,7 @@
               "t": 0,
               "pf": 358,
               "pa": 248,
-              "rank": 8,
+              "rank": 6,
               "heat": "Steady",
               "last3": [
                 {
@@ -1516,21 +1515,13 @@
               "name": "Giants",
               "color": "#0B2265",
               "w": 8,
-              "l": 5,
+              "l": 6,
               "t": 1,
-              "pf": 314,
-              "pa": 328,
+              "pf": 324,
+              "pa": 345,
               "rank": 14,
               "heat": "Cool",
               "last3": [
-                {
-                  "week": 13,
-                  "result": "L",
-                  "for": 23,
-                  "against": 33,
-                  "opp": "SF",
-                  "home": true
-                },
                 {
                   "week": 14,
                   "result": "L",
@@ -1546,19 +1537,27 @@
                   "against": 13,
                   "opp": "CLE",
                   "home": true
+                },
+                {
+                  "week": 16,
+                  "result": "L",
+                  "for": 10,
+                  "against": 17,
+                  "opp": "DET",
+                  "home": false
                 }
               ],
-              "story": "The Giants lead the NFC East at 8-5-1 despite a -14 point differential, after beating CLE 21-13.",
+              "story": "The Giants are 8-6-1 and lead the NFC East despite a -21 point differential.",
               "player": {
                 "name": "Cam Skattebo",
                 "pos": "RB",
-                "line": "117 yds and a TD on 18 carries vs CLE"
+                "line": "117 yds and a TD vs CLE in Wk 15"
               },
               "next": {
-                "opp": "DET",
+                "opp": "DAL",
                 "home": false,
-                "kickoff": "2026-12-29T01:15Z",
-                "network": "ESPN"
+                "kickoff": "2027-01-03T18:00Z",
+                "network": "Fox"
               }
             },
             {
@@ -1571,7 +1570,7 @@
               "t": 1,
               "pf": 325,
               "pa": 338,
-              "rank": 18,
+              "rank": 17,
               "heat": "Warm",
               "last3": [
                 {
@@ -1669,7 +1668,7 @@
               "t": 0,
               "pf": 274,
               "pa": 383,
-              "rank": 26,
+              "rank": 27,
               "heat": "Cold",
               "last3": [
                 {
@@ -1771,22 +1770,14 @@
               "city": "Detroit",
               "name": "Lions",
               "color": "#0076B6",
-              "w": 11,
+              "w": 12,
               "l": 3,
               "t": 0,
-              "pf": 401,
-              "pa": 319,
+              "pf": 418,
+              "pa": 329,
               "rank": 4,
               "heat": "Hot",
               "last3": [
-                {
-                  "week": 13,
-                  "result": "W",
-                  "for": 20,
-                  "against": 12,
-                  "opp": "ATL",
-                  "home": false
-                },
                 {
                   "week": 14,
                   "result": "W",
@@ -1802,19 +1793,27 @@
                   "against": 24,
                   "opp": "MIN",
                   "home": false
+                },
+                {
+                  "week": 16,
+                  "result": "W",
+                  "for": 17,
+                  "against": 10,
+                  "opp": "NYG",
+                  "home": true
                 }
               ],
-              "story": "The Lions are 11-3 and have won three straight, the latest a 27-24 win at MIN.",
+              "story": "The Lions have won four straight to reach 12-3 and visit first-place CHI next.",
               "player": {
                 "name": "Jahmyr Gibbs",
                 "pos": "RB",
-                "line": "133 rushing yds and 2 TD at MIN"
+                "line": "94 yds and a TD vs NYG in Wk 16"
               },
               "next": {
-                "opp": "NYG",
-                "home": true,
-                "kickoff": "2026-12-29T01:15Z",
-                "network": "ESPN"
+                "opp": "CHI",
+                "home": false,
+                "kickoff": "2027-01-03T21:25Z",
+                "network": "Fox"
               }
             },
             {
@@ -1827,7 +1826,7 @@
               "t": 0,
               "pf": 288,
               "pa": 245,
-              "rank": 7,
+              "rank": 10,
               "heat": "Cool",
               "last3": [
                 {
@@ -1934,7 +1933,7 @@
               "t": 0,
               "pf": 422,
               "pa": 380,
-              "rank": 12,
+              "rank": 11,
               "heat": "Hot",
               "last3": [
                 {
@@ -2036,7 +2035,7 @@
               "t": 0,
               "pf": 352,
               "pa": 397,
-              "rank": 27,
+              "rank": 25,
               "heat": "Warm",
               "last3": [
                 {
@@ -2087,7 +2086,7 @@
               "t": 0,
               "pf": 271,
               "pa": 380,
-              "rank": 24,
+              "rank": 26,
               "heat": "Cool",
               "last3": [
                 {
@@ -2194,7 +2193,7 @@
               "t": 0,
               "pf": 359,
               "pa": 245,
-              "rank": 9,
+              "rank": 8,
               "heat": "Hot",
               "last3": [
                 {
@@ -2245,7 +2244,7 @@
               "t": 0,
               "pf": 339,
               "pa": 287,
-              "rank": 11,
+              "rank": 12,
               "heat": "Cool",
               "last3": [
                 {
@@ -2296,7 +2295,7 @@
               "t": 0,
               "pf": 277,
               "pa": 464,
-              "rank": 28,
+              "rank": 29,
               "heat": "Cold",
               "last3": [
                 {

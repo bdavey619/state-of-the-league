@@ -64,7 +64,7 @@
       "w": 19,
       "l": 13,
       "t": 0,
-      "rank": 10,
+      "rank": 9,
       "heat": "Steady",
       "place": 1,
       "division": "East Central",
@@ -181,34 +181,34 @@
       "seed": 14
     },
     "MIN": {
-      "w": 21,
+      "w": 22,
       "l": 12,
       "t": 0,
       "rank": 6,
-      "heat": "Cool",
+      "heat": "Steady",
       "place": 1,
       "division": "West Northwest",
-      "streak": "L2",
-      "pct": 0.6363636363636364,
+      "streak": "W1",
+      "pct": 0.6470588235294118,
       "seed": 5
     },
     "DEN": {
       "w": 18,
-      "l": 12,
+      "l": 13,
       "t": 0,
-      "rank": 8,
+      "rank": 10,
       "heat": "Warm",
       "place": 2,
       "division": "West Northwest",
-      "streak": "W4",
-      "pct": 0.6,
+      "streak": "L1",
+      "pct": 0.5806451612903226,
       "seed": 7
     },
     "OKC": {
       "w": 18,
       "l": 14,
       "t": 0,
-      "rank": 9,
+      "rank": 8,
       "heat": "Warm",
       "place": 3,
       "division": "West Northwest",
@@ -252,7 +252,7 @@
       "pct": 0.75,
       "seed": 2
     },
-    "GS": {
+    "PHX": {
       "w": 16,
       "l": 16,
       "t": 0,
@@ -264,16 +264,16 @@
       "pct": 0.5,
       "seed": 10
     },
-    "PHX": {
-      "w": 15,
-      "l": 16,
+    "GS": {
+      "w": 16,
+      "l": 17,
       "t": 0,
       "rank": 21,
-      "heat": "Steady",
+      "heat": "Cool",
       "place": 3,
       "division": "West Pacific",
-      "streak": "L2",
-      "pct": 0.4838709677419355,
+      "streak": "L1",
+      "pct": 0.48484848484848486,
       "seed": 11
     },
     "LAC": {
@@ -363,13 +363,6 @@
   },
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "events": [
-    {
-      "at": "2026-12-08T07:09:55.948Z",
-      "abbr": "CHA",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Hornets have gone cold."
-    },
     {
       "at": "2026-12-09T05:55:35.364Z",
       "abbr": "MIA",

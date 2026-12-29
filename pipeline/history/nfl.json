@@ -28,7 +28,7 @@
       "w": 6,
       "l": 9,
       "t": 0,
-      "rank": 20,
+      "rank": 19,
       "heat": "Hot",
       "place": 3,
       "division": "AFC East",
@@ -52,7 +52,7 @@
       "w": 10,
       "l": 5,
       "t": 0,
-      "rank": 10,
+      "rank": 9,
       "heat": "Warm",
       "place": 1,
       "division": "AFC North",
@@ -64,7 +64,7 @@
       "w": 8,
       "l": 6,
       "t": 1,
-      "rank": 17,
+      "rank": 18,
       "heat": "Cold",
       "place": 2,
       "division": "AFC North",
@@ -88,7 +88,7 @@
       "w": 5,
       "l": 9,
       "t": 1,
-      "rank": 25,
+      "rank": 24,
       "heat": "Steady",
       "place": 4,
       "division": "AFC North",
@@ -100,7 +100,7 @@
       "w": 11,
       "l": 4,
       "t": 0,
-      "rank": 6,
+      "rank": 7,
       "heat": "Hot",
       "place": 1,
       "division": "AFC South",
@@ -112,7 +112,7 @@
       "w": 6,
       "l": 9,
       "t": 0,
-      "rank": 19,
+      "rank": 20,
       "heat": "Steady",
       "place": 2,
       "division": "AFC South",
@@ -136,7 +136,7 @@
       "w": 3,
       "l": 12,
       "t": 0,
-      "rank": 29,
+      "rank": 28,
       "heat": "Cool",
       "place": 4,
       "division": "AFC South",
@@ -160,7 +160,7 @@
       "w": 10,
       "l": 5,
       "t": 0,
-      "rank": 8,
+      "rank": 6,
       "heat": "Steady",
       "place": 2,
       "division": "AFC West",
@@ -194,21 +194,21 @@
     },
     "NYG": {
       "w": 8,
-      "l": 5,
+      "l": 6,
       "t": 1,
       "rank": 14,
       "heat": "Cool",
       "place": 1,
       "division": "NFC East",
-      "streak": "W1",
-      "pct": 0.6071428571428571,
-      "seed": 6
+      "streak": "L1",
+      "pct": 0.5666666666666667,
+      "seed": 7
     },
     "WSH": {
       "w": 7,
       "l": 7,
       "t": 1,
-      "rank": 18,
+      "rank": 17,
       "heat": "Warm",
       "place": 2,
       "division": "NFC East",
@@ -232,7 +232,7 @@
       "w": 4,
       "l": 11,
       "t": 0,
-      "rank": 26,
+      "rank": 27,
       "heat": "Cold",
       "place": 4,
       "division": "NFC East",
@@ -253,22 +253,22 @@
       "seed": 2
     },
     "DET": {
-      "w": 11,
+      "w": 12,
       "l": 3,
       "t": 0,
       "rank": 4,
       "heat": "Hot",
       "place": 2,
       "division": "NFC North",
-      "streak": "W3",
-      "pct": 0.7857142857142857,
+      "streak": "W4",
+      "pct": 0.8,
       "seed": 3
     },
     "MIN": {
       "w": 10,
       "l": 5,
       "t": 0,
-      "rank": 7,
+      "rank": 10,
       "heat": "Cool",
       "place": 3,
       "division": "NFC North",
@@ -292,13 +292,13 @@
       "w": 9,
       "l": 6,
       "t": 0,
-      "rank": 12,
+      "rank": 11,
       "heat": "Hot",
       "place": 1,
       "division": "NFC South",
       "streak": "W3",
       "pct": 0.6,
-      "seed": 7
+      "seed": 6
     },
     "TB": {
       "w": 6,
@@ -316,7 +316,7 @@
       "w": 5,
       "l": 10,
       "t": 0,
-      "rank": 27,
+      "rank": 25,
       "heat": "Warm",
       "place": 3,
       "division": "NFC South",
@@ -328,7 +328,7 @@
       "w": 4,
       "l": 11,
       "t": 0,
-      "rank": 24,
+      "rank": 26,
       "heat": "Cool",
       "place": 4,
       "division": "NFC South",
@@ -352,7 +352,7 @@
       "w": 10,
       "l": 5,
       "t": 0,
-      "rank": 9,
+      "rank": 8,
       "heat": "Hot",
       "place": 2,
       "division": "NFC West",
@@ -364,7 +364,7 @@
       "w": 8,
       "l": 7,
       "t": 0,
-      "rank": 11,
+      "rank": 12,
       "heat": "Cool",
       "place": 3,
       "division": "NFC West",
@@ -376,7 +376,7 @@
       "w": 4,
       "l": 11,
       "t": 0,
-      "rank": 28,
+      "rank": 29,
       "heat": "Cold",
       "place": 4,
       "division": "NFC West",
@@ -385,7 +385,7 @@
       "seed": 16
     }
   },
-  "powerSource": "ESPN NFL Nation (Week 16, Dec 22)",
+  "powerSource": "ESPN NFL Nation (Week 17, Dec 29)",
   "events": [
     {
       "at": "2026-12-11T06:36:23.839Z",
@@ -739,28 +739,28 @@
     }
   ],
   "recap": {
-    "key": "wk-15",
-    "label": "Week 15 recap",
-    "at": "2026-12-22T13:26:06.197Z",
+    "key": "wk-16",
+    "label": "Week 16 recap",
+    "at": "2026-12-29T13:26:20.917Z",
     "bullets": [
       {
-        "text": "The 49ers are 13-1 and have won 7 straight, but Mike Evans and Deebo Samuel were hurt in their latest win.",
+        "text": "The Bills are 13-2 and need one win or a Broncos loss for the AFC's No. 1 seed, while Denver has cooled off at 11-4.",
         "teams": [
-          "SF"
-        ]
-      },
-      {
-        "text": "The Texans are 5-9 despite a +28 point differential, while the Broncos are 11-3 with only a +38 point differential.",
-        "teams": [
-          "HOU",
+          "BUF",
           "DEN"
         ]
       },
       {
-        "text": "The Bears and Lions are both 11-3, but the Bears lost three defensive backs to injury while the Lions have won three straight.",
+        "text": "The Texans are 6-9 but carry a +32 point differential, a record that undersells how they have played.",
         "teams": [
-          "CHI",
-          "DET"
+          "HOU"
+        ]
+      },
+      {
+        "text": "The Lions have won four straight to reach 12-3 and visit the first-place Bears, also 12-3, next in the NFC North.",
+        "teams": [
+          "DET",
+          "CHI"
         ]
       }
     ],

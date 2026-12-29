@@ -221,27 +221,27 @@
     }
   },
   "MIN": {
-    "key": "401910204|401910210",
+    "key": "401910210|401910230",
     "result": {
       "abbr": "MIN",
-      "story": "The Timberwolves are 21-12 with a +212 margin, but lost 105-104 at GS and are 4-6 in their last 10.",
+      "story": "The Timberwolves are 22-12 with a +224 point differential but have gone 4-6 over their last 10.",
       "player": {
-        "name": "Anthony Edwards",
-        "pos": "G",
-        "line": "47 pts vs CLE; 33.3 ppg but only 4 games played"
+        "name": "Jaden McDaniels",
+        "pos": "F",
+        "line": "Scored 25 in the win over DEN; 17.6 ppg this year"
       },
       "source": "claude"
     }
   },
   "DEN": {
-    "key": "401910203|401910210",
+    "key": "401910210|401910230",
     "result": {
       "abbr": "DEN",
-      "story": "The Nuggets have won 4 straight, the latest 125-102 over IND, and sit 18-12 with a +66 point margin.",
+      "story": "The Nuggets are 18-13, 6-4 in their last 10, and granted DeMar DeRozan his release.",
       "player": {
-        "name": "Jamal Murray",
-        "pos": "G",
-        "line": "38 pts vs IND after 39 vs LAL; 26.6 per game"
+        "name": "Nikola Jokic",
+        "pos": "C",
+        "line": "32 pts and 7 reb vs MIN; averages 23.5 pts"
       },
       "source": "claude"
     }
@@ -273,27 +273,27 @@
     }
   },
   "GS": {
-    "key": "401910204|401910209",
+    "key": "401910209|401910225",
     "result": {
       "abbr": "GS",
-      "story": "The Warriors are 16-16 and Curry will get an MRI on a hyperextended right knee, out at least at PHX.",
+      "story": "The Warriors are 3-7 in their last 10 and Curry is day-to-day with a right knee bone bruise.",
       "player": {
-        "name": "Yaxel Lendeborg",
-        "pos": "F",
-        "line": "28 pts and 11 reb vs MIN in the latest game"
+        "name": "Stephen Curry",
+        "pos": "G",
+        "line": "28.4 ppg in 19 games; day-to-day with a knee bruise"
       },
       "source": "claude"
     }
   },
   "PHX": {
-    "key": "401910193|401910209",
+    "key": "401910209|401910223",
     "result": {
       "abbr": "PHX",
-      "story": "The Suns are 15-16 and have lost two straight, most recently 117-109 at DAL.",
+      "story": "The Suns are 16-16 despite a -52 point differential and beat GS 110-107 last time out.",
       "player": {
         "name": "Devin Booker",
         "pos": "G",
-        "line": "31 pts vs DAL; 26.6 pts per game this season"
+        "line": "32 pts vs GS; averaging 26.8 on the season"
       },
       "source": "claude"
     }

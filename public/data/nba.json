@@ -10,7 +10,7 @@
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-29T03:46:25.373Z",
+  "updatedAt": "2026-12-29T13:26:52.938Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -216,13 +216,6 @@
       "kind": "heat",
       "weight": 3,
       "text": "The Spurs are now running hot."
-    },
-    {
-      "at": "2026-12-08T07:09:55.948Z",
-      "abbr": "CHA",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Hornets have gone cold."
     }
   ],
   "recap": {
@@ -258,43 +251,6 @@
     "window": "next 48 hours",
     "games": [
       {
-        "id": "401910210",
-        "kickoff": "2026-12-29T03:30Z",
-        "network": "NBC",
-        "away": {
-          "abbr": "MIN",
-          "name": "Timberwolves",
-          "color": "#236192",
-          "rec": "21-12"
-        },
-        "home": {
-          "abbr": "DEN",
-          "name": "Nuggets",
-          "color": "#0E2240",
-          "rec": "18-12"
-        },
-        "score": 86,
-        "tier": "must",
-        "reasons": [
-          "Top-8 vs top-8",
-          "Projected coin flip",
-          "West Northwest lead on the line"
-        ],
-        "polymarket": {
-          "url": "https://polymarket.com/event/nba-min-den-2026-12-28",
-          "slug": "nba-min-den-2026-12-28",
-          "marketSlug": "nba-min-den-2026-12-28",
-          "sides": [
-            "away",
-            "home"
-          ],
-          "away": 0.315,
-          "home": 0.685,
-          "volume": 2088205,
-          "at": "2026-12-29T03:46:25.373Z"
-        }
-      },
-      {
         "id": "401910219",
         "kickoff": "2026-12-30T03:30Z",
         "network": "NBC",
@@ -325,10 +281,10 @@
             "away",
             "home"
           ],
-          "away": 0.54,
-          "home": 0.46,
-          "volume": 7469,
-          "at": "2026-12-29T03:46:25.373Z"
+          "away": 0.565,
+          "home": 0.435,
+          "volume": 32411,
+          "at": "2026-12-29T13:26:52.938Z"
         }
       },
       {
@@ -364,8 +320,8 @@
           ],
           "away": 0.635,
           "home": 0.365,
-          "volume": 35382,
-          "at": "2026-12-29T03:46:25.373Z"
+          "volume": 71668,
+          "at": "2026-12-29T13:26:52.938Z"
         }
       },
       {
@@ -390,7 +346,20 @@
           "Projected coin flip",
           "Both teams hot",
           "Franz Wagner"
-        ]
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nba-orl-cha-2026-12-29",
+          "slug": "nba-orl-cha-2026-12-29",
+          "marketSlug": "nba-orl-cha-2026-12-29",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.475,
+          "home": 0.525,
+          "volume": 45040,
+          "at": "2026-12-29T13:26:52.938Z"
+        }
       },
       {
         "id": "401910214",
@@ -454,36 +423,13 @@
           "abbr": "GS",
           "name": "Warriors",
           "color": "#1D428A",
-          "rec": "16-16"
+          "rec": "16-17"
         },
-        "score": 56,
+        "score": 52,
         "tier": "other",
         "reasons": [
           "Should be close",
           "Alperen Sengun"
-        ]
-      },
-      {
-        "id": "401910209",
-        "kickoff": "2026-12-29T02:00Z",
-        "network": "NBA League Pass",
-        "away": {
-          "abbr": "GS",
-          "name": "Warriors",
-          "color": "#1D428A",
-          "rec": "16-16"
-        },
-        "home": {
-          "abbr": "PHX",
-          "name": "Suns",
-          "color": "#E56020",
-          "rec": "15-16"
-        },
-        "score": 47,
-        "tier": "other",
-        "reasons": [
-          "Projected coin flip",
-          "Devin Booker"
         ]
       },
       {
@@ -500,9 +446,9 @@
           "abbr": "PHX",
           "name": "Suns",
           "color": "#E56020",
-          "rec": "15-16"
+          "rec": "16-16"
         },
-        "score": 45,
+        "score": 47,
         "tier": "other",
         "reasons": [
           "Should be close",
@@ -531,6 +477,48 @@
           "Projected coin flip",
           "Karl-Anthony Towns"
         ]
+      },
+      {
+        "id": "401910221",
+        "kickoff": "2026-12-31T00:30Z",
+        "network": "NBA TV",
+        "away": {
+          "abbr": "WSH",
+          "name": "Wizards",
+          "color": "#002B5C",
+          "rec": "12-21"
+        },
+        "home": {
+          "abbr": "TOR",
+          "name": "Raptors",
+          "color": "#CE1141",
+          "rec": "13-19"
+        },
+        "score": 35,
+        "tier": "other",
+        "reasons": [
+          "Davis vs Barnes"
+        ]
+      },
+      {
+        "id": "401910211",
+        "kickoff": "2026-12-30T00:00Z",
+        "network": "NBA League Pass",
+        "away": {
+          "abbr": "CHI",
+          "name": "Bulls",
+          "color": "#CE1141",
+          "rec": "13-18"
+        },
+        "home": {
+          "abbr": "ATL",
+          "name": "Hawks",
+          "color": "#E03A3E",
+          "rec": "18-13"
+        },
+        "score": 34,
+        "tier": "other",
+        "reasons": []
       }
     ]
   },
@@ -592,12 +580,12 @@
       "name": "Nikola Jokic",
       "pos": "C",
       "team": "DEN",
-      "gp": 30,
-      "ppg": 23.3,
-      "rpg": 10,
-      "apg": 9.2,
-      "ts": 61.4,
-      "gs": 22.4,
+      "gp": 31,
+      "ppg": 23.5,
+      "rpg": 9.9,
+      "apg": 8.9,
+      "ts": 61.2,
+      "gs": 22.3,
       "trend": "flat"
     },
     {
@@ -631,12 +619,12 @@
       "name": "Jamal Murray",
       "pos": "G",
       "team": "DEN",
-      "gp": 29,
-      "ppg": 26.6,
+      "gp": 30,
+      "ppg": 26.3,
       "rpg": 4.4,
-      "apg": 5.5,
-      "ts": 65.1,
-      "gs": 21.6,
+      "apg": 5.6,
+      "ts": 64.2,
+      "gs": 21.4,
       "trend": "flat"
     },
     {
@@ -722,13 +710,13 @@
       "name": "Devin Booker",
       "pos": "G",
       "team": "PHX",
-      "gp": 31,
-      "ppg": 26.6,
-      "rpg": 3.1,
+      "gp": 32,
+      "ppg": 26.8,
+      "rpg": 3,
       "apg": 4.9,
-      "ts": 58.6,
-      "gs": 18.6,
-      "trend": "flat"
+      "ts": 59.1,
+      "gs": 18.7,
+      "trend": "up"
     }
   ],
   "conferences": [
@@ -1060,7 +1048,7 @@
               "t": 0,
               "pf": 3557,
               "pa": 3453,
-              "rank": 10,
+              "rank": 9,
               "heat": "Steady",
               "seed": 4,
               "form": "5-5",
@@ -1680,13 +1668,13 @@
               "city": "Minnesota",
               "name": "Timberwolves",
               "color": "#236192",
-              "w": 21,
+              "w": 22,
               "l": 12,
               "t": 0,
-              "pf": 3793,
-              "pa": 3581,
+              "pf": 3906,
+              "pa": 3682,
               "rank": 6,
-              "heat": "Cool",
+              "heat": "Steady",
               "seed": 5,
               "form": "4-6",
               "trend": [
@@ -1722,19 +1710,20 @@
                 10,
                 11,
                 10,
-                9
+                9,
+                10
               ],
-              "story": "The Timberwolves are 21-12 with a +212 margin, but lost 105-104 at GS and are 4-6 in their last 10.",
+              "story": "The Timberwolves are 22-12 with a +224 point differential but have gone 4-6 over their last 10.",
               "player": {
-                "name": "Anthony Edwards",
-                "pos": "G",
-                "line": "47 pts vs CLE; 33.3 ppg but only 4 games played"
+                "name": "Jaden McDaniels",
+                "pos": "F",
+                "line": "Scored 25 in the win over DEN; 17.6 ppg this year"
               },
               "next": {
                 "opp": "DEN",
-                "home": false,
-                "kickoff": "2026-12-29T03:30Z",
-                "network": "NBC"
+                "home": true,
+                "kickoff": "2026-12-31T21:00Z",
+                "network": "Prime Video"
               }
             },
             {
@@ -1743,14 +1732,14 @@
               "name": "Nuggets",
               "color": "#0E2240",
               "w": 18,
-              "l": 12,
+              "l": 13,
               "t": 0,
-              "pf": 3492,
-              "pa": 3426,
-              "rank": 8,
+              "pf": 3593,
+              "pa": 3539,
+              "rank": 10,
               "heat": "Warm",
               "seed": 7,
-              "form": "7-3",
+              "form": "6-4",
               "trend": [
                 -1,
                 0,
@@ -1781,19 +1770,20 @@
                 3,
                 4,
                 5,
-                6
+                6,
+                5
               ],
-              "story": "The Nuggets have won 4 straight, the latest 125-102 over IND, and sit 18-12 with a +66 point margin.",
+              "story": "The Nuggets are 18-13, 6-4 in their last 10, and granted DeMar DeRozan his release.",
               "player": {
-                "name": "Jamal Murray",
-                "pos": "G",
-                "line": "38 pts vs IND after 39 vs LAL; 26.6 per game"
+                "name": "Nikola Jokic",
+                "pos": "C",
+                "line": "32 pts and 7 reb vs MIN; averages 23.5 pts"
               },
               "next": {
                 "opp": "MIN",
-                "home": true,
-                "kickoff": "2026-12-29T03:30Z",
-                "network": "NBC"
+                "home": false,
+                "kickoff": "2026-12-31T21:00Z",
+                "network": "Prime Video"
               }
             },
             {
@@ -1806,7 +1796,7 @@
               "t": 0,
               "pf": 3630,
               "pa": 3534,
-              "rank": 9,
+              "rank": 8,
               "heat": "Warm",
               "seed": 8,
               "form": "7-3",
@@ -2047,19 +2037,80 @@
               }
             },
             {
+              "abbr": "PHX",
+              "city": "Phoenix",
+              "name": "Suns",
+              "color": "#E56020",
+              "w": 16,
+              "l": 16,
+              "t": 0,
+              "pf": 3580,
+              "pa": 3632,
+              "rank": 18,
+              "heat": "Steady",
+              "seed": 10,
+              "form": "6-4",
+              "trend": [
+                -1,
+                0,
+                -1,
+                -2,
+                -3,
+                -4,
+                -3,
+                -2,
+                -3,
+                -2,
+                -1,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                1,
+                0,
+                -1,
+                -2,
+                -1,
+                -2,
+                -3,
+                -4,
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                0,
+                -1,
+                0
+              ],
+              "story": "The Suns are 16-16 despite a -52 point differential and beat GS 110-107 last time out.",
+              "player": {
+                "name": "Devin Booker",
+                "pos": "G",
+                "line": "32 pts vs GS; averaging 26.8 on the season"
+              },
+              "next": {
+                "opp": "PHI",
+                "home": true,
+                "kickoff": "2026-12-31T02:00Z",
+                "network": "NBA League Pass"
+              }
+            },
+            {
               "abbr": "GS",
               "city": "Golden State",
               "name": "Warriors",
               "color": "#1D428A",
               "w": 16,
-              "l": 16,
+              "l": 17,
               "t": 0,
-              "pf": 3610,
-              "pa": 3632,
-              "rank": 18,
-              "heat": "Steady",
-              "seed": 10,
-              "form": "4-6",
+              "pf": 3717,
+              "pa": 3742,
+              "rank": 21,
+              "heat": "Cool",
+              "seed": 11,
+              "form": "3-7",
               "trend": [
                 -1,
                 -2,
@@ -2092,79 +2143,20 @@
                 1,
                 0,
                 -1,
-                0
-              ],
-              "story": "The Warriors are 16-16 and Curry will get an MRI on a hyperextended right knee, out at least at PHX.",
-              "player": {
-                "name": "Yaxel Lendeborg",
-                "pos": "F",
-                "line": "28 pts and 11 reb vs MIN in the latest game"
-              },
-              "next": {
-                "opp": "PHX",
-                "home": false,
-                "kickoff": "2026-12-29T02:00Z",
-                "network": "NBA League Pass"
-              }
-            },
-            {
-              "abbr": "PHX",
-              "city": "Phoenix",
-              "name": "Suns",
-              "color": "#E56020",
-              "w": 15,
-              "l": 16,
-              "t": 0,
-              "pf": 3470,
-              "pa": 3525,
-              "rank": 21,
-              "heat": "Steady",
-              "seed": 11,
-              "form": "5-5",
-              "trend": [
-                -1,
-                0,
-                -1,
-                -2,
-                -3,
-                -4,
-                -3,
-                -2,
-                -3,
-                -2,
-                -1,
-                -2,
-                -1,
-                0,
-                1,
-                2,
-                1,
-                0,
-                -1,
-                -2,
-                -1,
-                -2,
-                -3,
-                -4,
-                -3,
-                -2,
-                -1,
-                0,
-                1,
                 0,
                 -1
               ],
-              "story": "The Suns are 15-16 and have lost two straight, most recently 117-109 at DAL.",
+              "story": "The Warriors are 3-7 in their last 10 and Curry is day-to-day with a right knee bone bruise.",
               "player": {
-                "name": "Devin Booker",
+                "name": "Stephen Curry",
                 "pos": "G",
-                "line": "31 pts vs DAL; 26.6 pts per game this season"
+                "line": "28.4 ppg in 19 games; day-to-day with a knee bruise"
               },
               "next": {
-                "opp": "GS",
+                "opp": "HOU",
                 "home": true,
-                "kickoff": "2026-12-29T02:00Z",
-                "network": "NBA League Pass"
+                "kickoff": "2026-12-31T03:00Z",
+                "network": "NBA TV"
               }
             },
             {
