@@ -10,7 +10,7 @@
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-29T15:27:20.881Z",
+  "updatedAt": "2026-12-29T20:47:18.987Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -281,10 +281,10 @@
             "away",
             "home"
           ],
-          "away": 0.575,
-          "home": 0.425,
-          "volume": 35466,
-          "at": "2026-12-29T15:27:20.881Z"
+          "away": 0.525,
+          "home": 0.475,
+          "volume": 277340,
+          "at": "2026-12-29T20:47:18.987Z"
         }
       },
       {
@@ -318,10 +318,47 @@
             "away",
             "home"
           ],
-          "away": 0.635,
-          "home": 0.365,
-          "volume": 85727,
-          "at": "2026-12-29T15:27:20.881Z"
+          "away": 0.615,
+          "home": 0.385,
+          "volume": 195847,
+          "at": "2026-12-29T20:47:18.987Z"
+        }
+      },
+      {
+        "id": "401910226",
+        "kickoff": "2026-12-31T18:00Z",
+        "network": "NBA TV",
+        "away": {
+          "abbr": "SA",
+          "name": "Spurs",
+          "color": "#8A8D8F",
+          "rec": "28-7"
+        },
+        "home": {
+          "abbr": "CHA",
+          "name": "Hornets",
+          "color": "#00788C",
+          "rec": "13-18"
+        },
+        "score": 64,
+        "tier": "other",
+        "reasons": [
+          "Should be close",
+          "Spurs have won 5 straight",
+          "Both teams hot"
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nba-sas-cha-2026-12-31",
+          "slug": "nba-sas-cha-2026-12-31",
+          "marketSlug": "nba-sas-cha-2026-12-31",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.685,
+          "home": 0.315,
+          "volume": 1475,
+          "at": "2026-12-29T20:47:18.987Z"
         }
       },
       {
@@ -346,20 +383,7 @@
           "Projected coin flip",
           "Both teams hot",
           "Franz Wagner"
-        ],
-        "polymarket": {
-          "url": "https://polymarket.com/event/nba-orl-cha-2026-12-29",
-          "slug": "nba-orl-cha-2026-12-29",
-          "marketSlug": "nba-orl-cha-2026-12-29",
-          "sides": [
-            "away",
-            "home"
-          ],
-          "away": 0.485,
-          "home": 0.515,
-          "volume": 73345,
-          "at": "2026-12-29T15:27:20.881Z"
-        }
+        ]
       },
       {
         "id": "401910214",
@@ -433,6 +457,29 @@
         ]
       },
       {
+        "id": "401910229",
+        "kickoff": "2026-12-31T20:00Z",
+        "network": "NBA League Pass",
+        "away": {
+          "abbr": "ORL",
+          "name": "Magic",
+          "color": "#0077C0",
+          "rec": "17-14"
+        },
+        "home": {
+          "abbr": "IND",
+          "name": "Pacers",
+          "color": "#FDBB30",
+          "rec": "14-18"
+        },
+        "score": 52,
+        "tier": "other",
+        "reasons": [
+          "Should be close",
+          "Wagner vs Siakam"
+        ]
+      },
+      {
         "id": "401910223",
         "kickoff": "2026-12-31T02:00Z",
         "network": "NBA League Pass",
@@ -477,48 +524,6 @@
           "Projected coin flip",
           "Karl-Anthony Towns"
         ]
-      },
-      {
-        "id": "401910221",
-        "kickoff": "2026-12-31T00:30Z",
-        "network": "NBA TV",
-        "away": {
-          "abbr": "WSH",
-          "name": "Wizards",
-          "color": "#002B5C",
-          "rec": "12-21"
-        },
-        "home": {
-          "abbr": "TOR",
-          "name": "Raptors",
-          "color": "#CE1141",
-          "rec": "13-19"
-        },
-        "score": 35,
-        "tier": "other",
-        "reasons": [
-          "Davis vs Barnes"
-        ]
-      },
-      {
-        "id": "401910211",
-        "kickoff": "2026-12-30T00:00Z",
-        "network": "NBA League Pass",
-        "away": {
-          "abbr": "CHI",
-          "name": "Bulls",
-          "color": "#CE1141",
-          "rec": "13-18"
-        },
-        "home": {
-          "abbr": "ATL",
-          "name": "Hawks",
-          "color": "#E03A3E",
-          "rec": "18-13"
-        },
-        "score": 34,
-        "tier": "other",
-        "reasons": []
       }
     ]
   },
