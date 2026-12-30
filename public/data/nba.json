@@ -10,7 +10,7 @@
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-29T20:47:18.987Z",
+  "updatedAt": "2026-12-30T01:55:56.483Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -281,10 +281,10 @@
             "away",
             "home"
           ],
-          "away": 0.525,
-          "home": 0.475,
-          "volume": 277340,
-          "at": "2026-12-29T20:47:18.987Z"
+          "away": 0.535,
+          "home": 0.465,
+          "volume": 539290,
+          "at": "2026-12-30T01:55:56.483Z"
         }
       },
       {
@@ -318,10 +318,10 @@
             "away",
             "home"
           ],
-          "away": 0.615,
-          "home": 0.385,
-          "volume": 195847,
-          "at": "2026-12-29T20:47:18.987Z"
+          "away": 0.955,
+          "home": 0.045,
+          "volume": 2011387,
+          "at": "2026-12-30T01:55:56.483Z"
         }
       },
       {
@@ -355,11 +355,34 @@
             "away",
             "home"
           ],
-          "away": 0.685,
-          "home": 0.315,
-          "volume": 1475,
-          "at": "2026-12-29T20:47:18.987Z"
+          "away": 0.675,
+          "home": 0.325,
+          "volume": 1507,
+          "at": "2026-12-30T01:55:56.483Z"
         }
+      },
+      {
+        "id": "401910230",
+        "kickoff": "2026-12-31T21:00Z",
+        "network": "Prime Video",
+        "away": {
+          "abbr": "DEN",
+          "name": "Nuggets",
+          "color": "#0E2240",
+          "rec": "18-13"
+        },
+        "home": {
+          "abbr": "MIN",
+          "name": "Timberwolves",
+          "color": "#236192",
+          "rec": "22-12"
+        },
+        "score": 64,
+        "tier": "other",
+        "reasons": [
+          "Two winning teams",
+          "Nikola Jokic"
+        ]
       },
       {
         "id": "401910212",
@@ -434,6 +457,30 @@
         ]
       },
       {
+        "id": "401910233",
+        "kickoff": "2027-01-01T01:00Z",
+        "network": "NBA League Pass",
+        "away": {
+          "abbr": "MIA",
+          "name": "Heat",
+          "color": "#98002E",
+          "rec": "20-12"
+        },
+        "home": {
+          "abbr": "OKC",
+          "name": "Thunder",
+          "color": "#007AC1",
+          "rec": "18-14"
+        },
+        "score": 57,
+        "tier": "other",
+        "reasons": [
+          "Two winning teams",
+          "Should be close",
+          "Antetokounmpo vs Gilgeous-Alexander"
+        ]
+      },
+      {
         "id": "401910225",
         "kickoff": "2026-12-31T03:00Z",
         "network": "NBA TV",
@@ -477,52 +524,6 @@
         "reasons": [
           "Should be close",
           "Wagner vs Siakam"
-        ]
-      },
-      {
-        "id": "401910223",
-        "kickoff": "2026-12-31T02:00Z",
-        "network": "NBA League Pass",
-        "away": {
-          "abbr": "PHI",
-          "name": "76ers",
-          "color": "#006BB6",
-          "rec": "21-11"
-        },
-        "home": {
-          "abbr": "PHX",
-          "name": "Suns",
-          "color": "#E56020",
-          "rec": "16-16"
-        },
-        "score": 47,
-        "tier": "other",
-        "reasons": [
-          "Should be close",
-          "Maxey vs Booker"
-        ]
-      },
-      {
-        "id": "401910224",
-        "kickoff": "2026-12-31T02:00Z",
-        "network": "NBA League Pass",
-        "away": {
-          "abbr": "NY",
-          "name": "Knicks",
-          "color": "#F58426",
-          "rec": "16-16"
-        },
-        "home": {
-          "abbr": "UTAH",
-          "name": "Jazz",
-          "color": "#3E2680",
-          "rec": "9-24"
-        },
-        "score": 41,
-        "tier": "other",
-        "reasons": [
-          "Projected coin flip",
-          "Karl-Anthony Towns"
         ]
       }
     ]
