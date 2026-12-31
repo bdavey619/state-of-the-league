@@ -10,7 +10,7 @@
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-30T20:15:16.503Z",
+  "updatedAt": "2026-12-31T01:45:46.940Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -279,6 +279,43 @@
     "window": "next 48 hours",
     "games": [
       {
+        "id": "401910239",
+        "kickoff": "2027-01-02T01:30Z",
+        "network": "NBA TV",
+        "away": {
+          "abbr": "DAL",
+          "name": "Mavericks",
+          "color": "#00538C",
+          "rec": "20-11"
+        },
+        "home": {
+          "abbr": "HOU",
+          "name": "Rockets",
+          "color": "#CE1141",
+          "rec": "22-10"
+        },
+        "score": 78,
+        "tier": "worth",
+        "reasons": [
+          "Top-8 vs top-8",
+          "West seeding battle",
+          "Mavericks have won 5 straight"
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nba-dal-hou-2027-01-01",
+          "slug": "nba-dal-hou-2027-01-01",
+          "marketSlug": "nba-dal-hou-2027-01-01",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.305,
+          "home": 0.695,
+          "volume": 677,
+          "at": "2026-12-31T01:45:46.940Z"
+        }
+      },
+      {
         "id": "401910226",
         "kickoff": "2026-12-31T18:00Z",
         "network": "NBA TV",
@@ -309,10 +346,10 @@
             "away",
             "home"
           ],
-          "away": 0.715,
-          "home": 0.285,
-          "volume": 23273,
-          "at": "2026-12-30T20:15:16.503Z"
+          "away": 0.775,
+          "home": 0.225,
+          "volume": 31784,
+          "at": "2026-12-31T01:45:46.940Z"
         }
       },
       {
@@ -345,11 +382,58 @@
             "away",
             "home"
           ],
-          "away": 0.485,
-          "home": 0.515,
-          "volume": 4248,
-          "at": "2026-12-30T20:15:16.503Z"
+          "away": 0.515,
+          "home": 0.485,
+          "volume": 10041,
+          "at": "2026-12-31T01:45:46.940Z"
         }
+      },
+      {
+        "id": "401910236",
+        "kickoff": "2027-01-02T00:30Z",
+        "network": "",
+        "away": {
+          "abbr": "ORL",
+          "name": "Magic",
+          "color": "#0077C0",
+          "rec": "17-15"
+        },
+        "home": {
+          "abbr": "DET",
+          "name": "Pistons",
+          "color": "#C8102E",
+          "rec": "19-13"
+        },
+        "score": 61,
+        "tier": "other",
+        "reasons": [
+          "Should be close",
+          "East seeding battle",
+          "Franz Wagner"
+        ]
+      },
+      {
+        "id": "401910235",
+        "kickoff": "2027-01-01T22:00Z",
+        "network": "NBA TV",
+        "away": {
+          "abbr": "SA",
+          "name": "Spurs",
+          "color": "#8A8D8F",
+          "rec": "29-7"
+        },
+        "home": {
+          "abbr": "WSH",
+          "name": "Wizards",
+          "color": "#002B5C",
+          "rec": "12-21"
+        },
+        "score": 59,
+        "tier": "other",
+        "reasons": [
+          "Spurs have won 6 straight",
+          "Wembanyama vs Davis"
+        ]
       },
       {
         "id": "401910222",
@@ -373,20 +457,7 @@
           "Should be close",
           "Celtics have won 13 straight",
           "Jayson Tatum"
-        ],
-        "polymarket": {
-          "url": "https://polymarket.com/event/nba-bos-chi-2026-12-30",
-          "slug": "nba-bos-chi-2026-12-30",
-          "marketSlug": "nba-bos-chi-2026-12-30",
-          "sides": [
-            "away",
-            "home"
-          ],
-          "away": 0.835,
-          "home": 0.165,
-          "volume": 177890,
-          "at": "2026-12-30T20:15:16.503Z"
-        }
+        ]
       },
       {
         "id": "401910233",
@@ -478,75 +549,6 @@
         "reasons": [
           "Projected coin flip",
           "Towns vs Booker"
-        ]
-      },
-      {
-        "id": "401910229",
-        "kickoff": "2026-12-31T20:00Z",
-        "network": "NBA League Pass",
-        "away": {
-          "abbr": "ORL",
-          "name": "Magic",
-          "color": "#0077C0",
-          "rec": "17-15"
-        },
-        "home": {
-          "abbr": "IND",
-          "name": "Pacers",
-          "color": "#FDBB30",
-          "rec": "15-18"
-        },
-        "score": 49,
-        "tier": "other",
-        "reasons": [
-          "Should be close",
-          "Wagner vs Siakam"
-        ]
-      },
-      {
-        "id": "401910232",
-        "kickoff": "2027-01-01T01:00Z",
-        "network": "NBA League Pass",
-        "away": {
-          "abbr": "LAL",
-          "name": "Lakers",
-          "color": "#552583",
-          "rec": "25-8"
-        },
-        "home": {
-          "abbr": "NO",
-          "name": "Pelicans",
-          "color": "#0C2340",
-          "rec": "8-26"
-        },
-        "score": 48,
-        "tier": "other",
-        "reasons": [
-          "Should be close",
-          "Doncic vs Williamson"
-        ]
-      },
-      {
-        "id": "401910224",
-        "kickoff": "2026-12-31T02:00Z",
-        "network": "NBA League Pass",
-        "away": {
-          "abbr": "NY",
-          "name": "Knicks",
-          "color": "#F58426",
-          "rec": "16-16"
-        },
-        "home": {
-          "abbr": "UTAH",
-          "name": "Jazz",
-          "color": "#3E2680",
-          "rec": "9-24"
-        },
-        "score": 41,
-        "tier": "other",
-        "reasons": [
-          "Projected coin flip",
-          "Karl-Anthony Towns"
         ]
       }
     ]
