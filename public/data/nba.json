@@ -4,16 +4,23 @@
   "seasonLabel": "2026-27",
   "week": null,
   "badge": "2026-27",
-  "kicker": "2026-27 · through Wed, Dec 30",
-  "throughLabel": "through Wed, Dec 30",
+  "kicker": "2026-27 · through Thu, Dec 31",
+  "throughLabel": "through Thu, Dec 31",
   "formNote": "Hot/cold reads each team's last 10 games, weighting recent games more and factoring in margin.",
   "features": {
     "trends": true
   },
-  "updatedAt": "2026-12-31T13:24:51.749Z",
+  "updatedAt": "2026-12-31T20:32:46.960Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
+    {
+      "at": "2026-12-31T20:32:46.960Z",
+      "abbr": "SA",
+      "kind": "streak",
+      "weight": 2,
+      "text": "The Spurs have won 7 straight."
+    },
     {
       "at": "2026-12-30T13:25:16.173Z",
       "abbr": "MIA",
@@ -309,47 +316,10 @@
             "away",
             "home"
           ],
-          "away": 0.305,
-          "home": 0.695,
-          "volume": 5984,
-          "at": "2026-12-31T13:24:51.749Z"
-        }
-      },
-      {
-        "id": "401910226",
-        "kickoff": "2026-12-31T18:00Z",
-        "network": "NBA TV",
-        "away": {
-          "abbr": "SA",
-          "name": "Spurs",
-          "color": "#8A8D8F",
-          "rec": "29-7"
-        },
-        "home": {
-          "abbr": "CHA",
-          "name": "Hornets",
-          "color": "#00788C",
-          "rec": "14-18"
-        },
-        "score": 66,
-        "tier": "worth",
-        "reasons": [
-          "Should be close",
-          "Spurs have won 6 straight",
-          "Hornets have won 5 straight"
-        ],
-        "polymarket": {
-          "url": "https://polymarket.com/event/nba-sas-cha-2026-12-31",
-          "slug": "nba-sas-cha-2026-12-31",
-          "marketSlug": "nba-sas-cha-2026-12-31",
-          "sides": [
-            "away",
-            "home"
-          ],
-          "away": 0.775,
-          "home": 0.225,
-          "volume": 176752,
-          "at": "2026-12-31T13:24:51.749Z"
+          "away": 0.205,
+          "home": 0.795,
+          "volume": 7254,
+          "at": "2026-12-31T20:32:46.960Z"
         }
       },
       {
@@ -384,8 +354,8 @@
           ],
           "away": 0.535,
           "home": 0.465,
-          "volume": 72617,
-          "at": "2026-12-31T13:24:51.749Z"
+          "volume": 287876,
+          "at": "2026-12-31T20:32:46.960Z"
         }
       },
       {
@@ -410,7 +380,20 @@
           "Should be close",
           "East seeding battle",
           "Franz Wagner"
-        ]
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nba-orl-det-2027-01-01",
+          "slug": "nba-orl-det-2027-01-01",
+          "marketSlug": "nba-orl-det-2027-01-01",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.345,
+          "home": 0.655,
+          "volume": 21281,
+          "at": "2026-12-31T20:32:46.960Z"
+        }
       },
       {
         "id": "401910235",
@@ -420,7 +403,7 @@
           "abbr": "SA",
           "name": "Spurs",
           "color": "#8A8D8F",
-          "rec": "29-7"
+          "rec": "30-7"
         },
         "home": {
           "abbr": "WSH",
@@ -431,7 +414,7 @@
         "score": 59,
         "tier": "other",
         "reasons": [
-          "Spurs have won 6 straight",
+          "Spurs have won 7 straight",
           "Wembanyama vs Davis"
         ]
       },
@@ -549,6 +532,29 @@
           "Should be close",
           "Doncic vs Williamson"
         ]
+      },
+      {
+        "id": "401910241",
+        "kickoff": "2027-01-02T18:00Z",
+        "network": "NBA League Pass",
+        "away": {
+          "abbr": "CLE",
+          "name": "Cavaliers",
+          "color": "#860038",
+          "rec": "15-18"
+        },
+        "home": {
+          "abbr": "CHA",
+          "name": "Hornets",
+          "color": "#00788C",
+          "rec": "14-19"
+        },
+        "score": 45,
+        "tier": "other",
+        "reasons": [
+          "Projected coin flip",
+          "Donovan Mitchell"
+        ]
       }
     ]
   },
@@ -558,12 +564,12 @@
       "name": "Victor Wembanyama",
       "pos": "F",
       "team": "SA",
-      "gp": 32,
-      "ppg": 31.7,
+      "gp": 33,
+      "ppg": 31.6,
       "rpg": 12.6,
       "apg": 2.8,
       "ts": 62.1,
-      "gs": 27.8,
+      "gs": 27.7,
       "trend": "down"
     },
     {
@@ -767,7 +773,7 @@
               "t": 0,
               "pf": 3882,
               "pa": 3524,
-              "rank": 1,
+              "rank": 2,
               "heat": "Hot",
               "seed": 1,
               "form": "10-0",
@@ -957,7 +963,7 @@
               "pa": 3661,
               "rank": 22,
               "heat": "Steady",
-              "seed": 11,
+              "seed": 10,
               "form": "4-6",
               "trend": [
                 1,
@@ -1208,7 +1214,7 @@
               "t": 0,
               "pf": 3818,
               "pa": 3860,
-              "rank": 20,
+              "rank": 19,
               "heat": "Steady",
               "seed": 9,
               "form": "5-5",
@@ -1580,14 +1586,14 @@
               "name": "Hornets",
               "color": "#00788C",
               "w": 14,
-              "l": 18,
+              "l": 19,
               "t": 0,
-              "pf": 3381,
-              "pa": 3460,
-              "rank": 19,
-              "heat": "Hot",
-              "seed": 10,
-              "form": "9-1",
+              "pf": 3474,
+              "pa": 3575,
+              "rank": 20,
+              "heat": "Warm",
+              "seed": 11,
+              "form": "8-2",
               "trend": [
                 1,
                 0,
@@ -1620,19 +1626,20 @@
                 -7,
                 -6,
                 -5,
-                -4
+                -4,
+                -5
               ],
-              "story": "The Hornets have won five straight and are 9-1 in their last 10, yet they sit 14-18 with a -79 differential.",
+              "story": "The Hornets are 14-19 with a -101 differential, but went 8-2 in their last 10 before a 115-93 loss to SA.",
               "player": {
                 "name": "Naz Reid",
                 "pos": "C",
-                "line": "20 pts and 10 reb vs ORL; 17.8 pts per game"
+                "line": "17.7 pts and 8.7 reb per game over 32 games"
               },
               "next": {
-                "opp": "SA",
+                "opp": "CLE",
                 "home": true,
-                "kickoff": "2026-12-31T18:00Z",
-                "network": "NBA TV"
+                "kickoff": "2027-01-02T18:00Z",
+                "network": "NBA League Pass"
               }
             },
             {
@@ -2342,12 +2349,12 @@
               "city": "San Antonio",
               "name": "Spurs",
               "color": "#8A8D8F",
-              "w": 29,
+              "w": 30,
               "l": 7,
               "t": 0,
-              "pf": 4130,
-              "pa": 3766,
-              "rank": 2,
+              "pf": 4245,
+              "pa": 3859,
+              "rank": 1,
               "heat": "Hot",
               "seed": 1,
               "form": "9-1",
@@ -2387,18 +2394,19 @@
                 19,
                 20,
                 21,
-                22
+                22,
+                23
               ],
-              "story": "The Spurs are 29-7 and have won six straight, with Wembanyama back from an ankle injury.",
+              "story": "The Spurs are 30-7 with a seven-game win streak and a +10.4 scoring margin, first in the West.",
               "player": {
                 "name": "Victor Wembanyama",
                 "pos": "F",
-                "line": "25 pts, 9 reb, 7 blocks vs MEM in ankle return"
+                "line": "31.6 pts, 12.6 reb a game; 31 and 13 vs CHA"
               },
               "next": {
-                "opp": "CHA",
+                "opp": "WSH",
                 "home": false,
-                "kickoff": "2026-12-31T18:00Z",
+                "kickoff": "2027-01-01T22:00Z",
                 "network": "NBA TV"
               }
             },

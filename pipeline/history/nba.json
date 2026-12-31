@@ -4,7 +4,7 @@
       "w": 26,
       "l": 8,
       "t": 0,
-      "rank": 1,
+      "rank": 2,
       "heat": "Hot",
       "place": 1,
       "division": "East Atlantic",
@@ -46,7 +46,7 @@
       "division": "East Atlantic",
       "streak": "W2",
       "pct": 0.42424242424242425,
-      "seed": 11
+      "seed": 10
     },
     "BKN": {
       "w": 12,
@@ -88,7 +88,7 @@
       "w": 15,
       "l": 18,
       "t": 0,
-      "rank": 20,
+      "rank": 19,
       "heat": "Steady",
       "place": 3,
       "division": "East Central",
@@ -158,15 +158,15 @@
     },
     "CHA": {
       "w": 14,
-      "l": 18,
+      "l": 19,
       "t": 0,
-      "rank": 19,
-      "heat": "Hot",
+      "rank": 20,
+      "heat": "Warm",
       "place": 4,
       "division": "East Southeast",
-      "streak": "W5",
-      "pct": 0.4375,
-      "seed": 10
+      "streak": "L1",
+      "pct": 0.42424242424242425,
+      "seed": 11
     },
     "WSH": {
       "w": 12,
@@ -301,15 +301,15 @@
       "seed": 15
     },
     "SA": {
-      "w": 29,
+      "w": 30,
       "l": 7,
       "t": 0,
-      "rank": 2,
+      "rank": 1,
       "heat": "Hot",
       "place": 1,
       "division": "West Southwest",
-      "streak": "W6",
-      "pct": 0.8055555555555556,
+      "streak": "W7",
+      "pct": 0.8108108108108109,
       "seed": 1
     },
     "HOU": {
@@ -593,6 +593,13 @@
       "kind": "streak",
       "weight": 2,
       "text": "The Mavericks have won 5 straight."
+    },
+    {
+      "at": "2026-12-31T20:32:46.960Z",
+      "abbr": "SA",
+      "kind": "streak",
+      "weight": 2,
+      "text": "The Spurs have won 7 straight."
     }
   ],
   "recap": {

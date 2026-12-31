@@ -169,14 +169,14 @@
     }
   },
   "CHA": {
-    "key": "401910212|401910226",
+    "key": "401910226|401910241",
     "result": {
       "abbr": "CHA",
-      "story": "The Hornets have won five straight and are 9-1 in their last 10, yet they sit 14-18 with a -79 differential.",
+      "story": "The Hornets are 14-19 with a -101 differential, but went 8-2 in their last 10 before a 115-93 loss to SA.",
       "player": {
         "name": "Naz Reid",
         "pos": "C",
-        "line": "20 pts and 10 reb vs ORL; 17.8 pts per game"
+        "line": "17.7 pts and 8.7 reb per game over 32 games"
       },
       "source": "claude"
     }
@@ -338,14 +338,14 @@
     }
   },
   "SA": {
-    "key": "401910215|401910226",
+    "key": "401910226|401910235",
     "result": {
       "abbr": "SA",
-      "story": "The Spurs are 29-7 and have won six straight, with Wembanyama back from an ankle injury.",
+      "story": "The Spurs are 30-7 with a seven-game win streak and a +10.4 scoring margin, first in the West.",
       "player": {
         "name": "Victor Wembanyama",
         "pos": "F",
-        "line": "25 pts, 9 reb, 7 blocks vs MEM in ankle return"
+        "line": "31.6 pts, 12.6 reb a game; 31 and 13 vs CHA"
       },
       "source": "claude"
     }
