@@ -1,52 +1,52 @@
 {
   "PHI": {
-    "key": "401910218|401910223",
+    "key": "401910223|401910238",
     "result": {
       "abbr": "PHI",
-      "story": "The Sixers are 22-11 but have outscored opponents by only 4 points, and are 4-6 in their last 10.",
+      "story": "The 76ers are 22-12 despite a -2 point differential, and they are 4-6 over their last 10.",
       "player": {
         "name": "Tyrese Maxey",
         "pos": "G",
-        "line": "24.5 pts per game; 18 pts and 9 ast vs SAC"
+        "line": "24.8 pts a game; 34 pts, 8 ast vs PHX"
       },
       "source": "claude"
     }
   },
   "BOS": {
-    "key": "401910208|401910222",
+    "key": "401910222|401910240",
     "result": {
       "abbr": "BOS",
-      "story": "The Celtics have won 13 straight and are 25-8, with the NBA's best point differential at +10.4 per game.",
+      "story": "The Celtics are 26-8 on a 14-game win streak with the NBA's best point differential, +10.5 per game.",
       "player": {
         "name": "Jayson Tatum",
         "pos": "F",
-        "line": "27.1 pts per game; 22 pts and 7 ast vs CLE"
+        "line": "27 pts a game; 24 pts, 6 reb, 10 ast vs CHI"
       },
       "source": "claude"
     }
   },
   "TOR": {
-    "key": "401910207|401910221",
+    "key": "401910221|401910237",
     "result": {
       "abbr": "TOR",
-      "story": "The Raptors are 13-19, but their -30 point differential is closer to even than the record suggests.",
+      "story": "The Raptors are 14-19 with a -17 point differential and have won two straight, beating WSH 113-100.",
       "player": {
-        "name": "Scottie Barnes",
+        "name": "RJ Barrett",
         "pos": "F",
-        "line": "28.1 pts per game in 20 games"
+        "line": "Season-high 35 pts, 5 reb, 6 ast vs WSH"
       },
       "source": "claude"
     }
   },
   "NY": {
-    "key": "401910198|401910224",
+    "key": "401910224|401910234",
     "result": {
       "abbr": "NY",
-      "story": "The Knicks are 16-16 with a +65 point differential and ended a 4-game skid by beating BKN 115-106.",
+      "story": "The Knicks are 17-16 with a +69 point differential and have won two straight, the latest 115-111 at UTAH.",
       "player": {
         "name": "Karl-Anthony Towns",
         "pos": "C",
-        "line": "13.4 reb per game; 24 pts and 13 reb vs BKN"
+        "line": "13.4 reb a game; 20 pts, 13 reb, 8 ast vs UTAH"
       },
       "source": "claude"
     }
@@ -65,14 +65,14 @@
     }
   },
   "DET": {
-    "key": "401910201|401910220",
+    "key": "401910220|401910236",
     "result": {
       "abbr": "DET",
-      "story": "The Pistons are 19-13 with a +104 point differential, and beat POR 104-97 for their second straight win.",
+      "story": "The Pistons are 20-13 with three straight wins, the latest 115-97 over NO as Duren returned from injury.",
       "player": {
-        "name": "Ausar Thompson",
+        "name": "Cade Cunningham",
         "pos": "G",
-        "line": "10 pts, 15 reb and 9 ast vs POR"
+        "line": "24.2 pts, 8.3 ast a game over 15 games"
       },
       "source": "claude"
     }
@@ -104,14 +104,14 @@
     }
   },
   "CHI": {
-    "key": "401910211|401910222",
+    "key": "401910222|401910246",
     "result": {
       "abbr": "CHI",
-      "story": "The Bulls are 13-19 and have lost 2 straight, the latest 112-111 at ATL.",
+      "story": "The Bulls are 13-20 and have lost three straight, the latest 115-100 to BOS, who have won 13 straight.",
       "player": {
         "name": "Norman Powell",
         "pos": "G",
-        "line": "Averaging 21 pts in 22 games"
+        "line": "20.9 pts per game in 23 games"
       },
       "source": "claude"
     }
@@ -143,14 +143,14 @@
     }
   },
   "WSH": {
-    "key": "401910196|401910221",
+    "key": "401910221|401910235",
     "result": {
       "abbr": "WSH",
-      "story": "The Wizards are 12-21 with a -6.1 per-game differential, most recently losing 123-104 at CLE.",
+      "story": "The Wizards are 12-22 with a -213 point differential and lost 113-100 at TOR in their latest game.",
       "player": {
-        "name": "Trae Young",
-        "pos": "G",
-        "line": "24 pts and 13 ast vs CLE; 9.1 ast per game"
+        "name": "Anthony Davis",
+        "pos": "F",
+        "line": "24.2 pts and 11.3 reb per game in 27 games"
       },
       "source": "claude"
     }
@@ -247,14 +247,14 @@
     }
   },
   "UTAH": {
-    "key": "401910200|401910224",
+    "key": "401910224|401910240",
     "result": {
       "abbr": "UTAH",
-      "story": "The Jazz are 9-24 with a -184 point margin, but beat SAC 122-117 in their latest game.",
+      "story": "The Jazz are 9-25, 12th in the West, and lost 115-111 to NY on Dec 30.",
       "player": {
         "name": "Keyonte George",
         "pos": "G",
-        "line": "21 pts and 14 ast vs SAC; 7.3 ast per game"
+        "line": "19 pts and 11 ast vs NY; 7.4 ast per game"
       },
       "source": "claude"
     }
@@ -273,27 +273,27 @@
     }
   },
   "GS": {
-    "key": "401910209|401910225",
+    "key": "401910225|401910248",
     "result": {
       "abbr": "GS",
-      "story": "The Warriors are 3-7 in their last 10 and Curry is day-to-day with a right knee bone bruise.",
+      "story": "The Warriors are 17-17, 3-7 in their last 10, and expect Anthony Davis to debut Saturday against BKN.",
       "player": {
         "name": "Stephen Curry",
         "pos": "G",
-        "line": "28.4 ppg in 19 games; day-to-day with a knee bruise"
+        "line": "28.4 pts in 19 games; could return from a knee injury"
       },
       "source": "claude"
     }
   },
   "PHX": {
-    "key": "401910209|401910223",
+    "key": "401910223|401910234",
     "result": {
       "abbr": "PHX",
-      "story": "The Suns are 16-16 despite a -52 point differential and beat GS 110-107 last time out.",
+      "story": "The Suns are 17-16 despite a -46 point differential, and beat PHI 123-117 for a second straight win.",
       "player": {
         "name": "Devin Booker",
         "pos": "G",
-        "line": "32 pts vs GS; averaging 26.8 on the season"
+        "line": "36 pts vs PHI; averaging 27.1 pts per game"
       },
       "source": "claude"
     }
@@ -325,14 +325,14 @@
     }
   },
   "HOU": {
-    "key": "401910219|401910225",
+    "key": "401910225|401910239",
     "result": {
       "abbr": "HOU",
-      "story": "The Rockets are 22-10 but have lost two straight, 131-113 at LAL and 119-102 to OKC.",
+      "story": "The Rockets are 22-11 but have lost three straight, the latest a 106-105 loss at GS.",
       "player": {
         "name": "Alperen Sengun",
         "pos": "C",
-        "line": "28 pts, 8 reb, 6 ast vs LAL; 23.2 ppg on the year"
+        "line": "23 pts, 9.2 reb and 7.3 ast per game this season"
       },
       "source": "claude"
     }
@@ -377,14 +377,14 @@
     }
   },
   "NO": {
-    "key": "401910207|401910220",
+    "key": "401910220|401910232",
     "result": {
       "abbr": "NO",
-      "story": "The Pelicans have lost 8 straight and are 8-26, most recently 108-95 at TOR.",
+      "story": "The Pelicans are 8-27 and have lost nine straight, the latest a 115-97 loss at DET.",
       "player": {
         "name": "Zion Williamson",
         "pos": "F",
-        "line": "22.3 pts per game; scored 12 vs TOR in the latest loss"
+        "line": "22.2 pts per game; 17 pts and 5 reb vs DET"
       },
       "source": "claude"
     }
