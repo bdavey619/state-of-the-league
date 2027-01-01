@@ -52,14 +52,14 @@
     }
   },
   "BKN": {
-    "key": "401910217|401910231",
+    "key": "401910231|401910248",
     "result": {
       "abbr": "BKN",
-      "story": "The Nets are 12-21 with a -150 point differential and lost 132-118 at POR on Dec 29.",
+      "story": "The Nets are 13-21 with a -126 point differential, though they beat SAC 129-105 in their latest game.",
       "player": {
         "name": "Julius Randle",
         "pos": "F",
-        "line": "22.6 pts per game; 26 pts and 6 reb vs POR"
+        "line": "22.5 pts and 6.7 reb per game across 34 games"
       },
       "source": "claude"
     }
@@ -78,27 +78,27 @@
     }
   },
   "CLE": {
-    "key": "401910208|401910228",
+    "key": "401910228|401910241",
     "result": {
       "abbr": "CLE",
-      "story": "The Cavaliers are 15-18 after a season-high four-game win streak ended with a 134-120 loss at BOS.",
+      "story": "The Cavaliers are 16-18 but 6-4 lately, after beating LAC 135-123 behind Donovan Mitchell's 42.",
       "player": {
         "name": "Donovan Mitchell",
         "pos": "G",
-        "line": "25.2 pts per game; 24 pts and 5 ast vs BOS"
+        "line": "Season-high 42 pts vs LAC, 25.7 pts per game"
       },
       "source": "claude"
     }
   },
   "IND": {
-    "key": "401910213|401910229",
+    "key": "401910229|401910243",
     "result": {
       "abbr": "IND",
-      "story": "The Pacers are 15-18 but +15 in point differential, and just rallied from 23 down to beat LAC 120-118.",
+      "story": "The Pacers are 15-19 with a -10 point differential, and lost 135-110 to ORL on Dec 31.",
       "player": {
-        "name": "Kelly Oubre Jr.",
+        "name": "Tyrese Haliburton",
         "pos": "G",
-        "line": "Hit the winning 3 vs LAC and scored 19 pts"
+        "line": "19.9 pts, 7.9 ast a game, in just 8 games"
       },
       "source": "claude"
     }
@@ -117,27 +117,27 @@
     }
   },
   "MIL": {
-    "key": "401910216|401910227",
+    "key": "401910227|401910238",
     "result": {
       "abbr": "MIL",
-      "story": "The Bucks are 5-29 and have lost 11 straight, the latest 116-104 at OKC, with a -375 point differential.",
+      "story": "The Bucks are 5-30 and have lost 12 straight, most recently 128-111 at ATL on Dec 31.",
       "player": {
-        "name": "Tyler Herro",
-        "pos": "G",
-        "line": "20.6 pts per game; 21 pts and 7 reb vs OKC"
+        "name": "Kel'el Ware",
+        "pos": "C",
+        "line": "29 pts and 13 reb vs ATL in the latest loss"
       },
       "source": "claude"
     }
   },
   "ATL": {
-    "key": "401910211|401910227",
+    "key": "401910227|401910245",
     "result": {
       "abbr": "ATL",
-      "story": "The Hawks are 19-13 with a +42 point differential, and they beat CHI 112-111 in their latest game.",
+      "story": "The Hawks are 20-13 and have won two straight, beating MIL 128-111 behind eight players in double figures.",
       "player": {
-        "name": "Dyson Daniels",
+        "name": "Nickeil Alexander-Walker",
         "pos": "G",
-        "line": "18 pts, 15 reb and 7 ast vs CHI"
+        "line": "32 pts and 6 of 7 from 3 vs MIL"
       },
       "source": "claude"
     }
@@ -182,14 +182,14 @@
     }
   },
   "ORL": {
-    "key": "401910212|401910229",
+    "key": "401910229|401910236",
     "result": {
       "abbr": "ORL",
-      "story": "The Magic are 17-15 with a +18 point differential after they lost 102-79 at CHA.",
+      "story": "The Magic are 18-15 and beat IND 135-110 on Dec 31 after a 102-79 loss at CHA.",
       "player": {
-        "name": "Franz Wagner",
-        "pos": "F",
-        "line": "24.7 pts, 6.8 reb, 7.7 ast per game over 23 games"
+        "name": "Desmond Bane",
+        "pos": "G",
+        "line": "22 pts led six Magic in double figures vs IND"
       },
       "source": "claude"
     }
@@ -221,27 +221,27 @@
     }
   },
   "MIN": {
-    "key": "401910210|401910230",
+    "key": "401910230|401910243",
     "result": {
       "abbr": "MIN",
-      "story": "The Timberwolves are 22-12 with a +224 point differential but have gone 4-6 over their last 10.",
+      "story": "The Timberwolves are 22-13 with a +6.1 per-game margin but are 4-6 in their last 10.",
       "player": {
-        "name": "Jaden McDaniels",
-        "pos": "F",
-        "line": "Scored 25 in the win over DEN; 17.6 ppg this year"
+        "name": "Anthony Edwards",
+        "pos": "G",
+        "line": "47 pts vs CLE in his latest game, 4 games played"
       },
       "source": "claude"
     }
   },
   "DEN": {
-    "key": "401910210|401910230",
+    "key": "401910230|401910242",
     "result": {
       "abbr": "DEN",
-      "story": "The Nuggets are 18-13, 6-4 in their last 10, and granted DeMar DeRozan his release.",
+      "story": "The Nuggets are 19-13 and 7-3 in their last 10, after beating MIN 123-114 in their latest game.",
       "player": {
-        "name": "Nikola Jokic",
-        "pos": "C",
-        "line": "32 pts and 7 reb vs MIN; averages 23.5 pts"
+        "name": "Jamal Murray",
+        "pos": "G",
+        "line": "32 pts, 4 reb and 8 ast vs MIN"
       },
       "source": "claude"
     }
@@ -299,27 +299,27 @@
     }
   },
   "LAC": {
-    "key": "401910213|401910228",
+    "key": "401910228|401910237",
     "result": {
       "abbr": "LAC",
-      "story": "The Clippers are 6-26 and lost 120-118 at IND after leading by 23 points.",
+      "story": "The Clippers are 6-27 and have lost 4 straight, most recently 135-123 at CLE.",
       "player": {
-        "name": "Aaron Gordon",
-        "pos": "F",
-        "line": "21 pts and 10 reb vs IND"
+        "name": "Darius Garland",
+        "pos": "G",
+        "line": "19 pts, 6.7 ast a game; 23 pts vs CLE"
       },
       "source": "claude"
     }
   },
   "SAC": {
-    "key": "401910218|401910231",
+    "key": "401910231|401910249",
     "result": {
       "abbr": "SAC",
-      "story": "The Kings are 4-27, have the league's worst margin at -12.7 per game, and have lost 5 straight.",
+      "story": "The Kings are 4-28 on a six-game skid with the NBA's worst scoring margin, -13.1 per game.",
       "player": {
         "name": "Darius Acuff Jr.",
         "pos": "G",
-        "line": "24.6 pts and 7.2 ast per game over 31 games"
+        "line": "24.7 pts, 7.1 ast a game; 25 pts vs BKN"
       },
       "source": "claude"
     }
