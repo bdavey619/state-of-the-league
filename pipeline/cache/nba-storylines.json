@@ -39,14 +39,14 @@
     }
   },
   "NY": {
-    "key": "401910224|401910234",
+    "key": "401910234|401910242",
     "result": {
       "abbr": "NY",
-      "story": "The Knicks are 17-16 with a +69 point differential and have won two straight, the latest 115-111 at UTAH.",
+      "story": "The Knicks are 17-17 but have outscored opponents by 50 points, and they are 4-6 over their last 10.",
       "player": {
         "name": "Karl-Anthony Towns",
         "pos": "C",
-        "line": "13.4 reb a game; 20 pts, 13 reb, 8 ast vs UTAH"
+        "line": "24 pts and 20 reb at PHX; 13.6 reb per game"
       },
       "source": "claude"
     }
@@ -156,14 +156,14 @@
     }
   },
   "MIA": {
-    "key": "401910214|401910233",
+    "key": "401910233|401910244",
     "result": {
       "abbr": "MIA",
-      "story": "The Heat are 20-13 and third in the East, but they have lost four straight and their point differential is -16.",
+      "story": "The Heat are 20-14 but have lost five straight, and their point differential is -21.",
       "player": {
-        "name": "Bam Adebayo",
-        "pos": "C",
-        "line": "19.4 pts and 8.5 reb per game over 33 games"
+        "name": "Giannis Antetokounmpo",
+        "pos": "F",
+        "line": "26.7 pts per game; 27 pts, 13 reb, 8 ast vs OKC"
       },
       "source": "claude"
     }
@@ -195,14 +195,14 @@
     }
   },
   "OKC": {
-    "key": "401910216|401910233",
+    "key": "401910233|401910247",
     "result": {
       "abbr": "OKC",
-      "story": "The Thunder are on a 4-game win streak, with Gilgeous-Alexander back from a sprained ankle.",
+      "story": "The Thunder have won 5 straight, most recently 114-109 over MIA, and are 8-2 in their last 10.",
       "player": {
         "name": "Shai Gilgeous-Alexander",
         "pos": "G",
-        "line": "40 pts and 9 ast in his return vs MIL"
+        "line": "40 pts vs MIA; averaging 31.3 pts per game"
       },
       "source": "claude"
     }
@@ -260,14 +260,14 @@
     }
   },
   "LAL": {
-    "key": "401910219|401910232",
+    "key": "401910232|401910246",
     "result": {
       "abbr": "LAL",
-      "story": "The Lakers are 25-8 and beat HOU 131-113 as Luka Doncic returned to the lineup and scored 40.",
+      "story": "The Lakers are 26-8 and have won 3 straight, with a +155 scoring margin that trails the record.",
       "player": {
         "name": "Luka Doncic",
         "pos": "G",
-        "line": "40 pts and 10 ast in his return vs HOU"
+        "line": "36.1 pts per game; 36 pts and 11 ast at NO"
       },
       "source": "claude"
     }
@@ -286,14 +286,14 @@
     }
   },
   "PHX": {
-    "key": "401910223|401910234",
+    "key": "401910234|401910249",
     "result": {
       "abbr": "PHX",
-      "story": "The Suns are 17-16 despite a -46 point differential, and beat PHI 123-117 for a second straight win.",
+      "story": "The Suns are 18-16 and have won 3 straight, though they have been outscored by 27 points overall.",
       "player": {
         "name": "Devin Booker",
         "pos": "G",
-        "line": "36 pts vs PHI; averaging 27.1 pts per game"
+        "line": "37 pts and 9 ast vs NY; averaging 27.4 pts"
       },
       "source": "claude"
     }
@@ -377,14 +377,14 @@
     }
   },
   "NO": {
-    "key": "401910220|401910232",
+    "key": "401910232|401910244",
     "result": {
       "abbr": "NO",
-      "story": "The Pelicans are 8-27 and have lost nine straight, the latest a 115-97 loss at DET.",
+      "story": "The Pelicans are 8-28 and have lost 10 straight, the latest 116-111 to LAL.",
       "player": {
-        "name": "Zion Williamson",
-        "pos": "F",
-        "line": "22.2 pts per game; 17 pts and 5 reb vs DET"
+        "name": "Jeremiah Fears",
+        "pos": "G",
+        "line": "27 pts, 6 reb, 4 ast vs LAL"
       },
       "source": "claude"
     }

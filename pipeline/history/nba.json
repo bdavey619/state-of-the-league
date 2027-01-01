@@ -26,14 +26,14 @@
     },
     "NY": {
       "w": 17,
-      "l": 16,
+      "l": 17,
       "t": 0,
-      "rank": 13,
-      "heat": "Steady",
+      "rank": 16,
+      "heat": "Cool",
       "place": 3,
       "division": "East Atlantic",
-      "streak": "W2",
-      "pct": 0.5151515151515151,
+      "streak": "L1",
+      "pct": 0.5,
       "seed": 7
     },
     "TOR": {
@@ -76,7 +76,7 @@
       "w": 16,
       "l": 18,
       "t": 0,
-      "rank": 18,
+      "rank": 17,
       "heat": "Warm",
       "place": 2,
       "division": "East Central",
@@ -134,14 +134,14 @@
     },
     "MIA": {
       "w": 20,
-      "l": 13,
+      "l": 14,
       "t": 0,
-      "rank": 16,
+      "rank": 18,
       "heat": "Cool",
       "place": 2,
       "division": "East Southeast",
-      "streak": "L4",
-      "pct": 0.6060606060606061,
+      "streak": "L5",
+      "pct": 0.5882352941176471,
       "seed": 5
     },
     "ORL": {
@@ -205,15 +205,15 @@
       "seed": 7
     },
     "OKC": {
-      "w": 19,
+      "w": 20,
       "l": 14,
       "t": 0,
       "rank": 8,
       "heat": "Hot",
       "place": 3,
       "division": "West Northwest",
-      "streak": "W4",
-      "pct": 0.5757575757575758,
+      "streak": "W5",
+      "pct": 0.5882352941176471,
       "seed": 8
     },
     "POR": {
@@ -241,27 +241,27 @@
       "seed": 12
     },
     "LAL": {
-      "w": 25,
+      "w": 26,
       "l": 8,
       "t": 0,
       "rank": 3,
       "heat": "Warm",
       "place": 1,
       "division": "West Pacific",
-      "streak": "W2",
-      "pct": 0.7575757575757576,
+      "streak": "W3",
+      "pct": 0.7647058823529411,
       "seed": 2
     },
     "PHX": {
-      "w": 17,
+      "w": 18,
       "l": 16,
       "t": 0,
-      "rank": 17,
+      "rank": 13,
       "heat": "Warm",
       "place": 2,
       "division": "West Pacific",
-      "streak": "W2",
-      "pct": 0.5151515151515151,
+      "streak": "W3",
+      "pct": 0.5294117647058824,
       "seed": 10
     },
     "GS": {
@@ -350,26 +350,19 @@
     },
     "NO": {
       "w": 8,
-      "l": 27,
+      "l": 28,
       "t": 0,
       "rank": 27,
       "heat": "Cold",
       "place": 5,
       "division": "West Southwest",
-      "streak": "L9",
-      "pct": 0.22857142857142856,
+      "streak": "L10",
+      "pct": 0.2222222222222222,
       "seed": 13
     }
   },
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "events": [
-    {
-      "at": "2026-12-11T06:36:45.270Z",
-      "abbr": "HOU",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The Rockets have won 7 straight."
-    },
     {
       "at": "2026-12-12T06:33:30.629Z",
       "abbr": "HOU",
@@ -600,6 +593,27 @@
       "kind": "streak",
       "weight": 2,
       "text": "The Spurs have won 7 straight."
+    },
+    {
+      "at": "2027-01-01T13:25:02.453Z",
+      "abbr": "MIA",
+      "kind": "streak",
+      "weight": 3,
+      "text": "The Heat have lost 5 straight."
+    },
+    {
+      "at": "2027-01-01T13:25:02.453Z",
+      "abbr": "OKC",
+      "kind": "streak",
+      "weight": 2,
+      "text": "The Thunder have won 5 straight."
+    },
+    {
+      "at": "2027-01-01T13:25:02.453Z",
+      "abbr": "NO",
+      "kind": "streak",
+      "weight": 3,
+      "text": "The Pelicans have lost 10 straight."
     }
   ],
   "recap": {

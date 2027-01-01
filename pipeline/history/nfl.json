@@ -49,16 +49,16 @@
       "seed": 16
     },
     "CIN": {
-      "w": 10,
+      "w": 11,
       "l": 5,
       "t": 0,
       "rank": 9,
       "heat": "Warm",
       "place": 1,
       "division": "AFC North",
-      "streak": "W1",
-      "pct": 0.6666666666666666,
-      "seed": 5
+      "streak": "W2",
+      "pct": 0.6875,
+      "seed": 4
     },
     "PIT": {
       "w": 8,
@@ -86,14 +86,14 @@
     },
     "BAL": {
       "w": 5,
-      "l": 9,
+      "l": 10,
       "t": 1,
       "rank": 24,
       "heat": "Steady",
       "place": 4,
       "division": "AFC North",
-      "streak": "W1",
-      "pct": 0.36666666666666664,
+      "streak": "L1",
+      "pct": 0.34375,
       "seed": 12
     },
     "JAX": {
@@ -166,7 +166,7 @@
       "division": "AFC West",
       "streak": "W1",
       "pct": 0.6666666666666666,
-      "seed": 4
+      "seed": 5
     },
     "LV": {
       "w": 6,
@@ -387,20 +387,6 @@
   },
   "powerSource": "ESPN NFL Nation (Week 17, Dec 29)",
   "events": [
-    {
-      "at": "2026-12-11T06:36:23.839Z",
-      "abbr": "MIN",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Vikings are now running hot."
-    },
-    {
-      "at": "2026-12-11T06:36:23.839Z",
-      "abbr": "MIN",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The Vikings have won 3 straight."
-    },
     {
       "at": "2026-12-14T04:24:45.712Z",
       "abbr": "DEN",

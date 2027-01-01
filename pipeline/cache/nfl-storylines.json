@@ -65,14 +65,14 @@
     }
   },
   "CIN": {
-    "key": "401873145|401873156",
+    "key": "401873156|401873174",
     "result": {
       "abbr": "CIN",
-      "story": "The Bengals beat IND 41-23 to go 10-5 but lost Shemar Stewart (knee) and Dax Hill (concussion).",
+      "story": "The Bengals beat BAL 37-30 in OT to clinch the AFC North and lead the NFL with 455 points.",
       "player": {
-        "name": "Samaje Perine",
-        "pos": "RB",
-        "line": "137 yds and a TD on 20 carries vs IND"
+        "name": "Ja'Marr Chase",
+        "pos": "WR",
+        "line": "185 yds and 3 TDs vs BAL in Week 17"
       },
       "source": "claude"
     }
@@ -91,14 +91,14 @@
     }
   },
   "BAL": {
-    "key": "401873149|401873156",
+    "key": "401873156|401873183",
     "result": {
       "abbr": "BAL",
-      "story": "The Ravens are 5-9-1 but beat CLE 23-20 in overtime after blowing another late lead.",
+      "story": "The Ravens are 5-10-1 after blowing a fourth-quarter lead and losing 37-30 in OT at CIN.",
       "player": {
-        "name": "Justice Hill",
+        "name": "Derrick Henry",
         "pos": "RB",
-        "line": "16 carries, 102 yds and a TD vs CLE"
+        "line": "109 yds and 2 TDs vs CIN in Week 17"
       },
       "source": "claude"
     }

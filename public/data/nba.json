@@ -10,10 +10,31 @@
   "features": {
     "trends": true
   },
-  "updatedAt": "2027-01-01T01:56:33.272Z",
+  "updatedAt": "2027-01-01T13:25:02.453Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
+    {
+      "at": "2027-01-01T13:25:02.453Z",
+      "abbr": "MIA",
+      "kind": "streak",
+      "weight": 3,
+      "text": "The Heat have lost 5 straight."
+    },
+    {
+      "at": "2027-01-01T13:25:02.453Z",
+      "abbr": "NO",
+      "kind": "streak",
+      "weight": 3,
+      "text": "The Pelicans have lost 10 straight."
+    },
+    {
+      "at": "2027-01-01T13:25:02.453Z",
+      "abbr": "OKC",
+      "kind": "streak",
+      "weight": 2,
+      "text": "The Thunder have won 5 straight."
+    },
     {
       "at": "2026-12-31T20:32:46.960Z",
       "abbr": "SA",
@@ -244,13 +265,6 @@
       "kind": "streak",
       "weight": 2,
       "text": "The Celtics have won 5 straight."
-    },
-    {
-      "at": "2026-12-11T06:36:45.270Z",
-      "abbr": "HOU",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The Rockets have won 7 straight."
     }
   ],
   "recap": {
@@ -316,10 +330,10 @@
             "away",
             "home"
           ],
-          "away": 0.125,
-          "home": 0.875,
-          "volume": 39120,
-          "at": "2027-01-01T01:56:33.272Z"
+          "away": 0.135,
+          "home": 0.865,
+          "volume": 75404,
+          "at": "2027-01-01T13:25:02.453Z"
         }
       },
       {
@@ -355,8 +369,45 @@
           ],
           "away": 0.325,
           "home": 0.675,
-          "volume": 2765,
-          "at": "2027-01-01T01:56:33.272Z"
+          "volume": 2934,
+          "at": "2027-01-01T13:25:02.453Z"
+        }
+      },
+      {
+        "id": "401910250",
+        "kickoff": "2027-01-03T03:00Z",
+        "network": "NBA TV",
+        "away": {
+          "abbr": "BOS",
+          "name": "Celtics",
+          "color": "#007A33",
+          "rec": "26-8"
+        },
+        "home": {
+          "abbr": "POR",
+          "name": "Trail Blazers",
+          "color": "#E03A3E",
+          "rec": "18-15"
+        },
+        "score": 68,
+        "tier": "worth",
+        "reasons": [
+          "Two winning teams",
+          "Projected coin flip",
+          "Celtics have won 14 straight"
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nba-bos-por-2027-01-02",
+          "slug": "nba-bos-por-2027-01-02",
+          "marketSlug": "nba-bos-por-2027-01-02",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.575,
+          "home": 0.425,
+          "volume": 2370,
+          "at": "2027-01-01T13:25:02.453Z"
         }
       },
       {
@@ -381,20 +432,7 @@
           "Two winning teams",
           "Should be close",
           "East seeding battle"
-        ],
-        "polymarket": {
-          "url": "https://polymarket.com/event/nba-orl-det-2027-01-01",
-          "slug": "nba-orl-det-2027-01-01",
-          "marketSlug": "nba-orl-det-2027-01-01",
-          "sides": [
-            "away",
-            "home"
-          ],
-          "away": 0.315,
-          "home": 0.685,
-          "volume": 58011,
-          "at": "2027-01-01T01:56:33.272Z"
-        }
+        ]
       },
       {
         "id": "401910235",
@@ -427,7 +465,7 @@
           "abbr": "NY",
           "name": "Knicks",
           "color": "#F58426",
-          "rec": "17-16"
+          "rec": "17-17"
         },
         "home": {
           "abbr": "DEN",
@@ -435,57 +473,11 @@
           "color": "#0E2240",
           "rec": "19-13"
         },
-        "score": 58,
+        "score": 54,
         "tier": "other",
         "reasons": [
           "Should be close",
           "Towns vs Jokic"
-        ]
-      },
-      {
-        "id": "401910233",
-        "kickoff": "2027-01-01T01:00Z",
-        "network": "NBA League Pass",
-        "away": {
-          "abbr": "MIA",
-          "name": "Heat",
-          "color": "#98002E",
-          "rec": "20-13"
-        },
-        "home": {
-          "abbr": "OKC",
-          "name": "Thunder",
-          "color": "#007AC1",
-          "rec": "19-14"
-        },
-        "score": 54,
-        "tier": "other",
-        "reasons": [
-          "Should be close",
-          "Antetokounmpo vs Gilgeous-Alexander"
-        ]
-      },
-      {
-        "id": "401910234",
-        "kickoff": "2027-01-01T02:00Z",
-        "network": "NBA TV",
-        "away": {
-          "abbr": "NY",
-          "name": "Knicks",
-          "color": "#F58426",
-          "rec": "17-16"
-        },
-        "home": {
-          "abbr": "PHX",
-          "name": "Suns",
-          "color": "#E56020",
-          "rec": "17-16"
-        },
-        "score": 54,
-        "tier": "other",
-        "reasons": [
-          "Projected coin flip",
-          "Towns vs Booker"
         ]
       },
       {
@@ -519,7 +511,7 @@
           "abbr": "LAL",
           "name": "Lakers",
           "color": "#552583",
-          "rec": "25-8"
+          "rec": "26-8"
         },
         "home": {
           "abbr": "CHI",
@@ -535,26 +527,49 @@
         ]
       },
       {
-        "id": "401910232",
-        "kickoff": "2027-01-01T01:00Z",
+        "id": "401910247",
+        "kickoff": "2027-01-03T01:00Z",
         "network": "NBA League Pass",
         "away": {
-          "abbr": "LAL",
-          "name": "Lakers",
-          "color": "#552583",
-          "rec": "25-8"
+          "abbr": "UTAH",
+          "name": "Jazz",
+          "color": "#3E2680",
+          "rec": "9-25"
         },
         "home": {
-          "abbr": "NO",
-          "name": "Pelicans",
-          "color": "#0C2340",
-          "rec": "8-27"
+          "abbr": "OKC",
+          "name": "Thunder",
+          "color": "#007AC1",
+          "rec": "20-14"
         },
         "score": 48,
         "tier": "other",
         "reasons": [
-          "Should be close",
-          "Doncic vs Williamson"
+          "Thunder have won 5 straight",
+          "Shai Gilgeous-Alexander"
+        ]
+      },
+      {
+        "id": "401910241",
+        "kickoff": "2027-01-02T18:00Z",
+        "network": "NBA League Pass",
+        "away": {
+          "abbr": "CLE",
+          "name": "Cavaliers",
+          "color": "#860038",
+          "rec": "16-18"
+        },
+        "home": {
+          "abbr": "CHA",
+          "name": "Hornets",
+          "color": "#00788C",
+          "rec": "14-19"
+        },
+        "score": 47,
+        "tier": "other",
+        "reasons": [
+          "Projected coin flip",
+          "Donovan Mitchell"
         ]
       }
     ]
@@ -578,12 +593,12 @@
       "name": "Luka Doncic",
       "pos": "G",
       "team": "LAL",
-      "gp": 26,
-      "ppg": 36.2,
+      "gp": 27,
+      "ppg": 36.1,
       "rpg": 6.3,
-      "apg": 7.9,
-      "ts": 61.3,
-      "gs": 26.2,
+      "apg": 8,
+      "ts": 61.1,
+      "gs": 26.3,
       "trend": "flat"
     },
     {
@@ -604,12 +619,12 @@
       "name": "Giannis Antetokounmpo",
       "pos": "F",
       "team": "MIA",
-      "gp": 31,
+      "gp": 32,
       "ppg": 26.7,
       "rpg": 12.2,
-      "apg": 5.1,
-      "ts": 62.3,
-      "gs": 23.3,
+      "apg": 5.2,
+      "ts": 62,
+      "gs": 23.2,
       "trend": "down"
     },
     {
@@ -617,13 +632,13 @@
       "name": "Shai Gilgeous-Alexander",
       "pos": "G",
       "team": "OKC",
-      "gp": 31,
-      "ppg": 31,
-      "rpg": 4.1,
+      "gp": 32,
+      "ppg": 31.3,
+      "rpg": 4,
       "apg": 5.3,
-      "ts": 57.7,
-      "gs": 22.7,
-      "trend": "up"
+      "ts": 57.6,
+      "gs": 22.8,
+      "trend": "flat"
     },
     {
       "rank": 6,
@@ -708,12 +723,12 @@
       "name": "Karl-Anthony Towns",
       "pos": "C",
       "team": "NY",
-      "gp": 31,
-      "ppg": 21.2,
-      "rpg": 13.4,
+      "gp": 32,
+      "ppg": 21.3,
+      "rpg": 13.6,
       "apg": 4.1,
       "ts": 67.2,
-      "gs": 19.8,
+      "gs": 19.9,
       "trend": "flat"
     },
     {
@@ -731,6 +746,19 @@
     },
     {
       "rank": 14,
+      "name": "Devin Booker",
+      "pos": "G",
+      "team": "PHX",
+      "gp": 34,
+      "ppg": 27.4,
+      "rpg": 3.1,
+      "apg": 5.1,
+      "ts": 59.7,
+      "gs": 19.2,
+      "trend": "flat"
+    },
+    {
+      "rank": 15,
       "name": "Franz Wagner",
       "pos": "F",
       "team": "ORL",
@@ -740,19 +768,6 @@
       "apg": 7.7,
       "ts": 56.1,
       "gs": 19.2,
-      "trend": "flat"
-    },
-    {
-      "rank": 15,
-      "name": "Donovan Mitchell",
-      "pos": "G",
-      "team": "CLE",
-      "gp": 33,
-      "ppg": 25.7,
-      "rpg": 4.2,
-      "apg": 5.3,
-      "ts": 60.4,
-      "gs": 19,
       "trend": "flat"
     }
   ],
@@ -896,14 +911,14 @@
               "name": "Knicks",
               "color": "#F58426",
               "w": 17,
-              "l": 16,
+              "l": 17,
               "t": 0,
-              "pf": 3597,
-              "pa": 3528,
-              "rank": 13,
-              "heat": "Steady",
+              "pf": 3699,
+              "pa": 3649,
+              "rank": 16,
+              "heat": "Cool",
               "seed": 7,
-              "form": "5-5",
+              "form": "4-6",
               "trend": [
                 -1,
                 -2,
@@ -937,18 +952,19 @@
                 0,
                 -1,
                 0,
-                1
+                1,
+                0
               ],
-              "story": "The Knicks are 17-16 with a +69 point differential and have won two straight, the latest 115-111 at UTAH.",
+              "story": "The Knicks are 17-17 but have outscored opponents by 50 points, and they are 4-6 over their last 10.",
               "player": {
                 "name": "Karl-Anthony Towns",
                 "pos": "C",
-                "line": "13.4 reb a game; 20 pts, 13 reb, 8 ast vs UTAH"
+                "line": "24 pts and 20 reb at PHX; 13.6 reb per game"
               },
               "next": {
-                "opp": "PHX",
+                "opp": "DEN",
                 "home": false,
-                "kickoff": "2027-01-01T02:00Z",
+                "kickoff": "2027-01-02T22:00Z",
                 "network": "NBA TV"
               }
             },
@@ -1154,7 +1170,7 @@
               "t": 0,
               "pf": 3953,
               "pa": 3983,
-              "rank": 18,
+              "rank": 17,
               "heat": "Warm",
               "seed": 8,
               "form": "6-4",
@@ -1469,14 +1485,14 @@
               "name": "Heat",
               "color": "#98002E",
               "w": 20,
-              "l": 13,
+              "l": 14,
               "t": 0,
-              "pf": 3862,
-              "pa": 3878,
-              "rank": 16,
+              "pf": 3971,
+              "pa": 3992,
+              "rank": 18,
               "heat": "Cool",
               "seed": 5,
-              "form": "5-5",
+              "form": "4-6",
               "trend": [
                 -1,
                 -2,
@@ -1510,18 +1526,19 @@
                 10,
                 9,
                 8,
-                7
+                7,
+                6
               ],
-              "story": "The Heat are 20-13 and third in the East, but they have lost four straight and their point differential is -16.",
+              "story": "The Heat are 20-14 but have lost five straight, and their point differential is -21.",
               "player": {
-                "name": "Bam Adebayo",
-                "pos": "C",
-                "line": "19.4 pts and 8.5 reb per game over 33 games"
+                "name": "Giannis Antetokounmpo",
+                "pos": "F",
+                "line": "26.7 pts per game; 27 pts, 13 reb, 8 ast vs OKC"
               },
               "next": {
-                "opp": "OKC",
+                "opp": "NO",
                 "home": false,
-                "kickoff": "2027-01-01T01:00Z",
+                "kickoff": "2027-01-03T00:00Z",
                 "network": "NBA League Pass"
               }
             },
@@ -1853,11 +1870,11 @@
               "city": "Oklahoma City",
               "name": "Thunder",
               "color": "#007AC1",
-              "w": 19,
+              "w": 20,
               "l": 14,
               "t": 0,
-              "pf": 3746,
-              "pa": 3638,
+              "pf": 3860,
+              "pa": 3747,
               "rank": 8,
               "heat": "Hot",
               "seed": 8,
@@ -1895,18 +1912,19 @@
                 2,
                 3,
                 4,
-                5
+                5,
+                6
               ],
-              "story": "The Thunder are on a 4-game win streak, with Gilgeous-Alexander back from a sprained ankle.",
+              "story": "The Thunder have won 5 straight, most recently 114-109 over MIA, and are 8-2 in their last 10.",
               "player": {
                 "name": "Shai Gilgeous-Alexander",
                 "pos": "G",
-                "line": "40 pts and 9 ast in his return vs MIL"
+                "line": "40 pts vs MIA; averaging 31.3 pts per game"
               },
               "next": {
-                "opp": "MIA",
+                "opp": "UTAH",
                 "home": true,
-                "kickoff": "2027-01-01T01:00Z",
+                "kickoff": "2027-01-03T01:00Z",
                 "network": "NBA League Pass"
               }
             },
@@ -2045,15 +2063,15 @@
               "city": "Los Angeles",
               "name": "Lakers",
               "color": "#552583",
-              "w": 25,
+              "w": 26,
               "l": 8,
               "t": 0,
-              "pf": 3859,
-              "pa": 3709,
+              "pf": 3975,
+              "pa": 3820,
               "rank": 3,
               "heat": "Warm",
               "seed": 2,
-              "form": "7-3",
+              "form": "8-2",
               "trend": [
                 1,
                 2,
@@ -2087,18 +2105,19 @@
                 16,
                 15,
                 16,
-                17
+                17,
+                18
               ],
-              "story": "The Lakers are 25-8 and beat HOU 131-113 as Luka Doncic returned to the lineup and scored 40.",
+              "story": "The Lakers are 26-8 and have won 3 straight, with a +155 scoring margin that trails the record.",
               "player": {
                 "name": "Luka Doncic",
                 "pos": "G",
-                "line": "40 pts and 10 ast in his return vs HOU"
+                "line": "36.1 pts per game; 36 pts and 11 ast at NO"
               },
               "next": {
-                "opp": "NO",
+                "opp": "CHI",
                 "home": false,
-                "kickoff": "2027-01-01T01:00Z",
+                "kickoff": "2027-01-03T01:00Z",
                 "network": "NBA League Pass"
               }
             },
@@ -2107,15 +2126,15 @@
               "city": "Phoenix",
               "name": "Suns",
               "color": "#E56020",
-              "w": 17,
+              "w": 18,
               "l": 16,
               "t": 0,
-              "pf": 3703,
-              "pa": 3749,
-              "rank": 17,
+              "pf": 3824,
+              "pa": 3851,
+              "rank": 13,
               "heat": "Warm",
               "seed": 10,
-              "form": "7-3",
+              "form": "8-2",
               "trend": [
                 -1,
                 0,
@@ -2149,19 +2168,20 @@
                 0,
                 -1,
                 0,
-                1
+                1,
+                2
               ],
-              "story": "The Suns are 17-16 despite a -46 point differential, and beat PHI 123-117 for a second straight win.",
+              "story": "The Suns are 18-16 and have won 3 straight, though they have been outscored by 27 points overall.",
               "player": {
                 "name": "Devin Booker",
                 "pos": "G",
-                "line": "36 pts vs PHI; averaging 27.1 pts per game"
+                "line": "37 pts and 9 ast vs NY; averaging 27.4 pts"
               },
               "next": {
-                "opp": "NY",
+                "opp": "SAC",
                 "home": true,
-                "kickoff": "2027-01-01T02:00Z",
-                "network": "NBA TV"
+                "kickoff": "2027-01-03T02:00Z",
+                "network": "NBA League Pass"
               }
             },
             {
@@ -2613,14 +2633,14 @@
               "name": "Pelicans",
               "color": "#0C2340",
               "w": 8,
-              "l": 27,
+              "l": 28,
               "t": 0,
-              "pf": 3897,
-              "pa": 4132,
+              "pf": 4008,
+              "pa": 4248,
               "rank": 27,
               "heat": "Cold",
               "seed": 13,
-              "form": "1-9",
+              "form": "0-10",
               "trend": [
                 -1,
                 -2,
@@ -2656,18 +2676,19 @@
                 -16,
                 -17,
                 -18,
-                -19
+                -19,
+                -20
               ],
-              "story": "The Pelicans are 8-27 and have lost nine straight, the latest a 115-97 loss at DET.",
+              "story": "The Pelicans are 8-28 and have lost 10 straight, the latest 116-111 to LAL.",
               "player": {
-                "name": "Zion Williamson",
-                "pos": "F",
-                "line": "22.2 pts per game; 17 pts and 5 reb vs DET"
+                "name": "Jeremiah Fears",
+                "pos": "G",
+                "line": "27 pts, 6 reb, 4 ast vs LAL"
               },
               "next": {
-                "opp": "LAL",
+                "opp": "MIA",
                 "home": true,
-                "kickoff": "2027-01-01T01:00Z",
+                "kickoff": "2027-01-03T00:00Z",
                 "network": "NBA League Pass"
               }
             }

@@ -4,13 +4,13 @@
   "seasonLabel": "2026",
   "week": 17,
   "badge": "WK 17",
-  "kicker": "Week 17 · through Mon, Dec 28",
-  "throughLabel": "through Mon, Dec 28",
+  "kicker": "Week 17 · through Thu, Dec 31",
+  "throughLabel": "through Thu, Dec 31",
   "formNote": "Hot/cold reads each team's last three weeks, weighting the latest game most and factoring in margin.",
   "features": {
     "trends": false
   },
-  "updatedAt": "2027-01-01T01:56:28.850Z",
+  "updatedAt": "2027-01-01T13:24:48.484Z",
   "powerSource": "ESPN NFL Nation (Week 17, Dec 29)",
   "aiStorylines": true,
   "changes": [
@@ -349,20 +349,6 @@
       "kind": "heat",
       "weight": 3,
       "text": "The Seahawks are now running hot."
-    },
-    {
-      "at": "2026-12-11T06:36:23.839Z",
-      "abbr": "MIN",
-      "kind": "heat",
-      "weight": 3,
-      "text": "The Vikings are now running hot."
-    },
-    {
-      "at": "2026-12-11T06:36:23.839Z",
-      "abbr": "MIN",
-      "kind": "streak",
-      "weight": 2,
-      "text": "The Vikings have won 3 straight."
     }
   ],
   "recap": {
@@ -425,10 +411,10 @@
             "away",
             "home"
           ],
-          "away": 0.31,
-          "home": 0.69,
-          "volume": 74744,
-          "at": "2027-01-01T01:56:28.850Z"
+          "away": 0.315,
+          "home": 0.685,
+          "volume": 76899,
+          "at": "2027-01-01T13:24:48.484Z"
         }
       },
       {
@@ -462,10 +448,10 @@
             "away",
             "home"
           ],
-          "away": 0.655,
-          "home": 0.345,
-          "volume": 27123,
-          "at": "2027-01-01T01:56:28.850Z"
+          "away": 0.665,
+          "home": 0.335,
+          "volume": 27429,
+          "at": "2027-01-01T13:24:48.484Z"
         }
       },
       {
@@ -500,8 +486,8 @@
           ],
           "away": 0.265,
           "home": 0.735,
-          "volume": 38949,
-          "at": "2027-01-01T01:56:28.850Z"
+          "volume": 43441,
+          "at": "2027-01-01T13:24:48.484Z"
         }
       },
       {
@@ -616,26 +602,6 @@
         ]
       },
       {
-        "id": "401873156",
-        "kickoff": "2027-01-01T01:15Z",
-        "network": "Prime Video",
-        "away": {
-          "abbr": "BAL",
-          "name": "Ravens",
-          "color": "#241773",
-          "rec": "5-9-1"
-        },
-        "home": {
-          "abbr": "CIN",
-          "name": "Bengals",
-          "color": "#FB4F14",
-          "rec": "10-5"
-        },
-        "score": 47,
-        "tier": "other",
-        "reasons": []
-      },
-      {
         "id": "401873164",
         "kickoff": "2027-01-03T18:00Z",
         "network": "Fox",
@@ -655,6 +621,28 @@
         "tier": "other",
         "reasons": [
           "Projected coin flip"
+        ]
+      },
+      {
+        "id": "401873161",
+        "kickoff": "2027-01-03T18:00Z",
+        "network": "CBS",
+        "away": {
+          "abbr": "BUF",
+          "name": "Bills",
+          "color": "#00338D",
+          "rec": "13-2"
+        },
+        "home": {
+          "abbr": "MIA",
+          "name": "Dolphins",
+          "color": "#008E97",
+          "rec": "1-14"
+        },
+        "score": 44,
+        "tier": "other",
+        "reasons": [
+          "Bills have won 3 straight"
         ]
       }
     ]
@@ -881,22 +869,14 @@
               "city": "Cincinnati",
               "name": "Bengals",
               "color": "#FB4F14",
-              "w": 10,
+              "w": 11,
               "l": 5,
               "t": 0,
-              "pf": 418,
-              "pa": 339,
+              "pf": 455,
+              "pa": 369,
               "rank": 9,
               "heat": "Warm",
               "last3": [
-                {
-                  "week": 14,
-                  "result": "W",
-                  "for": 30,
-                  "against": 20,
-                  "opp": "KC",
-                  "home": true
-                },
                 {
                   "week": 15,
                   "result": "L",
@@ -912,19 +892,27 @@
                   "against": 23,
                   "opp": "IND",
                   "home": false
+                },
+                {
+                  "week": 17,
+                  "result": "W",
+                  "for": 37,
+                  "against": 30,
+                  "opp": "BAL",
+                  "home": true
                 }
               ],
-              "story": "The Bengals beat IND 41-23 to go 10-5 but lost Shemar Stewart (knee) and Dax Hill (concussion).",
+              "story": "The Bengals beat BAL 37-30 in OT to clinch the AFC North and lead the NFL with 455 points.",
               "player": {
-                "name": "Samaje Perine",
-                "pos": "RB",
-                "line": "137 yds and a TD on 20 carries vs IND"
+                "name": "Ja'Marr Chase",
+                "pos": "WR",
+                "line": "185 yds and 3 TDs vs BAL in Week 17"
               },
               "next": {
-                "opp": "BAL",
+                "opp": "CLE",
                 "home": true,
-                "kickoff": "2027-01-01T01:15Z",
-                "network": "Prime Video"
+                "kickoff": "2027-01-10T05:00Z",
+                "network": ""
               }
             },
             {
@@ -1035,21 +1023,13 @@
               "name": "Ravens",
               "color": "#241773",
               "w": 5,
-              "l": 9,
+              "l": 10,
               "t": 1,
-              "pf": 333,
-              "pa": 386,
+              "pf": 363,
+              "pa": 423,
               "rank": 24,
               "heat": "Steady",
               "last3": [
-                {
-                  "week": 14,
-                  "result": "L",
-                  "for": 32,
-                  "against": 33,
-                  "opp": "TB",
-                  "home": true
-                },
                 {
                   "week": 15,
                   "result": "T",
@@ -1065,19 +1045,27 @@
                   "against": 20,
                   "opp": "CLE",
                   "home": true
+                },
+                {
+                  "week": 17,
+                  "result": "L",
+                  "for": 30,
+                  "against": 37,
+                  "opp": "CIN",
+                  "home": false
                 }
               ],
-              "story": "The Ravens are 5-9-1 but beat CLE 23-20 in overtime after blowing another late lead.",
+              "story": "The Ravens are 5-10-1 after blowing a fourth-quarter lead and losing 37-30 in OT at CIN.",
               "player": {
-                "name": "Justice Hill",
+                "name": "Derrick Henry",
                 "pos": "RB",
-                "line": "16 carries, 102 yds and a TD vs CLE"
+                "line": "109 yds and 2 TDs vs CIN in Week 17"
               },
               "next": {
-                "opp": "CIN",
-                "home": false,
-                "kickoff": "2027-01-01T01:15Z",
-                "network": "Prime Video"
+                "opp": "PIT",
+                "home": true,
+                "kickoff": "2027-01-10T05:00Z",
+                "network": ""
               }
             }
           ]
