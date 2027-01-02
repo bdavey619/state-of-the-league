@@ -143,10 +143,10 @@
     }
   },
   "WSH": {
-    "key": "401910221|401910235",
+    "key": "401910235|401910255",
     "result": {
       "abbr": "WSH",
-      "story": "The Wizards are 12-22 with a -213 point differential and lost 113-100 at TOR in their latest game.",
+      "story": "The Wizards are 12-23 and have lost 3 straight, most recently 120-101 to SA, with a -232 differential.",
       "player": {
         "name": "Anthony Davis",
         "pos": "F",
@@ -338,14 +338,14 @@
     }
   },
   "SA": {
-    "key": "401910226|401910235",
+    "key": "401910235|401910257",
     "result": {
       "abbr": "SA",
-      "story": "The Spurs are 30-7 with a seven-game win streak and a +10.4 scoring margin, first in the West.",
+      "story": "The Spurs are 31-7 with an 8-game win streak and the NBA's best point differential, +10.7 per game.",
       "player": {
         "name": "Victor Wembanyama",
         "pos": "F",
-        "line": "31.6 pts, 12.6 reb a game; 31 and 13 vs CHA"
+        "line": "31.4 pts, 12.5 reb per game; 24 pts, 10 reb vs WSH"
       },
       "source": "claude"
     }

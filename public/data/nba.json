@@ -4,13 +4,13 @@
   "seasonLabel": "2026-27",
   "week": null,
   "badge": "2026-27",
-  "kicker": "2026-27 · through Thu, Dec 31",
-  "throughLabel": "through Thu, Dec 31",
+  "kicker": "2026-27 · through Fri, Jan 1",
+  "throughLabel": "through Fri, Jan 1",
   "formNote": "Hot/cold reads each team's last 10 games, weighting recent games more and factoring in margin.",
   "features": {
     "trends": true
   },
-  "updatedAt": "2027-01-01T20:52:18.757Z",
+  "updatedAt": "2027-01-02T02:01:33.057Z",
   "powerSource": "computed from point differential per game (50%), record (30%) and last 10 games (20%)",
   "aiStorylines": true,
   "changes": [
@@ -330,10 +330,47 @@
             "away",
             "home"
           ],
-          "away": 0.155,
-          "home": 0.845,
-          "volume": 163231,
-          "at": "2027-01-01T20:52:18.757Z"
+          "away": 0.255,
+          "home": 0.745,
+          "volume": 633591,
+          "at": "2027-01-02T02:01:33.057Z"
+        }
+      },
+      {
+        "id": "401910257",
+        "kickoff": "2027-01-04T00:00Z",
+        "network": "NBA TV",
+        "away": {
+          "abbr": "SA",
+          "name": "Spurs",
+          "color": "#8A8D8F",
+          "rec": "31-7"
+        },
+        "home": {
+          "abbr": "MIN",
+          "name": "Timberwolves",
+          "color": "#236192",
+          "rec": "22-13"
+        },
+        "score": 78,
+        "tier": "worth",
+        "reasons": [
+          "Top-8 vs top-8",
+          "Projected coin flip",
+          "Spurs have won 8 straight"
+        ],
+        "polymarket": {
+          "url": "https://polymarket.com/event/nba-sas-min-2027-01-03",
+          "slug": "nba-sas-min-2027-01-03",
+          "marketSlug": "nba-sas-min-2027-01-03",
+          "sides": [
+            "away",
+            "home"
+          ],
+          "away": 0.725,
+          "home": 0.275,
+          "volume": 305,
+          "at": "2027-01-02T02:01:33.057Z"
         }
       },
       {
@@ -367,10 +404,10 @@
             "away",
             "home"
           ],
-          "away": 0.32,
-          "home": 0.68,
-          "volume": 2946,
-          "at": "2027-01-01T20:52:18.757Z"
+          "away": 0.315,
+          "home": 0.685,
+          "volume": 6882,
+          "at": "2027-01-02T02:01:33.057Z"
         }
       },
       {
@@ -395,20 +432,7 @@
           "Two winning teams",
           "Projected coin flip",
           "Celtics have won 14 straight"
-        ],
-        "polymarket": {
-          "url": "https://polymarket.com/event/nba-bos-por-2027-01-02",
-          "slug": "nba-bos-por-2027-01-02",
-          "marketSlug": "nba-bos-por-2027-01-02",
-          "sides": [
-            "away",
-            "home"
-          ],
-          "away": 0.595,
-          "home": 0.405,
-          "volume": 2443,
-          "at": "2027-01-01T20:52:18.757Z"
-        }
+        ]
       },
       {
         "id": "401910236",
@@ -435,26 +459,74 @@
         ]
       },
       {
-        "id": "401910235",
-        "kickoff": "2027-01-01T22:00Z",
-        "network": "NBA TV",
+        "id": "401910251",
+        "kickoff": "2027-01-03T22:00Z",
+        "network": "NBA League Pass",
         "away": {
-          "abbr": "SA",
-          "name": "Spurs",
-          "color": "#8A8D8F",
-          "rec": "30-7"
+          "abbr": "DET",
+          "name": "Pistons",
+          "color": "#C8102E",
+          "rec": "20-13"
         },
         "home": {
-          "abbr": "WSH",
-          "name": "Wizards",
-          "color": "#002B5C",
-          "rec": "12-22"
+          "abbr": "DEN",
+          "name": "Nuggets",
+          "color": "#0E2240",
+          "rec": "19-13"
+        },
+        "score": 62,
+        "tier": "other",
+        "reasons": [
+          "Two winning teams",
+          "Projected coin flip",
+          "Nikola Jokic"
+        ]
+      },
+      {
+        "id": "401910254",
+        "kickoff": "2027-01-04T00:00Z",
+        "network": "NBA League Pass",
+        "away": {
+          "abbr": "LAL",
+          "name": "Lakers",
+          "color": "#552583",
+          "rec": "26-8"
+        },
+        "home": {
+          "abbr": "TOR",
+          "name": "Raptors",
+          "color": "#CE1141",
+          "rec": "14-19"
         },
         "score": 59,
         "tier": "other",
         "reasons": [
-          "Spurs have won 7 straight",
-          "Wembanyama vs Davis"
+          "Projected coin flip",
+          "Doncic vs Barnes"
+        ]
+      },
+      {
+        "id": "401910253",
+        "kickoff": "2027-01-03T23:00Z",
+        "network": "NBA League Pass",
+        "away": {
+          "abbr": "MEM",
+          "name": "Grizzlies",
+          "color": "#5D76A9",
+          "rec": "22-13"
+        },
+        "home": {
+          "abbr": "ORL",
+          "name": "Magic",
+          "color": "#0077C0",
+          "rec": "18-15"
+        },
+        "score": 57,
+        "tier": "other",
+        "reasons": [
+          "Projected coin flip",
+          "Two winning teams",
+          "Franz Wagner"
         ]
       },
       {
@@ -496,80 +568,11 @@
           "color": "#3E2680",
           "rec": "9-25"
         },
-        "score": 51,
+        "score": 52,
         "tier": "other",
         "reasons": [
           "Celtics have won 14 straight",
           "Jayson Tatum"
-        ]
-      },
-      {
-        "id": "401910246",
-        "kickoff": "2027-01-03T01:00Z",
-        "network": "NBA League Pass",
-        "away": {
-          "abbr": "LAL",
-          "name": "Lakers",
-          "color": "#552583",
-          "rec": "26-8"
-        },
-        "home": {
-          "abbr": "CHI",
-          "name": "Bulls",
-          "color": "#CE1141",
-          "rec": "13-20"
-        },
-        "score": 51,
-        "tier": "other",
-        "reasons": [
-          "Projected coin flip",
-          "Luka Doncic"
-        ]
-      },
-      {
-        "id": "401910247",
-        "kickoff": "2027-01-03T01:00Z",
-        "network": "NBA League Pass",
-        "away": {
-          "abbr": "UTAH",
-          "name": "Jazz",
-          "color": "#3E2680",
-          "rec": "9-25"
-        },
-        "home": {
-          "abbr": "OKC",
-          "name": "Thunder",
-          "color": "#007AC1",
-          "rec": "20-14"
-        },
-        "score": 48,
-        "tier": "other",
-        "reasons": [
-          "Thunder have won 5 straight",
-          "Shai Gilgeous-Alexander"
-        ]
-      },
-      {
-        "id": "401910241",
-        "kickoff": "2027-01-02T18:00Z",
-        "network": "NBA League Pass",
-        "away": {
-          "abbr": "CLE",
-          "name": "Cavaliers",
-          "color": "#860038",
-          "rec": "16-18"
-        },
-        "home": {
-          "abbr": "CHA",
-          "name": "Hornets",
-          "color": "#00788C",
-          "rec": "14-19"
-        },
-        "score": 47,
-        "tier": "other",
-        "reasons": [
-          "Projected coin flip",
-          "Donovan Mitchell"
         ]
       }
     ]
@@ -580,12 +583,12 @@
       "name": "Victor Wembanyama",
       "pos": "F",
       "team": "SA",
-      "gp": 33,
-      "ppg": 31.6,
-      "rpg": 12.6,
+      "gp": 34,
+      "ppg": 31.4,
+      "rpg": 12.5,
       "apg": 2.8,
-      "ts": 62.1,
-      "gs": 27.7,
+      "ts": 62,
+      "gs": 27.4,
       "trend": "down"
     },
     {
@@ -852,7 +855,7 @@
               "t": 0,
               "pf": 3798,
               "pa": 3800,
-              "rank": 14,
+              "rank": 13,
               "heat": "Steady",
               "seed": 2,
               "form": "4-6",
@@ -1672,11 +1675,11 @@
               "name": "Wizards",
               "color": "#002B5C",
               "w": 12,
-              "l": 22,
+              "l": 23,
               "t": 0,
-              "pf": 3703,
-              "pa": 3916,
-              "rank": 25,
+              "pf": 3804,
+              "pa": 4036,
+              "rank": 26,
               "heat": "Cool",
               "seed": 14,
               "form": "3-7",
@@ -1714,19 +1717,20 @@
                 -9,
                 -8,
                 -9,
-                -10
+                -10,
+                -11
               ],
-              "story": "The Wizards are 12-22 with a -213 point differential and lost 113-100 at TOR in their latest game.",
+              "story": "The Wizards are 12-23 and have lost 3 straight, most recently 120-101 to SA, with a -232 differential.",
               "player": {
                 "name": "Anthony Davis",
                 "pos": "F",
                 "line": "24.2 pts and 11.3 reb per game in 27 games"
               },
               "next": {
-                "opp": "SA",
+                "opp": "LAC",
                 "home": true,
-                "kickoff": "2027-01-01T22:00Z",
-                "network": "NBA TV"
+                "kickoff": "2027-01-04T00:00Z",
+                "network": "NBA League Pass"
               }
             }
           ]
@@ -2000,7 +2004,7 @@
               "t": 0,
               "pf": 3799,
               "pa": 3987,
-              "rank": 26,
+              "rank": 25,
               "heat": "Cool",
               "seed": 12,
               "form": "3-7",
@@ -2131,7 +2135,7 @@
               "t": 0,
               "pf": 3824,
               "pa": 3851,
-              "rank": 13,
+              "rank": 14,
               "heat": "Warm",
               "seed": 10,
               "form": "8-2",
@@ -2380,11 +2384,11 @@
               "city": "San Antonio",
               "name": "Spurs",
               "color": "#8A8D8F",
-              "w": 30,
+              "w": 31,
               "l": 7,
               "t": 0,
-              "pf": 4245,
-              "pa": 3859,
+              "pf": 4365,
+              "pa": 3960,
               "rank": 1,
               "heat": "Hot",
               "seed": 1,
@@ -2426,18 +2430,19 @@
                 20,
                 21,
                 22,
-                23
+                23,
+                24
               ],
-              "story": "The Spurs are 30-7 with a seven-game win streak and a +10.4 scoring margin, first in the West.",
+              "story": "The Spurs are 31-7 with an 8-game win streak and the NBA's best point differential, +10.7 per game.",
               "player": {
                 "name": "Victor Wembanyama",
                 "pos": "F",
-                "line": "31.6 pts, 12.6 reb a game; 31 and 13 vs CHA"
+                "line": "31.4 pts, 12.5 reb per game; 24 pts, 10 reb vs WSH"
               },
               "next": {
-                "opp": "WSH",
+                "opp": "MIN",
                 "home": false,
-                "kickoff": "2027-01-01T22:00Z",
+                "kickoff": "2027-01-04T00:00Z",
                 "network": "NBA TV"
               }
             },
